@@ -1,0 +1,72 @@
+# 7-6 · The resistance's hideout. Arcia meets Rashid, Duran and GS; GS urges exile, Arcia refuses.
+# Speakers (global IDs): [72] Arcia, [18] GS, [2] Rashid, [3] Duran; [1:2] a resistance fighter. GS drops
+# into blunt, equal speech (하오체) in d015-d017.
+d000:
+  who: resistance fighter
+  en: "This is the Resistance's headquarters."
+d001:
+  who: resistance fighter
+  en: "Please follow me. I'll take you to General Arcia."
+d002:
+  who: resistance fighter
+  en: "The Holy Knights of Pendragon have arrived."
+d003:
+  who: Arcia
+  en: "Ah, have they?"
+d004:
+  who: Arcia
+  en: "Why, this is…! Prince Rashid of Pendragon himself!"
+d005:
+  who: Rashid
+  en: "It's a pleasure to meet you."
+d006:
+  who: Arcia
+  en: "But the rest of the Holy Knights…?"
+d007:
+  who: Duran
+  en: "Forgive us, but the situation in Astania keeps the Holy Knights from mobilizing."
+d008:
+  who: Duran
+  en: "That is why the heir of Pendragon and I, Captain of the Holy Knights, have come in person."
+d009:
+  who: Arcia
+  en: "I understand what you mean, but this is already a battlefield."
+d010:
+  who: Arcia
+  en: "With so few soldiers…"
+d011:
+  who: GS
+  en: "You can't win a head-on fight with the Empire anyway, can you?"
+d012:
+  who: GS
+  en: "Better to seek exile with us in Dagal and bide your time…"
+d013:
+  who: Arcia
+  en: "You're telling me to abandon the people of Curtis?"
+d014:
+  who: Arcia
+  en: "I would rather be wiped out by the Imperials than do that."
+d015:
+  who: GS
+  en: "Which path truly serves the people?"
+d016:
+  who: GS
+  en: "To charge out and die? Or to survive to the end and destroy the Empire…"
+d017:
+  who: GS
+  en: "Which do you call courage?"
+d018:
+  who: GS
+  en: "In any case, no one can defeat the Empire alone."
+d019:
+  who: GS
+  en: "Don't you see yet that we must all join forces and form an alliance?"
+d020:
+  who: Arcia
+  en: "…… I understand what you're saying."
+d021:
+  who: Arcia
+  en: "But the war has already begun. If you won't help us, so be it."
+d022:
+  who: Arcia
+  en: "We only want to do the best we can, here and now."

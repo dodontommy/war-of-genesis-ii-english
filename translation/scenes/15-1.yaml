@@ -1,0 +1,29 @@
+# 15-1 · War council: Erich, Locarno and Dykers press Iolin to invade Trisis without waiting for GS.
+# Speakers (global IDs): [80] Erich, [1] Iolin, [4] Locarno, [91] Dykers.
+d000:
+  who: Erich
+  en: "Now is our chance. We must advance at once."
+d001:
+  who: Iolin
+  en: "But we still haven't heard from GS……"
+d002:
+  who: Locarno
+  en: "Should a great army sit idle, waiting on word from some ranger?"
+d003:
+  who: Locarno
+  en: "We beat the Empire's elite troops. A mere Trisis army is nothing."
+d004:
+  who: Dykers
+  en: "I agree with Sir Locarno."
+d005:
+  who: Dykers
+  en: "Trisis must not be underestimated."
+d006:
+  who: Dykers
+  en: "But if the Empire has time to regroup, things may get even harder."
+d007:
+  who: Dykers
+  en: "Now is the time to strike, I say."
+d008:
+  who: Iolin
+  en: "Very well. If that is what you all want, let us march on Trisis."

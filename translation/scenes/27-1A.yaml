@@ -1,0 +1,38 @@
+# 27-1A · Ariana urges Arcia to lead Curtis; Arcia would rather marry Erika and run a ranch. Speakers (global IDs):
+# [72] Arcia, [75] Ariana, [73] Erika.
+d000:
+  who: Arcia
+  en: "To think it's grown this chaotic in just a few months……"
+d001:
+  who: Ariana
+  en: "That's exactly why this land needs a government too."
+d002:
+  who: Ariana
+  en: "The people of Curtis already stand firmly behind you, so if you put down these bandits,"
+d003:
+  who: Ariana
+  en: "no one will object to naming you our leader."
+d004:
+  who: Arcia
+  en: "But I haven't been fighting for power."
+d005:
+  who: Arcia
+  en: "Honestly, speaking for myself, my only wish is to marry Erika"
+d006:
+  who: Arcia
+  en: "and run a little ranch."
+d007:
+  who: Ariana
+  en: "Come now! A young man shouldn't sound so defeated!"
+d008:
+  who: Ariana
+  en: "Your life is no longer yours alone, lad."
+d009:
+  who: Ariana
+  en: "Do you want to stand guilty forever before your country and your people?"
+d010:
+  who: Ariana
+  en: "Throw away such selfish thoughts, and lead the foolish people of this land."
+d011:
+  who: Erika
+  en: "Rain clouds are rolling in."

@@ -1,0 +1,23 @@
+# 12-10 · Outside the Underground Palace. Speakers (global IDs): [18] GS, [7] Joel, [118] Strider; [2:4] the
+# Imperial officer; [10:0] whoever triggers the event.
+obj:
+  who: objective
+  en: "Defeat the Imperial officer"
+d000:
+  who: Imperial officer
+  en: "We're sealing this place off. Keep a sharp watch, and let no one through!"
+d001:
+  who: Joel
+  en: "Imperial troops."
+d002:
+  who: GS
+  en: "Why on earth is the Empire so bent on digging up ruins?"
+d003:
+  who: Strider
+  en: "We're at war, aren't we? Diverting troops like this will cost them in battle……"
+d004:
+  who: anyone
+  en: "Come, let's go down into the Underground Palace."
+d005:
+  who: GS
+  en: "We've dealt with their commander. Ignore the rest and hurry into the Underground Palace."

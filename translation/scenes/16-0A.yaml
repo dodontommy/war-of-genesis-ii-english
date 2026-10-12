@@ -1,0 +1,50 @@
+# 16-0A · Rashid wakes in Crow's care. Crow becomes the blunt mentor (너). Speakers (global IDs): [48] Crow, [2] Rashid.
+# d005 matches 16-0 d054.
+d000:
+  who: Crow
+  en: "Hm… You're awake?"
+d001:
+  who: Rashid
+  en: "Thank you so much for saving me."
+d002:
+  who: Crow
+  en: "No need for thanks. Now that you've come to, we're leaving."
+d003:
+  who: Crow
+  en: "There are still Trisis troops about, so be careful."
+d004:
+  who: Rashid
+  en: "I am Rashid Pendragon. Forgive me, but may I ask your name…?"
+d005:
+  who: Crow
+  en: "I'm called Crow. A wandering knight."
+d006:
+  who: Crow
+  en: "In any case, it seems we'll be together for a while, so you'd better prepare for training."
+d007:
+  who: Rashid
+  en: "Tr… training?"
+d008:
+  who: Crow
+  en: "That's right. You bear the heavy duty of restoring Pendragon,"
+d009:
+  who: Crow
+  en: "If you can't even defend yourself, you'll live a life beneath that of any commoner."
+d010:
+  who: Rashid
+  en: "You… knew who I was?"
+d011:
+  who: Crow
+  en: "You just introduced yourself as Rashid Pendragon. In any case, that doesn't matter."
+d012:
+  who: Crow
+  en: "Now, we start in earnest tomorrow, so you'd best steel yourself."
+d013:
+  who: Crow
+  en: "There's no one at your side to coddle you anymore."
+d014:
+  who: Rashid
+  en: "I have no intention of acting spoiled. Since I fled and left my sister behind, I've been ready."
+d015:
+  who: Crow
+  en: "Good. I hope that resolve lasts to the end."

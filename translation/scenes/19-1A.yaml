@@ -1,0 +1,7 @@
+# 19-1A · Aboard the pirate flagship. Speakers: [3:1] the pirate boss, [29] Alcion.
+d000:
+  who: Pirate
+  en: "Heh. Picking a fight with us? You've got more guts than brains!"
+d001:
+  who: Alcion
+  en: "Well, let's see whether you've got the skill to back that talk."

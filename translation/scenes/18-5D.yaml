@@ -1,0 +1,22 @@
+# 18-5D · The top of the Tower: the Holy Sword. Speakers (global IDs): [2] Rashid, [18] GS; [10:0] whoever.
+obj:
+  who: objective
+  en: "Obtain the holy sword Stormbringer and escape"
+d000:
+  who: Rashid
+  en: "GS is having a hard time. Let's go help him, quickly."
+d001:
+  who: anyone
+  en: "The Holy Sword!"
+d002:
+  who: anyone
+  en: "But this fierce aura…!"
+d003:
+  who: anyone
+  en: "Come on, let's wipe out the enemy and escape by the stairs!"
+d004:
+  who: anyone
+  en: "Come on, let's get out of here!"
+d005:
+  who: GS
+  en: "Now that we've wiped out the Imperials, let's take the Holy Sword back to Dagal."

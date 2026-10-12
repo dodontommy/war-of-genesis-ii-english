@@ -1,0 +1,20 @@
+# 19-1 · Alcion's ship meets pirates; he boards their flagship. Speakers (global IDs): [29] Alcion (hearty), [30]
+# Durant, his crewman.
+obj:
+  who: objective
+  en: "Drive off the pirates!"
+d000:
+  who: Durant
+  en: "Pirates ahead!"
+d001:
+  who: Alcion
+  en: "We can't win a cannon duel with pirates. Bring my ship alongside their flagship."
+d002:
+  who: Alcion
+  en: "Then we'll fight them hand to hand."
+d003:
+  who: Alcion
+  en: "Now, everyone, board the enemy ship and take them all down!"
+d004:
+  who: Alcion
+  en: "Pretty feeble, for pirates!"

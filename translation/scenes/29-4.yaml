@@ -1,0 +1,65 @@
+# 29-4 · The citadel retaken; Kashtar arrives too late; the young Grand Duke. Speakers (global IDs): [118] Strider,
+# [119] Sara, [106] Kashtar; [2:19] an Elder, [2:20] his officer.
+obj:
+  who: objective
+  en: "Retake Bifrost's citadel"
+d000:
+  who: Elder
+  en: "What became of the reinforcements from the Empire?"
+d001:
+  who: Imperial
+  en: "Word came that they'll arrive soon."
+d002:
+  who: Elder
+  en: "It can't be helped. We'll have to hold out until they arrive……"
+d003:
+  who: Strider
+  en: "Once we take this place, the Council's power will be broken."
+d004:
+  who: Sara
+  en: "It's all thanks to you, Strider, and to Dagal's mercenaries."
+d005:
+  who: Strider
+  en: "Not at all! GS is from Bifrost, after all."
+d006:
+  who: Strider
+  en: "Thanks to him, Silver Arrow regards this land as an ally."
+d007:
+  who: Sara
+  en: "What do you think became of GS?"
+d008:
+  who: Strider
+  en: "There's no knowing."
+d009:
+  who: Strider
+  en: "One thing is certain: not one Imperial soldier there that day survived……"
+d010:
+  who: Sara
+  en: "But no one found GS's body, so it's more likely he's alive."
+d011:
+  who: Kashtar
+  en: "I hope we're not too late."
+d012:
+  who: Kashtar
+  en: "Damn…! How did it come to this…"
+d013:
+  who: Kashtar
+  en: "There's no choice…! Everyone, retreat!"
+d014:
+  who: Strider
+  en: "We've taken the palace."
+d015:
+  who: Sara
+  en: "Now we can rescue the young Grand Duke from the enemy."
+d016:
+  who: Strider
+  en: "What? The young Grand Duke?"
+d017:
+  who: Sara
+  en: "The title isn't hereditary. But our faction needed someone to rally around."
+d018:
+  who: Sara
+  en: "So we named the beloved late Grand Duke's son interim Grand Duke, and kept him safe."
+d019:
+  who: Strider
+  en: "Anyway, we must move quickly to put an end to the Council's treason."

@@ -1,0 +1,95 @@
+# 26-1 · The beacon; Hanzo and the Black Shadows. d012 is the locked password couplet; d028 the vow (bible:
+# "Retribution. In blood."). [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos). [111] Hanzo (dry, theatrical; formal to the Black Prince).
+obj:
+  who: objective
+  en: "Defeat Hanzo"
+d000:
+  who: Steiner
+  en: "Light the beacon here, and assassins from every corner of the land will gather."
+d001:
+  who: Steiner
+  en: "I don't know if the signal still works, but I hope Hanzo comes."
+c000:
+  who: caption
+  en: "\n\n\n<< Ten days later >>"
+d002:
+  who: Steiner
+  en: "This makes ten days. Will Hanzo truly appear?"
+d003:
+  who: Steiner
+  en: "Hm? What is this presence?"
+d004:
+  who: Steiner
+  en: "Heh. So they're finally showing themselves."
+d005:
+  who: Steiner
+  en: "A killing array?"
+d006:
+  who: Steiner
+  en: "But it's no use against me."
+d007:
+  who: Hanzo
+  en: "Ngh! Some powerful force has shattered the killing array!"
+d008:
+  who: Hanzo
+  en: "Unbelievable."
+d009:
+  who: Hanzo
+  en: "But no one who profanes this holy ground can be left alive!"
+d010:
+  who: Hanzo
+  en: "Black Shadows, all of you, cut him down!"
+d011:
+  who: Hanzo
+  en: "Unbelievable. Another man besides His Highness the Black Prince has such skill!"
+d012:
+  who: Steiner
+  en: "The setting moon rests upon the blade; from darkness, the Black Shadows bring the world to ruin."
+d013:
+  who: Hanzo
+  en: "That's the Black Shadows' password! It can't be!"
+d014:
+  who: Steiner
+  en: "It's me. Steiner."
+d015:
+  who: Hanzo
+  en: "Impossible! I believed Your Highness was dead……"
+d016:
+  who: Steiner
+  en: "Heh, Beradin's plot nearly killed me. And I lost my memory for a time……"
+d017:
+  who: Hanzo
+  en: "But why aren't you wearing your helmet?"
+d018:
+  who: Steiner
+  en: "It was the late Emperor's wish that I never remove my helmet."
+d019:
+  who: Steiner
+  en: "He thought my face too gentle for an emperor."
+d020:
+  who: Steiner
+  en: "So I wore a helmet from childhood."
+d021:
+  who: Steiner
+  en: "But now that the helmet has come off, I will no longer deceive the world or myself."
+d022:
+  who: Steiner
+  en: "Now, if you still doubt who I am, shall we cross blades once more?"
+d023:
+  who: Steiner
+  en: "A face can deceive, but skill cannot."
+d024:
+  who: Hanzo
+  en: "Heh… Your arrogance hasn't changed one bit."
+d025:
+  who: Steiner
+  en: "Does that mean you acknowledge me?"
+d026:
+  who: Hanzo
+  en: "What will you do now?"
+d027:
+  who: Steiner
+  en: "What else is there?"
+d028:
+  who: Steiner
+  en: "Retribution. In blood."

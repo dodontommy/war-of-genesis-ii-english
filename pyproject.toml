@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wog-english"
+version = "1.0.0"
+description = "English fan translation of The War of Genesis II (Softmax, 1996, DOS)"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6", "numpy>=1.26", "pillow>=10"]
+
+[project.optional-dependencies]
+rig = ["pygame-ce>=2.5", "mcp>=1.2,<2"]
+dev = ["wog-english[rig]", "pytest>=8"]
+
+[project.scripts]
+wogctl = "wogctl.cli:main"
+
+[tool.setuptools]
+packages = ["wogctl", "wogtext"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["game: needs game/ data and the dosbox-pure core (skips when absent)"]

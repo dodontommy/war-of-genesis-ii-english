@@ -1,0 +1,19 @@
+# 6-2 · Wyvern Island, on the way to Astania. Speakers (global IDs): [1] Iolin, [3] Duran.
+obj:
+  who: objective
+  en: "Investigate Wyvern Island"
+d000:
+  who: Duran
+  en: "Spirits, it seems."
+d001:
+  who: Duran
+  en: "I'd heard rumors that the wyverns here have been behaving strangely of late."
+d002:
+  who: Duran
+  en: "Shall we look into this place a little more?"
+d003:
+  who: Iolin
+  en: "Our mission is too important. We can't waste time here."
+d004:
+  who: Iolin
+  en: "Let's hurry on to Astania."

@@ -1,0 +1,57 @@
+# 23-7 · The border fortress, held by all Four Heavenly Kings; Kals moves the decisive battle to the Geysir Plain. Speakers
+# (global IDs): [100] Kals, [114] Paltamila (ogre trainer; giggling, fawning), [2] Rashid, [18] GS, [29] Alcion, [101]
+# Irus, [102] Diablo. Shouted moves: Irus's Lightning Purgatory, Kals's World Breaker (style.md).
+obj:
+  who: objective
+  en: "Destroy the Imperial fortress!"
+d000:
+  who: Kals
+  en: "Paltamila!"
+d001:
+  who: Paltamila
+  en: "Yes!"
+d002:
+  who: Kals
+  en: "Are those demons you've brought really any use?"
+d003:
+  who: Paltamila
+  en: "Heeheehee… Each ogre I've trained is worth more than ten common soldiers."
+d004:
+  who: Paltamila
+  en: "Just you watch!"
+d005:
+  who: Rashid
+  en: "Once we break this fortress, we're into Imperial territory."
+d006:
+  who: GS
+  en: "Our reports say the Four Heavenly Kings are all here, holding the line."
+d007:
+  who: Alcion
+  en: "A man like Kals prefers a cavalry battle to fortress fighting, doesn't he?"
+d008:
+  who: GS
+  en: "It must be an order from above. Above Kals, there's only Beradin…"
+d009:
+  who: GS
+  en: "In any case, it'll be a hard fight."
+d010:
+  who: Rashid
+  en: "Worst of all, the terrain means we can't use Machina."
+d011:
+  who: Kals
+  en: "Truly impressive!"
+d012:
+  who: Kals
+  en: "All forces, retreat!"
+d013:
+  who: Kals
+  en: "We'll abandon the fortress and settle this on the Geysir Plain!"
+d014:
+  who: Irus
+  en: "LIGHTNING… PUR… GATORY!"
+d015:
+  who: Kals
+  en: "Here I come! WORLD BREAKER!"
+d016:
+  who: Diablo
+  en: "The power of darkness!"

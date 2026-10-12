@@ -1,0 +1,168 @@
+# 2-5 · The trap. Bernstein and Kashtar of the Seven Champions were waiting; Bernstein lets the party
+# escape north toward Bifrost. Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno,
+# [106] Kashtar, [113] Bernstein. d042-d048 are the game-over branch where Iolin falls.
+obj:
+  who: objective
+  en: "Evade the Imperial pursuers and get Iolin off the north edge of the map"
+d000:
+  who: Bernstein
+  en: "We have guests, Kashtar. Unless I'm mistaken, that's what's left of Pendragon's knights…"
+d001:
+  who: Kashtar
+  en: "You're not mistaken. That beauty is 'Nemesis' Iolin, the Goddess of Vengeance."
+d002:
+  who: Bernstein
+  en: "Then they took the bait, just as Beradin predicted."
+d003:
+  who: Kashtar
+  en: "A pity a woman like that is our enemy."
+d004:
+  who: Bernstein
+  en: "Don't fret. Our orders are to take her alive anyway."
+d005:
+  who: Kashtar
+  en: "Heh. Good. Shall we go and cross swords, then?"
+d006:
+  who: Bernstein
+  en: "No need to press them too hard."
+d007:
+  who: Kashtar
+  en: "Eh…?"
+d008:
+  who: Bernstein
+  en: "Think about it. Wipe out the last of Pendragon, and we'll be called home to the Empire."
+d009:
+  who: Bernstein
+  en: "To bow and scrape before that odious Beradin."
+d010:
+  who: Kashtar
+  en: "True. Why should we do that Beradin any favors?"
+d011:
+  who: Kashtar
+  en: "So what shall we do?"
+d012:
+  who: Bernstein
+  en: "We'll go easy on them, then leave them a way out toward Bifrost."
+d013:
+  who: Bernstein
+  en: "We can't just let them run back to Dagal. But bottle them up in Bifrost, and we save face too."
+d014:
+  who: Locarno
+  en: "Imperials?!"
+d015:
+  who: Iolin
+  en: "Could they have been waiting for us?"
+d016:
+  who: Rashid
+  en: "So it was a trap after all."
+d017:
+  who: Duran
+  en: "That man… Can it be Bernstein, one of the Empire's Seven Champions…?!"
+d018:
+  who: Rashid
+  en: "The Seven Champions?"
+d019:
+  who: Duran
+  en: "The seven warriors the Black Prince led. Bernstein is the foremost of them."
+d020:
+  who: Duran
+  en: "A great general: wise, brave, and a man of virtue."
+d021:
+  who: Duran
+  en: "But why would a man like him be out here on the frontier…?"
+d022:
+  who: Kashtar
+  en: "Remnants of Pendragon, hear me!"
+d023:
+  who: Kashtar
+  en: "We have no wish to see needless losses on either side."
+d024:
+  who: Kashtar
+  en: "Lay down your arms and surrender quietly, and…"
+d025:
+  who: Kashtar
+  en: "I, Kashtar, swear on my name that your lives will be spared!"
+d026:
+  who: Duran
+  en: "That young man, Kashtar, is one of the Seven Champions as well."
+d027:
+  who: Locarno
+  en: "That green whelp, one of the Empire's finest? Unbelievable."
+d028:
+  who: Duran
+  en: "Either way, we can't win a head-on fight with them now."
+d029:
+  who: Duran
+  en: "We must get out of here, quickly."
+d030:
+  who: Iolin
+  en: "No! This road is our only way back to Dagal."
+d031:
+  who: Iolin
+  en: "We must break through, whatever it takes!"
+d032:
+  who: Duran
+  en: "Your Highness! Think of your brother… of Prince Rashid!"
+d033:
+  who: Duran
+  en: "Should you both come to harm, I could never face the late king…"
+d034:
+  who: Duran
+  en: "…not even in death."
+d035:
+  who: Duran
+  en: "I beg you, consider fleeing north and seeking shelter with Grand Duke Mozel of Bifrost."
+d036:
+  who: Iolin
+  en: "Very well! It galls me, but we have no choice."
+d037:
+  who: Iolin
+  en: "I'll cut us a path north. Everyone, follow me!"
+d038:
+  who: Duran
+  en: "All of you, guard Her Highness and make for the escape route north!"
+d039:
+  who: Duran
+  en: "It's starting to rain."
+d040:
+  who: Duran
+  en: "Muddy roads will slow our retreat, but they'll slow the enemy's pursuit as well."
+d041:
+  who: Iolin
+  en: "Come, let's get out of here and regroup."
+d042:
+  who: Rashid
+  en: "Sis!!!"
+d043:
+  who: Iolin
+  en: "Ah… Rashid…"
+d044:
+  who: Duran
+  en: "Your Highness!!"
+d045:
+  who: Kashtar
+  en: "Good heavens… Princess Iolin is dead."
+d046:
+  who: Bernstein
+  en: "It can't be helped. We held back, and still she charged instead of running. The fault is hers."
+d047:
+  who: Kashtar
+  en: "I suppose so. We can only let our own men suffer so much…"
+d048:
+  who: Kashtar
+  en: "Since it's come to this, let's wipe them all out, brother."
+d049:
+  who: Iolin
+  en: "I'll never forgive you, Imperials!"
+d050:
+  who: Duran
+  en: "Your Highness! The rest of us can't follow until you withdraw!"
+d051:
+  who: Duran
+  en: "Quickly, to the escape route north!"
+d052:
+  who: Iolin
+  en: "But I can't run with the Imperials right in front of me!"
+d053:
+  who: Duran
+  en: "And yet you can't throw your life away in a place like this!"

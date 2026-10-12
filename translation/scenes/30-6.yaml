@@ -1,0 +1,74 @@
+# 30-6 · Rashid confronts Erich; Garius rejects him; Erich becomes a Grima of the Devil race; the Gae Bulg. Speakers
+# (global IDs): [80] Erich, [2] Rashid (king of Pendragon now), [22] Landam, [81] Shuri; [10:0] whoever.
+obj:
+  who: objective
+  en: "Defeat Erich!"
+d000:
+  who: Erich
+  en: "Your Majesty! What brings you to Astania?"
+d001:
+  who: Rashid
+  en: "Lord Erich! It's not too late. Release His Holiness and disband your army!"
+d002:
+  who: Erich
+  en: "Heh heh… That wretch Landam, dragging foreign powers into our own affairs!"
+d003:
+  who: Erich
+  en: "Yet you shelter another nation's rebel. Is that how the Leader of the Alliance should act?"
+d004:
+  who: Rashid
+  en: "With the Empire about to invade, must allies fight each other?"
+d005:
+  who: Rashid
+  en: "Withdraw your army, and let's settle this by talking."
+d006:
+  who: Erich
+  en: "We've already resolved to fight."
+d007:
+  who: Erich
+  en: "Come at me, Rashid, King of Pendragon!"
+d008:
+  who: Erich
+  en: "What…? What's happening?"
+d009:
+  who: Erich
+  en: "Garius is……"
+d010:
+  who: Landam
+  en: "Garius is a Machina with a soul. It seems to have rejected Erich's control of its own accord."
+d011:
+  who: Erich
+  en: "Then I have no choice! I'll show you my true power!"
+d012:
+  who: Rashid
+  en: "That's…! The Grima I've only heard tales of…!!"
+d013:
+  who: Landam
+  en: "Then Erich is of the Devil race?"
+d014:
+  who: Landam
+  en: "Your Highness, leave that Grima to me, I beg you."
+d015:
+  who: anyone
+  en: "At last, we've slain the Grima!"
+d016:
+  who: anyone
+  en: "What's this?"
+d017:
+  who: Landam
+  en: "The Gae Bulg is the symbol of Garius!"
+d018:
+  who: Landam
+  en: "So he used this to control Garius."
+d019:
+  who: Landam
+  en: "To think Erich was of the Devil race……"
+d020:
+  who: Rashid
+  en: "In a way, this may be for the best."
+d021:
+  who: Rashid
+  en: "He might otherwise have become Astania's ruler."
+d022:
+  who: Shuri
+  en: "What a dreadful thing……"

@@ -1,0 +1,34 @@
+# 1-5 · The rangers flee the cave; Imperial assassins cut them down.
+d000:
+  who: Mark
+  en: "The Imperials are coming after us!"
+d001:
+  who: Hamill
+  en: "Come on, let's get out of this cave!"
+d002:
+  who: Mark
+  en: "Heh. Common foot soldiers think they can keep up with rangers?"
+d003:
+  who: Hamill
+  en: "Don't dawdle. Let's make for Bifrost Palace. They'll be right behind us!"
+d004:
+  who: Mark
+  en: "Come on, hurry!"
+d005:
+  who: Assassin
+  en: "Not even your souls will leave this cave."
+d006:
+  who: Mark
+  en: "Imperial killers!"
+d007:
+  who: Mark
+  en: "Aaagh!"
+d008:
+  who: Hamill
+  en: "I must tell the Grand Duke… what we found…"
+d009:
+  who: Assassin leader
+  en: "Clean this up and pull out. Quickly."
+d010:
+  who: Assassin leader
+  en: "A few of you stay behind, just in case!"

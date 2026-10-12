@@ -1,0 +1,60 @@
+# 23-5A · Kasim sends his officers to safety and retreats himself; Rashid and GS compare the Holy Knights' doctrine with
+# the Black Prince's. Speakers (global IDs): [115] Kasim (mock-courteous to enemies, paternal to his men), [116] Maetro,
+# [117] Aznim, [2] Rashid, [29] Alcion, [14] Sieg, [18] GS.
+d000:
+  who: Kasim
+  en: "Damn, to be pushed back this far…"
+d001:
+  who: Maetro
+  en: "Our line of retreat is already cut off."
+d002:
+  who: Aznim
+  en: "We'll hold them here, so you at least, Lord Kasim……"
+d003:
+  who: Kasim
+  en: "Heh… Don't worry about me. Think about staying alive yourselves!"
+d004:
+  who: Kasim
+  en: "There's no need to throw your lives away here!"
+d005:
+  who: Kasim
+  en: "If you get the chance, survive. We'll plan our next move later!"
+d006:
+  who: Rashid
+  en: "Even the great Kasim is finished now."
+d007:
+  who: Alcion
+  en: "Too early to relax. Just like every enemy so far, the moment the tide turns against them,"
+d008:
+  who: Alcion
+  en: "they'll run straight back to the Empire."
+d009:
+  who: Sieg
+  en: "What cowards they are."
+d010:
+  who: GS
+  en: "The Holy Knights would never retreat, even if it meant dying alongside the enemy,"
+d011:
+  who: GS
+  en: "but in the Black Prince's army, they say retreat is no great disgrace."
+d012:
+  who: GS
+  en: "Perhaps that's why a few defeats were enough to put their kingdom in danger."
+d013:
+  who: Rashid
+  en: "War has wins and losses. Staking their lives on every fight is the Holy Knights' flaw."
+d014:
+  who: Kasim
+  en: "My apologies, gentlemen of Silver Arrow."
+d015:
+  who: Sieg
+  en: "So they're fleeing after all!"
+d016:
+  who: GS
+  en: "It can't be helped. Let's deal with the stragglers first, then cross the desert."
+d017:
+  who: Alcion
+  en: "They'll come back to haunt us later, won't they?"
+d018:
+  who: Rashid
+  en: "Once the Empire falls, Trisis will fall on its own."

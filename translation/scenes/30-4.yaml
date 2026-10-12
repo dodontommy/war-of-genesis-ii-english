@@ -1,0 +1,25 @@
+# 30-4 · Erich sends the Machina Garius after them. Speakers (global IDs): [80] Erich, [22] Landam, [81] Shuri.
+obj:
+  who: objective
+  en: "Break through Erich's encirclement and escape off the western edge"
+d000:
+  who: Erich
+  en: "Landam! Do you think you can get out of here?"
+d001:
+  who: Landam
+  en: "That's…! Garius……"
+d002:
+  who: Shuri
+  en: "He's gone completely mad. Using Garius for something like this!"
+d003:
+  who: Landam
+  en: "This is more serious than I thought."
+d004:
+  who: Landam
+  en: "Whatever it takes, let's get out of here to the west and make for Pendragon."
+d005:
+  who: Landam
+  en: "Now, everyone, let's get out of here!"
+d006:
+  who: Landam
+  en: "Hurry, out of here!"

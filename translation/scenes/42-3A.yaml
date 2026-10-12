@@ -1,0 +1,44 @@
+# 42-3A · Kals cuts Heaven's Castle's power and faces Shakbari, the war goddess ("We are your creators!"). Speakers:
+# [100] Kals ("Only His Highness the Black Prince stands above me"), [1:5] Shakbari.
+d000:
+  who: Shakbari
+  en: "What are you doing!"
+d001:
+  who: Kals
+  en: "As you can see, I've cut the power to Heaven's Castle."
+d002:
+  who: Shakbari
+  en: "What?!"
+d003:
+  who: Kals
+  en: "Heaven's Castle's defenses will fall, and now it can't even be steered."
+d004:
+  who: Shakbari
+  en: "Humans truly can't be trusted."
+d005:
+  who: Shakbari
+  en: "I trust you're ready to die?"
+d006:
+  who: Kals
+  en: "You think I'd die at the hands of the likes of you?"
+d007:
+  who: Shakbari
+  en: "You have no idea of your place. We are your creators!"
+d008:
+  who: Kals
+  en: "Creators? Gods? What does that matter?"
+d009:
+  who: Kals
+  en: "Only His Highness the Black Prince stands above me."
+d010:
+  who: Kals
+  en: "For his sake, I endured countless humiliations under Beradin's filthy command."
+d011:
+  who: Kals
+  en: "You may kill me, but he will surely bring you to your knees and avenge me."
+d012:
+  who: Shakbari
+  en: "You vermin!! We are gods! I'll kill you all!!!"
+d013:
+  who: Kals
+  en: "Very well! Come at me!"

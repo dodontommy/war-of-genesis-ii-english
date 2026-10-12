@@ -1,0 +1,183 @@
+# 25-6 · Deimos, leader of the Thirteen Dark Gods, bound and dying, gives Steiner the secret of the Ultimate Grima.
+# Deimos speaks only in captions (max 34 columns a line): ancient, wry, amused by Steiner's insolence. Speaker [18] is now Steiner (proud, terse; 하오체 to strangers, curt 반말 when he drops it).
+# The four traitors are named in c032 (Beramode is Beradin's true name; keep the English "Beramode").
+d000:
+  who: Steiner
+  en: "Who are you?"
+c000:
+  who: caption
+  en: "A human?\nHow could a human come\nto a place like this……"
+d001:
+  who: Steiner
+  en: "I am Steiner, Crown Prince of Geysir, an empire that serves the Thirteen Dark Gods."
+d002:
+  who: Steiner
+  en: "I came here following an ancient inscription handed down in the imperial line."
+c001:
+  who: caption
+  en: "Heh, you must be descended from\nthe humans who followed us."
+c002:
+  who: caption
+  en: "Now that I think of it, I recall\nentrusting a tablet that showed\nthis place to a human\nwho followed us."
+c003:
+  who: caption
+  en: "Even so, to make it\nall the way in here…\nimpressive."
+c004:
+  who: caption
+  en: "It's hard to call you\nhuman……"
+d003:
+  who: Steiner
+  en: "You flatter me."
+c005:
+  who: caption
+  en: "It is no flattery.\nThis place was built to keep out\nthe Destroyer Gods. Even though\nmuch of its machinery was wrecked\nin their rebellion…"
+c006:
+  who: caption
+  en: "it's hard to believe a human\ncould make it in alone."
+d004:
+  who: Steiner
+  en: "Rebellion? And why are you bound?"
+c007:
+  who: caption
+  en: "Forgive the late introduction.\nI am Deimos, leader of\nthe Thirteen Dark Gods."
+d005:
+  who: Steiner
+  en: "Deimos… the guardian god of our Empire."
+c008:
+  who: caption
+  en: "As you know, we hid in here to\nescape the Destroyer Gods.\nThe Twelve Gods seem to have gone\nout to the far sea, but we meant\nto hide here, nearer the world\noutside, and watch what the\nDestroyer Gods would do."
+d006:
+  who: Steiner
+  en: "The Destroyer Gods vanished not long after."
+c009:
+  who: caption
+  en: "I know. But once we were in here,\nwe could not leave. We had thrown\nourselves into a single\nline of research."
+d007:
+  who: Steiner
+  en: "Research?"
+c010:
+  who: caption
+  en: "You know of Grima,\ndo you not?"
+d008:
+  who: Steiner
+  en: "Transforming one's own body, isn't it?"
+d009:
+  who: Steiner
+  en: "I too can transform both my arms and call forth the demon sword Asura."
+c011:
+  who: caption
+  en: "That is only the beginning.\nStill, for a human to summon\na sword… impressive. When we\nThirteen Dark Gods enter the\nGrima state, our bodies grow\nenormous and unleash\ntremendous energy."
+c012:
+  who: caption
+  en: "Gathered here, studying the\nDestroyer Gods' mutated state,\nwe discovered the source\nof their energy."
+c013:
+  who: caption
+  en: "We also found a way to use that\nenergy. The problem was what\nit would be used for."
+d010:
+  who: Steiner
+  en: "Naturally, you meant to use it in your war with the Twelve Gods."
+c014:
+  who: caption
+  en: "That was our first thought.\nBut then something unexpected\ncame to light, and some began\nto want that energy for\nanother purpose."
+d011:
+  who: Steiner
+  en: "Another purpose?"
+c015:
+  who: caption
+  en: "Even if I told you now, you\nwould not understand. In any\ncase, most of us, myself among\nthem, opposed it, but a few\ncaught us off guard,\noverpowered us,"
+c016:
+  who: caption
+  en: "and escaped this place. In our\ncenturies imprisoned here, all my\ncomrades died. I alone survived,\nto meet you."
+d012:
+  who: Steiner
+  en: "Absurd. You fought among yourselves and killed one another."
+c017:
+  who: caption
+  en: "Heh, I quite like your insolent\ntongue. I have never seen\na human look me in the eye\nand speak to me like that."
+d013:
+  who: Steiner
+  en: "So the Empire's last great treasure has come to nothing after all."
+c018:
+  who: caption
+  en: "What do you mean?"
+d014:
+  who: Steiner
+  en: "I came here to borrow your power and win back the Empire I lost."
+d015:
+  who: Steiner
+  en: "But all I find waiting is a feeble old man, bound and dying."
+c019:
+  who: caption
+  en: "And so you're disappointed?"
+d016:
+  who: Steiner
+  en: "It can't be helped. I didn't expect much anyway."
+c020:
+  who: caption
+  en: "So what will you do?"
+d017:
+  who: Steiner
+  en: "I'll do it myself, with my own strength."
+c021:
+  who: caption
+  en: "Just so. In this world, the only\nthing you can trust is yourself.\nOnce you begin to lean on\nsomething, you will never\ngrow strong."
+d018:
+  who: Steiner
+  en: "I see."
+c022:
+  who: caption
+  en: "In that spirit, I will give\nyou a gift."
+d019:
+  who: Steiner
+  en: "A gift?"
+c023:
+  who: caption
+  en: "I said we found the source of\nthe Destroyer Gods' power,\ndidn't I? Shut away here these\nhundreds of years, I have\nthought of only one thing:"
+c024:
+  who: caption
+  en: "a way to use Grima, the art of\ntransforming one's own body,\nto wield a power surpassing\neven the Destroyer Gods."
+d020:
+  who: Steiner
+  en: "Is such a thing possible?"
+c025:
+  who: caption
+  en: "Heh…\nI did not become leader of the\nThirteen Dark Gods merely by\nbeing the oldest."
+c026:
+  who: caption
+  en: "Now I will give that power to you.\nOf course, a mere human body\ncannot sustain the Grima state,\nso I give it along with all\nmy life energy!"
+d021:
+  who: Steiner
+  en: "What do you mean?"
+c027:
+  who: caption
+  en: "A being more powerful than\nany before it will be born."
+d022:
+  who: Steiner
+  en: "Why don't you use that power yourself?"
+c028:
+  who: caption
+  en: "When they overpowered us, every\nmuscle and nerve in our bodies\nwas severed, and we lay bound\nhere for centuries. However\nmighty the energy within, if the\nbody that must wield it is\ndestroyed, it is useless."
+c029:
+  who: caption
+  en: "Now, promise me just one thing,\nand I will pass on to you all my\nenergy and the secret of the\nUltimate Grima."
+d023:
+  who: Steiner
+  en: "A promise… I don't care to be bound by anything."
+c030:
+  who: caption
+  en: "Very well, call it a request.\nWhether you grant it or not\nis up to you."
+c031:
+  who: caption
+  en: "The request is simple:\nin our stead, slay\nthe four traitors."
+d024:
+  who: Steiner
+  en: "Who are they?"
+c032:
+  who: caption
+  en: "Diablo of the Moon,\nAlhasma of Wealth,\nEustacia of Ruin, and the one\nwho schemed all of this,\nBeramode of Conspiracy."
+d025:
+  who: Steiner
+  en: "How do I find them?"
+c033:
+  who: caption
+  en: "They will likely show themselves.\nNow, shall we begin?"

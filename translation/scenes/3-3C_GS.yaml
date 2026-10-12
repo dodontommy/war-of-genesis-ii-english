@@ -1,0 +1,163 @@
+# 3-3C_GS · The party sapped by Basi slimes; GS returns with roach weed. [7] is Joel.
+d000:
+  who: Duran
+  en: "Unbelievable."
+d001:
+  who: Duran
+  en: "All this trouble over mere slimes!"
+d002:
+  who: Rashid
+  en: "It's because nobody listened to GS!"
+d003:
+  who: Locarno
+  en: "Hmph. Even if that ranger had been here, it wouldn't have made any difference."
+d004:
+  who: Joel
+  en: "It's not my place to say, but we'd have done better to trust GS. He knows this land."
+d005:
+  who: Locarno
+  en: "Hey… you keep out of this!"
+d006:
+  who: Michael
+  en: "Locarno! Isn't that going too far?"
+d007:
+  who: Locarno
+  en: "Tch. Stay out of it, magician!"
+d008:
+  who: Iolin
+  en: "Everyone, calm down. If we don't keep our heads now, we'll never get through this."
+d009:
+  who: Duran
+  en: "Hmm… to break his contract over a thing like that… Did I misjudge the man?"
+d010:
+  who: GS
+  en: "Just as I thought, they're in trouble. I'd better go help them."
+d011:
+  who: GS
+  en: "The firebombs I have now are good for three throws."
+d012:
+  who: GS
+  en: "Slimes are weak to fire. Thrown near the Basi slimes, they'll take care of them all at once."
+d013:
+  who: Rashid
+  en: "Ugh… my head…"
+d014:
+  who: Duran
+  en: "Hmm… Somehow I feel sick to my stomach."
+d015:
+  who: Locarno
+  en: "Damn, what's wrong with me…"
+d016:
+  who: Iolin
+  en: "I can barely stay on my feet…"
+d017:
+  who: GS
+  en: "Come, let's get out of this cave!"
+d018:
+  who: GS
+  en: "This cave seems to lead south."
+d019:
+  who: GS
+  en: "Is everyone all right?"
+d020:
+  who: Iolin
+  en: "GS!"
+d021:
+  who: Iolin
+  en: "I thought you'd left… You came back."
+d022:
+  who: Locarno
+  en: "Tch!"
+d023:
+  who: GS
+  en: "Everyone, chew this herb."
+d024:
+  who: Rashid
+  en: "Huh? Grass?"
+d025:
+  who: Locarno
+  en: "Damn it, chewing grass? What are we, cattle?"
+d026:
+  who: GS
+  en: "Does your head hurt? Are you growing weaker?"
+d027:
+  who: Duran
+  en: "Hmm, I was just wondering why my strength was failing."
+d028:
+  who: Duran
+  en: "Is there some poison gas seeping out in this cave?"
+d029:
+  who: GS
+  en: "Not exactly. It's the cry of these Basi slimes…"
+d030:
+  who: GS
+  en: "Their ultrasonic cries paralyze the nerves of people and beasts."
+d031:
+  who: GS
+  en: "A little longer, and you wouldn't have been able to move a finger."
+d032:
+  who: GS
+  en: "This herb restores paralyzed nerves."
+d033:
+  who: Iolin
+  en: "Ah, I see."
+d034:
+  who: Iolin
+  en: "Thank you so much."
+d035:
+  who: Iolin
+  en: "GS, if you hadn't helped us…"
+d036:
+  who: Locarno
+  en: "Your Highness, we hired him precisely so he'd help us."
+d037:
+  who: Locarno
+  en: "He only does it for the money. There's no need to thank him so."
+d038:
+  who: GS
+  en: "It isn't about money. My duty is to guide you safely across the Gigantes Mountains."
+d039:
+  who: GS
+  en: "I only did what I had to."
+d040:
+  who: Joel
+  en: "I trust GS. If we want to get out of here alive…"
+d041:
+  who: Joel
+  en: "…we'd best do as he says."
+d042:
+  who: Michael
+  en: "I agree."
+d043:
+  who: Duran
+  en: "Thank you all the same, lad. Come, everyone, let's get out of this cave."
+d044:
+  who: GS
+  en: "Come, let's go back to the last cave."
+d045:
+  who: anyone
+  en: "Come, let's go through here to the next cave."
+d046:
+  who: GS
+  en: "Let's go in here."
+d047:
+  who: GS
+  en: "Take this! Deadly firebomb!"
+d048:
+  who: GS
+  en: "Come on! One more!"
+d049:
+  who: GS
+  en: "Hmm… I'd better save the last one, just in case."
+d050:
+  who: GS
+  en: "Come, let's get out of this cave."
+d051:
+  who: GS
+  en: "Ah… If only I'd come back to help them a little sooner…"
+d052:
+  who: GS
+  en: "Hmm…"
+d053:
+  who: Rashid
+  en: "Oh no, GS?!"

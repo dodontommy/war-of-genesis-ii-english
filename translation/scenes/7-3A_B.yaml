@@ -1,0 +1,16 @@
+# 7-3A_B · Wyvern Island, inland (variant room).
+d000:
+  who: anyone
+  en: "Let's go a little further into the island."
+d001:
+  who: anyone
+  en: "A cave here…?"
+d002:
+  who: anyone
+  en: "Let's go in here."
+d003:
+  who: anyone
+  en: "Let's go back to the beach."
+d004:
+  who: anyone
+  en: "To fall in a place like this…"

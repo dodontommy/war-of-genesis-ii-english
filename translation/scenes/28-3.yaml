@@ -1,0 +1,110 @@
+# 28-3 · The bridge: Steiner duels Kals. d027-d028 must match Ice's confession in 33-4 (hazards.md): "rode off alone and
+# abandoned the field". d032-d034 are an alternate exchange with Kals. [18] is Steiner, the Black Prince. [111] Hanzo, [100] Kals, [106] Kashtar.
+obj:
+  who: objective
+  en: "Drive back Kals"
+d000:
+  who: Steiner
+  en: "Once we cross this bridge, it's my castle."
+d001:
+  who: Hanzo
+  en: "Kals is guarding this place."
+d002:
+  who: Steiner
+  en: "I simply can't understand it. Why did Kals betray me?"
+d003:
+  who: Hanzo
+  en: "And yet, he helped me save Brother Bernstein…"
+d004:
+  who: Steiner
+  en: "Kals…"
+d005:
+  who: Kals
+  en: "Is that you, Your Highness?"
+d006:
+  who: Steiner
+  en: "It's been a long time, Kals."
+d007:
+  who: Kals
+  en: "I serve the Empire, and so does Your Highness."
+d008:
+  who: Kals
+  en: "Why not settle who holds this bridge with a single duel between us?"
+d009:
+  who: Steiner
+  en: "Best for both of us to avoid needless sacrifice."
+d010:
+  who: Steiner
+  en: "None of you is to step into this duel."
+d011:
+  who: Hanzo
+  en: "Understood."
+d012:
+  who: Kals
+  en: "As formidable as ever."
+d013:
+  who: Steiner
+  en: "I won by a hair."
+d014:
+  who: Steiner
+  en: "I don't know what happened to you, but I'm willing to let it all pass."
+d015:
+  who: Steiner
+  en: "I'll welcome you back. Won't you return to me?"
+d016:
+  who: Kals
+  en: "I'm sorry."
+d017:
+  who: Kals
+  en: "I have my own path."
+d018:
+  who: Kals
+  en: "Now, I'll take my leave……"
+d019:
+  who: Kals
+  en: "Everyone, fall back into the castle!"
+d020:
+  who: Steiner
+  en: "Truly worthy of being called the Empire's finest general."
+d021:
+  who: Kashtar
+  en: "But he lost to you and ran away, didn't he?"
+d022:
+  who: Steiner
+  en: "Winning or losing with the sword is a personal matter."
+d023:
+  who: Steiner
+  en: "A man who abandons his lord and his soldiers because he himself was beaten isn't fit to command."
+d024:
+  who: Steiner
+  en: "Kals is called the Empire's finest swordsman, a man who has almost never lost."
+d025:
+  who: Steiner
+  en: "His opponent was me, of course, but losing must still have been a great shock."
+d026:
+  who: Steiner
+  en: "Yet to keep steady, rally his men and prepare for a siege… not just anyone could do that."
+d027:
+  who: Steiner
+  en: "Long ago at Gratias, a certain prince challenged me. When I beat him, it broke his nerve,"
+d028:
+  who: Steiner
+  en: "and he rode off alone and abandoned the field. His army fell apart and was crushed."
+d029:
+  who: Kashtar
+  en: "So the finest swordsman and the best commander are two different things."
+d030:
+  who: Steiner
+  en: "That is the greatest difference between you and Kals."
+d031:
+  who: Steiner
+  en: "Once you overcome it, you'll rise to greater heights."
+d032:
+  who: Steiner
+  en: "It's been a long time, hasn't it… since we crossed swords like this?"
+d033:
+  who: Kals
+  en: "All this while, I've had no worthy opponent."
+d034:
+  who: Steiner
+  en: "Good. We'll talk later. First, let me see how much your swordsmanship has improved."

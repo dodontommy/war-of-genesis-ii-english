@@ -1,0 +1,20 @@
+# 27-2 · The bandits' den; Arcia accepts. Captions: the founding of the Republic (max 34 columns a line). Speakers
+# (global IDs): [75] Ariana, [72] Arcia.
+obj:
+  who: objective
+  en: "Wipe out the bandits' den!"
+d000:
+  who: Ariana
+  en: "So, have you made up your mind?"
+d001:
+  who: Arcia
+  en: "I've already steeled myself. But……"
+c000:
+  who: caption
+  en: "\n\nE.C. 1210, day 120"
+c001:
+  who: caption
+  en: "Free of the Empire, Curtis ended\ncenturies of monarchy and became\nthe only republic\non the continent."
+c002:
+  who: caption
+  en: "Arcia, leader of the Resistance\nand hero of the people, became\nits first president. He formed\na new army around the Resistance\nand swiftly restored order\nto troubled Curtis."

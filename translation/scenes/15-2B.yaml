@@ -1,0 +1,80 @@
+# 15-2B · The march through the desert: Muller, then Ende and Ennil, fall behind. Speakers (global IDs): [1] Iolin,
+# [3] Duran, [10] Kevin, [2] Rashid, [80] Erich, [23] Muller, [83] Ende, [90] Ennil.
+obj:
+  who: objective
+  en: "Advance east"
+d000:
+  who: Iolin
+  en: "This desert never ends… I'm worn out."
+d001:
+  who: Duran
+  en: "However far we go, nothing but endless sand and rock…"
+d002:
+  who: Duran
+  en: "If this keeps up, men will start falling out of the ranks. We must find another way…"
+d003:
+  who: Kevin
+  en: "Some of the soldiers already seem to be at their limit."
+d004:
+  who: Rashid
+  en: "It's really… too much… Maybe we should just retreat…"
+d005:
+  who: Erich
+  en: "Even if we retreat now, it's far too late."
+d006:
+  who: Erich
+  en: "We must keep advancing, even if it means leaving the stragglers behind!"
+d007:
+  who: Muller
+  en: "I've reached my limit… I can't go… any further…"
+d008:
+  who: Muller
+  en: "I'm sorry…"
+d009:
+  who: Rashid
+  en: "Muller…"
+d010:
+  who: Ende
+  en: "Ugh…"
+d011:
+  who: Ennil
+  en: "Ende!"
+d012:
+  who: Ennil
+  en: "Ah… your leg wound…"
+d013:
+  who: Ende
+  en: "The wound in my leg… The desert's hot wind has made it worse…"
+d014:
+  who: Ende
+  en: "Forgive me… I can't go on. Leave me and go."
+d015:
+  who: Ennil
+  en: "No… Ende…! I'll… I'll stay here with you, Ende!"
+d016:
+  who: Ennil
+  en: "Everyone, I'm sorry…"
+d017:
+  who: Rashid
+  en: "…Ende, and Ennil too…"
+d018:
+  who: Iolin
+  en: "We're down to half the force we set out with."
+d019:
+  who: Duran
+  en: "If this is Kasim's strategy, he's beaten us completely."
+d020:
+  who: Iolin
+  en: "Now the Machina are all we have left to count on."
+d021:
+  who: Duran
+  en: "If the enemy would only face us head-on, the odds would still be in our favor, but…"
+d022:
+  who: Duran
+  en: "Kasim's plan has us…"
+d023:
+  who: Iolin
+  en: "He's beaten us completely… And now…"
+d024:
+  who: Rashid
+  en: "Still no sign of the enemy…"

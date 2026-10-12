@@ -1,0 +1,29 @@
+# 27-1 · Bandits posing as the Resistance. Speakers (global IDs): [72] Arcia, [75] Ariana (the old Divine Archer;
+# jovial old man, "lad"); [3:29] a bandit.
+obj:
+  who: objective
+  en: "Wipe out the bandits of Curtis"
+d000:
+  who: Arcia
+  en: "Who goes there?"
+d001:
+  who: Bandit
+  en: "We're the Resistance, under General Arcia!"
+d002:
+  who: Bandit
+  en: "Everyone, hand all your money over to the Resistance!"
+d003:
+  who: Bandit
+  en: "You lot know all about General Arcia's reputation, don't you?"
+d004:
+  who: Ariana
+  en: "I'm so stunned I can't even speak."
+d005:
+  who: Arcia
+  en: "It's all my own failing."
+d006:
+  who: Ariana
+  en: "Can't be helped. We must reap what we've sown……"
+d007:
+  who: Arcia
+  en: "Come, let's go to the next bandit camp and deal with the rest of them."

@@ -1,0 +1,59 @@
+# 1-4 · Hamill and Mark find the Asura and an Imperial camp, and are spotted.
+# d015-d018 repeat d002-d006 for the other trigger route; keep them identical in substance.
+d000:
+  who: Hamill
+  en: "The trail leads this way."
+d001:
+  who: Mark
+  en: "Who in the world are these people?"
+d002:
+  who: Hamill
+  en: "Th… that's!"
+d003:
+  who: Mark
+  en: "An… an Asura!"
+d004:
+  who: Imperial Officer
+  en: "All of you, get ready to pull out. Quickly!"
+d005:
+  who: Hamill
+  en: "It's an Asura! An Imperial Machina!"
+d006:
+  who: Hamill
+  en: "What are the Imperials thinking, bringing a Machina to a place like this…?"
+d007:
+  who: Mark
+  en: "The Council's doing? Bringing in foreign troops against the Grand Duke's faction…?"
+d008:
+  who: Hamill
+  en: "Either way, this is serious. If it's seen as the Imperial army entering Bifrost uninvited…"
+d009:
+  who: Hamill
+  en: "…it could flare into a conflict between nations in an instant."
+d010:
+  who: Mark
+  en: "Handled right, this could give the Grand Duke's faction a chance to dissolve the Council."
+d011:
+  who: Imperial Officer
+  en: "Who goes there!"
+d012:
+  who: Mark
+  en: "Damn, they've spotted us!"
+d013:
+  who: Imperial Officer
+  en: "Grand Duke Mozel's rats! Seize them!"
+d014:
+  who: Mark
+  en: "Run for it!"
+d015:
+  who: Hamill
+  en: "Ah! That's…"
+d016:
+  who: Mark
+  en: "An… an Asura!"
+d017:
+  who: Mark
+  en: "It's an Asura! An Imperial Machina!"
+d018:
+  who: Hamill
+  en: "What are the Imperials thinking, marching a Machina all the way out here?"

@@ -1,0 +1,77 @@
+# 20-6C · The party slays the Fire Dragon; Clotho, who must now leave her village, joins. Speakers (global IDs):
+# [2] Rashid, [18] GS, [69] Clotho, [70] Ashram; [10:0] whoever lands the killing blow.
+d000:
+  who: Rashid
+  en: "The Fire Dragon!"
+d001:
+  who: GS
+  en: "Looks like we're not too late."
+d002:
+  who: Rashid
+  en: "It looks like a skeleton is fighting the Fire Dragon."
+d003:
+  who: GS
+  en: "A skeleton? I don't believe it!"
+d004:
+  who: GS
+  en: "Fearless or not, even skeletons would retreat before the Fire Dragon's overwhelming power!"
+d005:
+  who: GS
+  en: "Come on, let's save the girl!"
+d006:
+  who: Rashid
+  en: "A support Barrier could reduce the damage from the lava……"
+d007:
+  who: Clotho
+  en: "Ashram, look out!"
+d008:
+  who: anyone
+  en: "At last, the Fire Dragon's head is ours!"
+d009:
+  who: Rashid
+  en: "Were we too late?"
+d010:
+  who: Clotho
+  en: "Who are you?"
+d011:
+  who: Rashid
+  en: "We've come from the continent."
+d012:
+  who: Clotho
+  en: "Thank you for saving me, but the Fire Dragon……"
+d013:
+  who: Clotho
+  en: "The villagers won't let this go."
+d014:
+  who: Ashram
+  en: "Kraah…"
+d015:
+  who: Clotho
+  en: "Don't worry, Ashram. This is my fault."
+d016:
+  who: Clotho
+  en: "If the villagers cast me out, I'll go. If they curse me, I'll bear it."
+d017:
+  who: Rashid
+  en: "The people will be angry because we killed the Fire Dragon?"
+d018:
+  who: Rashid
+  en: "They sacrifice living people, and then they're angry at us? That's outrageous!"
+d019:
+  who: Clotho
+  en: "It's the village's tradition. There's nothing to be done."
+d020:
+  who: Clotho
+  en: "I've caused you all trouble you never asked for."
+d021:
+  who: GS
+  en: "Since things have come to this, won't you help us?"
+d022:
+  who: GS
+  en: "If life in the village will be hard for you, leave with us."
+d023:
+  who: Clotho
+  en: "By our tradition, we may never leave the village, but……"
+d024:
+  who: Clotho
+  en: "Perhaps it was fate that things turned out this way."

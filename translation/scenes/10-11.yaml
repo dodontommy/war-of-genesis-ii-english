@@ -1,0 +1,22 @@
+# 10-11 · see the matching 9- scene (shared lines carry identical English).
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Iolin
+  en: "It seems we're not too late."
+d001:
+  who: Duran
+  en: "We must strike their rear at once and aid the Astanian army."
+d002:
+  who: Robel
+  en: "Sir! Enemies have appeared behind us."
+d003:
+  who: Graham
+  en: "What on earth happened to our air support?"
+d004:
+  who: Graham
+  en: "Ugh…… My Machina, destroyed!"
+d005:
+  who: Graham
+  en: "You'll pay for this!"

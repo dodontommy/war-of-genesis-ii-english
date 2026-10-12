@@ -1,0 +1,75 @@
+# 7-8 · Six days after taking the fortress: Kashtar returns with the Asura. Speakers (global IDs):
+# [72] Arcia, [106] Kashtar; [1:n] resistance fighters; [12:0] whichever Imperial soldier attacks Arcia.
+# "For the freedom of Curtis!" is a locked recurring line.
+c000:
+  who: caption
+  en: "Day 6 of the fortress occupation"
+d000:
+  who: Arcia
+  en: "Now the enemy will come at us with overwhelming force."
+d001:
+  who: Arcia
+  en: "Hold them off as long as we can, then retreat with the fewest losses. That is victory."
+d002:
+  who: Arcia
+  en: "It will be a hard battle, but I ask every one of you to give your best."
+d003:
+  who: Arcia
+  en: "For the freedom of Curtis!"
+d004:
+  who: resistance fighter
+  en: "For freedom!"
+d005:
+  who: resistance fighter
+  en: "Long live Curtis!"
+d006:
+  who: resistance fighter
+  en: "Long live Arcia's Liberation Army!"
+d007:
+  who: Arcia
+  en: "Rain…"
+d008:
+  who: resistance fighter
+  en: "The Imperial main force has reached the fortress gates!"
+d009:
+  who: Arcia
+  en: "So it has come…"
+d010:
+  who: Arcia
+  en: "Everyone, stay calm, hold your positions and do your duty!"
+d011:
+  who: Kashtar
+  en: "Prepare yourself, Arcia!"
+d012:
+  who: Kashtar
+  en: "No more mercy! I'll show you hell!"
+d013:
+  who: Kashtar
+  en: "Now! Advance!"
+c001:
+  who: caption
+  en: "Arcia's Curtis resistance\ncrumbles before the Empire's\nMachina-led counterattack."
+c002:
+  who: caption
+  en: "Driven from the fortress,\nthey find even their headquarters\nsurrounded."
+d014:
+  who: Imperial soldier
+  en: "So you're Arcia! Die!"
+d015:
+  who: Arcia
+  en: "Too slow! That won't bring me down!"
+d016:
+  who: Arcia
+  en: "You're still too green!"
+d017:
+  who: Imperial soldier
+  en: "Gaah!"
+d018:
+  who: Arcia
+  en: "I can't afford to fall in a place like this!"
+d019:
+  who: Arcia
+  en: "They're far stronger than I thought… If we don't retreat quickly…"
+d020:
+  who: Arcia
+  en: "Their first wave is broken. Now's our chance. All units, fall back to base!"

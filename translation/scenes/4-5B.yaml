@@ -1,0 +1,71 @@
+# 4-5B · The second wave; rattan armor. [10] and [13] are minor allies (Holy Knights).
+# Speakers (global IDs): [18] GS, [1] Iolin, [3] Duran, [4] Locarno.
+d000:
+  who: Locarno
+  en: "Aren't the barbarians here yet?"
+d001:
+  who: Duran
+  en: "I can feel it. The enemy is close."
+d002:
+  who: Duran
+  en: "The moment we make any move, they'll attack."
+d003:
+  who: Locarno
+  en: "If we move, you say?"
+d004:
+  who: Locarno
+  en: "Damn you, barbarians! Stop hiding like cowards and show yourselves!"
+d005:
+  who: Duran
+  en: "Just as I thought…"
+d006:
+  who: Iolin
+  en: "Locarno, back inside the fortress, now!"
+d007:
+  who: Duran
+  en: "Their armor seems unusual."
+d008:
+  who: GS
+  en: "That's the Kelifers' pride: rattan armor."
+d009:
+  who: Duran
+  en: "Rattan armor?"
+d010:
+  who: GS
+  en: "Special armor made from hard northern wood, soaked in oil and dried in the shade."
+d011:
+  who: GS
+  en: "It's lighter than ordinary armor and makes them harder to hit."
+d012:
+  who: GS
+  en: "But it has one weakness: fire."
+d013:
+  who: Locarno
+  en: "What, now it's snowing too? Even the weather's against us."
+d014:
+  who: Iolin
+  en: "BLIZZARD STORM!!!!"
+d015:
+  who: Iolin
+  en: "Everyone, a little more effort! Let's crush them!"
+d016:
+  who: Iolin
+  en: "No!"
+d017:
+  who: Holy Knight
+  en: "Now can we move?"
+d018:
+  who: GS
+  en: "Not yet. There must be far more Kelifers fit to fight nearby."
+d019:
+  who: Holy Knight
+  en: "\"Able to fight\"…? You mean… everyone who can fight will…?"
+d020:
+  who: GS
+  en: "That's the Kelifer way. They fight until either they or their enemy can't fight anymore."
+d021:
+  who: Locarno
+  en: "They cling like leeches! Relentless."
+d022:
+  who: GS
+  en: "In any case, we mustn't relax yet."

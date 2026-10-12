@@ -1,0 +1,59 @@
+# 31-1 · Bifrost falling: Sara stays behind so Strider and May can escape with the young Grand Duke ("His Grace").
+# Speakers (global IDs): [7] Joel, [119] Sara (commanding to May), [118] Strider, [120] May.
+d000:
+  who: Joel
+  en: "Don't worry about His Grace. We'll protect him."
+d001:
+  who: Sara
+  en: "Strider, take care of His Grace."
+d002:
+  who: Strider
+  en: "What are you saying? Come with us, Sara!"
+d003:
+  who: Sara
+  en: "No. If we go on like this, the Black Prince will catch us all."
+d004:
+  who: Sara
+  en: "While I hold off the Black Prince, you must get His Grace to Dagal…"
+d005:
+  who: Strider
+  en: "Sara!"
+d006:
+  who: Strider
+  en: "I can't! No… I can't lose you!"
+d007:
+  who: Sara
+  en: "Strider…"
+d008:
+  who: Sara
+  en: "May!"
+d009:
+  who: May
+  en: "Yes?"
+d010:
+  who: Sara
+  en: "You've been with me since you were little. You're like a part of me."
+d011:
+  who: May
+  en: "Lady Sara……"
+d012:
+  who: Sara
+  en: "From now on, serve His Grace and Strider in my place."
+d013:
+  who: May
+  en: "I'll stay here with you, Lady Sara!"
+d014:
+  who: Sara
+  en: "Then what becomes of His Grace, and of our country's future?"
+d015:
+  who: Sara
+  en: "To give one's life for one's country is a soldier's first duty."
+d016:
+  who: Sara
+  en: "I trust you'll do well without me."
+d017:
+  who: Strider
+  en: "Sara…"
+d018:
+  who: Strider
+  en: "No……"

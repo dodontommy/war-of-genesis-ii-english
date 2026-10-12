@@ -1,0 +1,81 @@
+# 2-4A · The convoy battle. Iolin leads the front, Duran (with Rashid) the rear.
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [5] Michael;
+# [2:5] is the Imperial convoy leader, [2:6] an Imperial soldier.
+obj:
+  who: objective
+  en: "Seize the Scepter of Glory before it reaches the Empire"
+d000:
+  who: convoy leader
+  en: "Once we're through this forest, we join the main force. Keep your spirits up, men!"
+d001:
+  who: Duran
+  en: "At last, here they come."
+d002:
+  who: Rashid
+  en: "I'd better signal Sister."
+d003:
+  who: Iolin
+  en: "The convoy seems to have arrived."
+d004:
+  who: Locarno
+  en: "Let's wait until the convoy is fully surrounded, then attack."
+d005:
+  who: Iolin
+  en: "Now! All forces, attack!"
+d006:
+  who: Iolin
+  en: "We are Pendragon's Holy Knights! Imperials, let my blade wash away your sins. Go meekly to hell!"
+d007:
+  who: Imperial soldier
+  en: "What?! An ambush!"
+d008:
+  who: Duran
+  en: "Now, we close in too! Surround them!"
+d009:
+  who: Michael
+  en: "My Fire Field spell can strike several enemies at once."
+d010:
+  who: Iolin
+  en: "Good. And in a pinch, I'll use my ultimate technique: Blizzard Storm!"
+d011:
+  who: Duran
+  en: "At last, the Scepter of Glory is ours."
+d012:
+  who: Duran
+  en: "Further losses would be pointless. Let us all fall back."
+d013:
+  who: Iolin
+  en: "No. I won't let the Imperials leave here alive."
+d014:
+  who: Iolin
+  en: "We wipe them out, and then we withdraw."
+d015:
+  who: Duran
+  en: "Your Highness…"
+d016:
+  who: Iolin
+  en: "This won't do!"
+d017:
+  who: Iolin
+  en: "BLIZZARD STORM!!!"
+d018:
+  who: Duran
+  en: "Your Highness! Using your ultimate technique so recklessly is dangerous!"
+d019:
+  who: Iolin
+  en: "I'm fine. This much is nothing…"
+d020:
+  who: Duran
+  en: "What strength of will. As ever."
+d021:
+  who: Iolin
+  en: "Was restoring Pendragon only a passing dream…?"
+d022:
+  who: Duran
+  en: "The enemy has been wiped out."
+d023:
+  who: Iolin
+  en: "Now, let's get out of here."
+d024:
+  who: Locarno
+  en: "I don't like how much time we've lost here."

@@ -1,0 +1,34 @@
+# 26-0 · Leaving Deimos after a hundred days. Deimos speaks in captions (max 34 columns a line). [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos).
+c000:
+  who: caption
+  en: "A hundred days have passed."
+c001:
+  who: caption
+  en: "So you'll be leaving now?"
+d000:
+  who: Steiner
+  en: "I will."
+c002:
+  who: caption
+  en: "And you mean to start a war\nall on your own?"
+d001:
+  who: Steiner
+  en: "First, I must gather my old men."
+c003:
+  who: caption
+  en: "Yes…\nBest not to rush."
+d002:
+  who: Steiner
+  en: "Will we meet again?"
+c004:
+  who: caption
+  en: "Heh. Do you still not understand?\nMy power is my soul.\nIt fills you, so I am\nalways with you."
+d003:
+  who: Steiner
+  en: "These hundred days with you, I will never forget as long as I live."
+c005:
+  who: caption
+  en: "Heh, that doesn't sound like you.\nNow, go."
+d004:
+  who: Steiner
+  en: "Farewell, then……"

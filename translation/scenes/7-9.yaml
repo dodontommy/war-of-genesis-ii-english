@@ -1,0 +1,56 @@
+# 7-9 · Rescuing Arcia, surrounded at the hideout. Speakers (global IDs): [18] GS, [2] Rashid, [3] Duran,
+# [72] Arcia; [10:0] whichever resistance fighter is reached. d004-d006, d010-d011 are failure branches.
+obj:
+  who: objective
+  en: "Rescue Arcia from the Imperial siege!"
+d000:
+  who: Rashid
+  en: "Do you think Arcia's still safe?"
+d001:
+  who: GS
+  en: "He can probably hold out for now."
+d002:
+  who: GS
+  en: "Machina can't easily enter such rough terrain, so the Empire will have sent only infantry."
+d003:
+  who: Duran
+  en: "Come, let's break through the Imperial siege and rescue Arcia."
+d004:
+  who: Arcia
+  en: "Ngh… So it ends like this…"
+d005:
+  who: Rashid
+  en: "Oh no! Arcia!"
+d006:
+  who: GS
+  en: "This is a disaster…! We couldn't save General Arcia…"
+d007:
+  who: anyone
+  en: "General Arcia!"
+d008:
+  who: Arcia
+  en: "Ah… You came…!"
+d009:
+  who: anyone
+  en: "Come, let's break through their siege!"
+d010:
+  who: Duran
+  en: "The dream of Pendragon's revival…"
+d011:
+  who: Arcia
+  en: "The dream of a free Curtis…"
+d012:
+  who: Rashid
+  en: "We did it! We beat them all!"
+d013:
+  who: Duran
+  en: "Thank goodness we weren't too late."
+d014:
+  who: Arcia
+  en: "Yes, thank you. Thanks to you, the operation succeeded."
+d015:
+  who: GS
+  en: "Even so, we're not safe yet. Let's get out of here quickly."
+d016:
+  who: Arcia
+  en: "Yes, this way, then…"

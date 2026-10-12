@@ -1,0 +1,171 @@
+# 5-3 · Beradin orders Kals to murder Bernstein; Hanzo confronts Kals, and they plan Operation Switch.
+# Speakers (global IDs): [100] Kals, [99] Beradin, [111] Hanzo; [2:5] a dark knight. d022 says 베라딘 but means
+# Bernstein (source error). Kals and Hanzo are sworn brothers among the Seven Champions (형님 = "brother").
+d000:
+  who: Kals
+  en: "You men, wait here a moment."
+d001:
+  who: dark knight
+  en: "Yes, sir."
+d002:
+  who: Beradin
+  en: "You have done well, General Kals."
+d003:
+  who: Kals
+  en: "Your Excellency, to come all this way yourself… What brings you here?"
+d004:
+  who: Beradin
+  en: "Do you still feel any attachment to the Seven Champions?"
+d005:
+  who: Kals
+  en: "What do you mean?"
+d006:
+  who: Beradin
+  en: "If I were to order the Seven Champions put to death, could you carry it out?"
+d007:
+  who: Beradin
+  en: "Too much to ask, I suppose?"
+d008:
+  who: Kals
+  en: "No. I have sworn my loyalty to Your Excellency."
+d009:
+  who: Kals
+  en: "If Your Excellency commands it, old friendships will not stand in the way."
+d010:
+  who: Beradin
+  en: "Good. Then you can carry out the task I have in mind."
+d011:
+  who: Kals
+  en: "You mean to do away with the Seven Champions?"
+d012:
+  who: Beradin
+  en: "The others aside, Bernstein, our commander in Curtis, cannot be allowed to live."
+d013:
+  who: Beradin
+  en: "He let Pendragon's princess slip away. And now he is stirring up the people of Curtis…"
+d014:
+  who: Beradin
+  en: "…against the Empire, it seems."
+d015:
+  who: Kals
+  en: "My brother Bernstein is so well loved that people gather to him of their own accord…"
+d016:
+  who: Beradin
+  en: "And is that not itself an act against the Empire?"
+d017:
+  who: Beradin
+  en: "An occupying army must be feared."
+d018:
+  who: Beradin
+  en: "Behind Bernstein's conduct lurks a rebel plot."
+d019:
+  who: Kals
+  en: "Surely not… Has proof been found?"
+d020:
+  who: Beradin
+  en: "The agents I sent to Curtis have reported it."
+d021:
+  who: Beradin
+  en: "He has met Arcia, leader of the Curtis rebels, several times in secret."
+d022:
+  who: Beradin
+  en: "Bernstein is a hero of the Empire. An open execution would serve neither him nor us."
+d023:
+  who: Beradin
+  en: "So I am asking this of you."
+d024:
+  who: Beradin
+  en: "Go to Curtis at once and kill Bernstein."
+d025:
+  who: Beradin
+  en: "And make it look like the work of the rebels."
+d026:
+  who: Beradin
+  en: "This affair will also give us a fine pretext to crush the rebels."
+d027:
+  who: Kals
+  en: "Understood."
+d028:
+  who: Beradin
+  en: "Then I leave it to you."
+d029:
+  who: Kals
+  en: "Who's there!"
+d030:
+  who: Hanzo
+  en: "The setting moon rests upon the blade; from darkness, the Black Shadows bring the world to ruin."
+d031:
+  who: Hanzo
+  en: "It's me, Kals."
+d032:
+  who: Kals
+  en: "Brother Hanzo. So it was you."
+d033:
+  who: Hanzo
+  en: "Do you truly mean to betray your brothers?"
+d034:
+  who: Kals
+  en: "What do you mean?"
+d035:
+  who: Hanzo
+  en: "I overheard your conversation just now."
+d036:
+  who: Kals
+  en: "I thought it was you. You were in the tree to the southeast, weren't you?"
+d037:
+  who: Hanzo
+  en: "You knew?"
+d038:
+  who: Kals
+  en: "Lord Beradin likely sensed you as well."
+d039:
+  who: Kals
+  en: "I've met no one so formidable since His Highness the Black Prince."
+d040:
+  who: Hanzo
+  en: "Why are you loyal to a man like that?"
+d041:
+  who: Kals
+  en: "You and the others don't yet know his hidden power."
+d042:
+  who: Kals
+  en: "His hidden power may even surpass the Black Prince in his prime."
+d043:
+  who: Hanzo
+  en: "So, for fear of Beradin, you'll kill our eldest brother Bernstein with your own hands?"
+d044:
+  who: Kals
+  en: "Of course I can't do that."
+d045:
+  who: Hanzo
+  en: "Even though that means defying your superior, Beradin?"
+d046:
+  who: Kals
+  en: "That's why, in truth, I was waiting for you."
+d047:
+  who: Kals
+  en: "I need your Black Shadow Corps to help me."
+d048:
+  who: Hanzo
+  en: "What do you intend?"
+d049:
+  who: Kals
+  en: "Operation Switch. What Lord Beradin really wants is a pretext to crush the Curtis rebels."
+d050:
+  who: Kals
+  en: "Bernstein's death is only the excuse. He won't look too closely at the death itself."
+d051:
+  who: Hanzo
+  en: "So you'd use the Black Shadows to work a deception."
+d052:
+  who: Kals
+  en: "We'll put a suitable double in Bernstein's place. You must spirit the real man away."
+d053:
+  who: Hanzo
+  en: "Fine. That kind of work is the Black Shadows' specialty."
+d054:
+  who: Kals
+  en: "Then I'm counting on you, brother."
+d055:
+  who: Hanzo
+  en: "We'll work out the details when we reach Curtis."

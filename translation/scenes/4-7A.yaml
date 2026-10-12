@@ -1,0 +1,185 @@
+# 4-7A · GS catches up with Iolin. File order: the confession (d001-d038) is stored first but plays
+# after the reunion (d039-d060). Speakers: [18] GS, [1] Iolin.
+d000:
+  who: GS
+  en: "I must find Her Highness quickly…"
+d001:
+  who: Iolin
+  en: "Is it something you can't talk about? I'm sorry, I shouldn't have asked."
+d002:
+  who: GS
+  en: "Ah, no. Not at all."
+d003:
+  who: GS
+  en: "It's not that I can't talk about it… The truth is, I have no memory of my past."
+d004:
+  who: Iolin
+  en: "What?"
+d005:
+  who: GS
+  en: "My memories were wiped away. By some shock, probably…"
+d006:
+  who: GS
+  en: "What I remember now only goes back five years."
+d007:
+  who: GS
+  en: "My mentor as a ranger was an old ranger named Anagi…"
+d008:
+  who: GS
+  en: "He found me unconscious in the mountains and saved me."
+d009:
+  who: GS
+  en: "Thanks to him, I've been able to live a new life ever since."
+d010:
+  who: GS
+  en: "Most of what I know as a ranger, I learned from him."
+d011:
+  who: Iolin
+  en: "Then you remember nothing from before?"
+d012:
+  who: GS
+  en: "No. Sometimes a headache brings back something hazy, almost within reach…"
+d013:
+  who: GS
+  en: "But I've given up on getting my old memories back."
+d014:
+  who: GS
+  en: "I've traveled through many countries since then and met many people."
+d015:
+  who: GS
+  en: "Not one of them knew who I used to be."
+d016:
+  who: GS
+  en: "I doubt I ever had a brother."
+d017:
+  who: GS
+  en: "Probably just a drifter with no family at all."
+d018:
+  who: GS
+  en: "Or maybe an Imperial spy…"
+d019:
+  who: Iolin
+  en: "No, that can't be. And even if you had been an Imperial spy…"
+d020:
+  who: Iolin
+  en: "The man here now is simply Gray Scavenger. Simply GS."
+d021:
+  who: Iolin
+  en: "Don't dwell on who you might have been."
+d022:
+  who: Iolin
+  en: "Even if your memories come back one day, and you find your old self…"
+d023:
+  who: Iolin
+  en: "…as long as you keep the heart you have now, you will still be GS. Still you."
+d024:
+  who: Iolin
+  en: "Don't let the past bind you."
+d025:
+  who: GS
+  en: "Heh. I'm grateful, Your Highness, but there was no need to get so worked up…"
+d026:
+  who: Iolin
+  en: "Oh… was I?"
+d027:
+  who: GS
+  en: "I wish you'd let your feelings show like this more often, instead of hiding them."
+d028:
+  who: Iolin
+  en: "Well… talking with you, I somehow felt at ease…"
+d029:
+  who: Iolin
+  en: "Being with you feels like being with my older brothers, somehow."
+d030:
+  who: Iolin
+  en: "Seeing how Rashid follows you, I feel it all the more."
+d031:
+  who: GS
+  en: "Your Highness… you honor me too much…!"
+d032:
+  who: Iolin
+  en: "GS, don't. I'm tired of hearing \"Your Highness\"."
+d033:
+  who: Iolin
+  en: "You're not my retainer. Must you call me that? Just call me Iolin."
+d034:
+  who: GS
+  en: "I don't care for formality either. But if I called you that, Locarno and Duran…"
+d035:
+  who: GS
+  en: "…would probably try to kill me."
+d036:
+  who: Iolin
+  en: "All right. I don't want to make things hard for you…"
+d037:
+  who: Iolin
+  en: "But when we're alone, you must call me Iolin."
+d038:
+  who: Iolin
+  en: "On to the next level."
+d039:
+  who: GS
+  en: "Hm? Your Highness!"
+d040:
+  who: Iolin
+  en: "Ah, GS! How did you get here…?"
+d041:
+  who: Iolin
+  en: "Did you follow us?"
+d042:
+  who: GS
+  en: "Didn't you come with Locarno?"
+d043:
+  who: Iolin
+  en: "Yes, but we split up partway to search…"
+d044:
+  who: GS
+  en: "Hmm… Then did Locarno go further down?"
+d045:
+  who: Iolin
+  en: "Was there no one on the floor above?"
+d046:
+  who: GS
+  en: "No, no one…"
+d047:
+  who: Iolin
+  en: "Strange. Did he really go down ahead of me?"
+d048:
+  who: GS
+  en: "I have a bad feeling about this."
+d049:
+  who: GS
+  en: "In any case, finding the prince comes first…"
+d050:
+  who: Iolin
+  en: "Rashid…"
+d051:
+  who: GS
+  en: "Don't worry too much. Hearts as pure as the prince's are truly rare."
+d052:
+  who: GS
+  en: "Even monsters seldom touch someone who means them no harm."
+d053:
+  who: Iolin
+  en: "…Thank you."
+d054:
+  who: GS
+  en: "No, I'm not just saying it to comfort you. It's true."
+d055:
+  who: Iolin
+  en: "That's not what I meant. I meant for saving Rashid at the Kelifer fortress yesterday…"
+d056:
+  who: Iolin
+  en: "I never even thanked you properly."
+d057:
+  who: GS
+  en: "Ah, that… He felt like a little brother to me, I suppose…"
+d058:
+  who: Iolin
+  en: "Do you have a brother?"
+d059:
+  who: GS
+  en: "Come to think of it, in all these days together, I've told you nothing about myself."
+d060:
+  who: GS
+  en: "Knowing little of others and letting them know little of me was easier. It became a habit."

@@ -1,0 +1,22 @@
+# 4-9A · The cave to Dagal. Death lines at the end. Speakers: [18] GS, [1] Iolin, [4] Locarno.
+d000:
+  who: GS
+  en: "Once we're through this cave, we'll be in Dagal."
+d001:
+  who: Iolin
+  en: "Our long journey will soon be over."
+d002:
+  who: Locarno
+  en: "Let's hurry. I've had it with caves like this."
+d003:
+  who: GS
+  en: "Come, we're almost outside."
+d004:
+  who: anyone
+  en: "Dagal, at last!"
+d005:
+  who: Iolin
+  en: "Dagal… was so close…"
+d006:
+  who: Iolin
+  en: "Oh no, GS!"

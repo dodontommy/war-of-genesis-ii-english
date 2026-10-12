@@ -1,0 +1,40 @@
+# 35-0 · Captions (max 34 columns a line, dated "E.C."), then the Imperial camp. [18] is Steiner, the Black Prince. [111] Hanzo, [106] Kashtar.
+c000:
+  who: caption
+  en: "\nE.C. 1212, day 10"
+c001:
+  who: caption
+  en: "The Empire's great army,\nled by the Black Prince, gathered\nin Cyrups and began preparing to\nattack Thunderdoom Fortress."
+c002:
+  who: caption
+  en: "Against it, Prince Rashid's\nSilver Arrow defied the Empire's\nexpectation of a siege, massing\non the Gratias Plain for\na great pitched battle."
+d000:
+  who: Steiner
+  en: "Are we nearing Gratias?"
+d001:
+  who: Steiner
+  en: "What is Silver Arrow doing?"
+d002:
+  who: Hanzo
+  en: "Silver Arrow, too, is gathering its forces on the far side of the Gratias Plain."
+d003:
+  who: Steiner
+  en: "Such confidence! Leaving the safety of a fortress to meet us head-on!"
+d004:
+  who: Kashtar
+  en: "Our opponent is Prince Rashid, who has never lost to the Empire."
+d005:
+  who: Kashtar
+  en: "Their morale seems every bit as high as ours."
+d006:
+  who: Steiner
+  en: "I'd very much like to meet this Rashid."
+d007:
+  who: Hanzo
+  en: "It's been a long time since you wore your helmet, Your Highness."
+d008:
+  who: Steiner
+  en: "Before a great war, it can't hurt the men's morale to see me as I used to be."
+d009:
+  who: Kashtar
+  en: "Quite right. The sight of Your Highness in full armor will raise the whole army's morale."

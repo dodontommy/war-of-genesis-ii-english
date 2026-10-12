@@ -1,0 +1,59 @@
+# 28-4 · Beradin in the Dark Castle; he warps away. [18] is Steiner, the Black Prince. [99] Beradin (quiet, courtly, sardonic; never cackling),
+# [111] Hanzo, [106] Kashtar.
+d000:
+  who: Beradin
+  en: "It's been a long time, Steiner!"
+d001:
+  who: Steiner
+  en: "So you've finally shown yourself, Beradin. How long has it been?"
+d002:
+  who: Beradin
+  en: "I never imagined you'd survive that inferno high in the sky."
+d003:
+  who: Steiner
+  en: "Beradin…… Why did you betray me?"
+d004:
+  who: Steiner
+  en: "Did you want a position higher than Chancellor?"
+d005:
+  who: Beradin
+  en: "Because you were smarter than I needed you to be."
+d006:
+  who: Beradin
+  en: "If you'd been just a little more foolish, we could both have lived in comfort…"
+d007:
+  who: Steiner
+  en: "What exactly are you plotting?"
+d008:
+  who: Beradin
+  en: "That's none of your concern!"
+d009:
+  who: Steiner
+  en: "Fine. In any case, do you think you'll leave here alive?"
+d010:
+  who: Beradin
+  en: "Heh… I have no further attachment to this place anyway."
+d011:
+  who: Beradin
+  en: "No sooner met than parted. Farewell, Steiner!"
+d012:
+  who: Steiner
+  en: "What?!"
+d013:
+  who: Hanzo
+  en: "He warped away."
+d014:
+  who: Steiner
+  en: "Unbelievable."
+d015:
+  who: Steiner
+  en: "No ordinary warp could get anyone out of here……"
+d016:
+  who: Steiner
+  en: "Beradin's presence vanished in an instant."
+d017:
+  who: Kashtar
+  en: "Your Highness has taken back your castle."
+d018:
+  who: Steiner
+  en: "Somehow I feel like I've been played."

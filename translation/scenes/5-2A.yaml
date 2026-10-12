@@ -1,0 +1,44 @@
+# 5-2A · The pyramid's upper floor and the Destroyer Statue.
+# Speakers (global IDs): [100] Kals, [115] Kasim; [10:0] is whoever triggers the event. d008 is Kasim's death line.
+obj:
+  who: objective
+  en: "Wipe out every spirit so the Destroyer Statue can be moved"
+d000:
+  who: Kasim
+  en: "The Destroyer Statue is here, I'm sure of it."
+d001:
+  who: Kals
+  en: "So if I deal with the guardians here, we can move it?"
+d002:
+  who: anyone
+  en: "The Destroyer Statue!"
+d003:
+  who: Kasim
+  en: "Kals! Use your World Breaker, now!"
+d004:
+  who: Kals
+  en: "So this is the Destroyer Statue!"
+d005:
+  who: Kasim
+  en: "Let's finish off the guardians and move it."
+d006:
+  who: anyone
+  en: "Is there any need to go higher? The Destroyer Statue is on this floor, I'm sure of it."
+d007:
+  who: Kals
+  en: "Not bad. However!"
+d008:
+  who: Kasim
+  en: "So laying hands on a Destroyer Statue really does defy the gods…"
+d009:
+  who: Kasim
+  en: "Thanks to you, we have the Destroyer Statue safe in our hands."
+d010:
+  who: Kals
+  en: "It's bound for Lord Beradin in any case, so I could do no less than my best."
+d011:
+  who: Kasim
+  en: "I'll send the Destroyer Statue to the Empire with an escort of assassins."
+d012:
+  who: Kals
+  en: "Then I can return to the Empire with my mind at ease."

@@ -1,0 +1,20 @@
+# 7-3C · The wyverns' nest and the Imperial Dark Wyvern. Speakers (global IDs): [18] GS, [2] Rashid,
+# [3] Duran.
+d000:
+  who: GS
+  en: "The one in the middle is an Imperial Dark Wyvern…? It shouldn't be here."
+d001:
+  who: Rashid
+  en: "Could the Dark Wyvern be what's making the wild wyverns so savage?"
+d002:
+  who: Duran
+  en: "Let's concentrate on the Dark Wyvern and bring it down, then see how the others react."
+d003:
+  who: Rashid
+  en: "Maybe it's because we're on an island, but the weather is so fickle…!"
+d004:
+  who: Duran
+  en: "The Dark Wyvern is down."
+d005:
+  who: Rashid
+  en: "Good. Our objective here is complete, so let's continue our original mission."

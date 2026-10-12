@@ -1,0 +1,44 @@
+# 39-0 · Captions (E.C. dating), then the secret army assembles. [18] speaks courteously to all here. Speakers (global
+# IDs): [18] Steiner, [106] Kashtar, [109] Agassi, [29] Alcion, [119] Sara, [115] Kasim, [32] Vishnu, [111] Hanzo.
+c000:
+  who: caption
+  en: "\nE.C. 1212, day 150.\nThe long standoff was over, and\nthe Black Prince's army at last\nmarched on Thunderdoom Fortress,\nheld by Silver Arrow."
+c001:
+  who: caption
+  en: "\nWith the mercenaries suddenly\ngone, and its supply lines cut by\ndefeat at sea, Silver Arrow\nreadied itself for a final battle."
+d000:
+  who: Steiner
+  en: "Is everyone here?"
+d001:
+  who: Kashtar
+  en: "Everyone except Brother Bernstein, who is inside Thunderdoom Fortress."
+d002:
+  who: Agassi
+  en: "It feels a little awkward to wear clothes that cover me up, after so long."
+d003:
+  who: Steiner
+  en: "I know it's frustrating to hide who you are."
+d004:
+  who: Steiner
+  en: "For my sake, please bear with it a little longer."
+d005:
+  who: Alcion
+  en: "Still, I could hardly believe you were the Black Prince."
+d006:
+  who: Sara
+  en: "But when you fought me as the Black Prince that time, I sensed something of GS in you."
+d007:
+  who: Kasim
+  en: "Heh heh heh… Us, the Phantom Corps we'd only heard rumors of. What a strange world."
+d008:
+  who: Vishnu
+  en: "Now that Your Highness has set his heart on it, peace may come to this continent at last."
+d009:
+  who: Steiner
+  en: "Are we ready to make our entrance?"
+d010:
+  who: Hanzo
+  en: "Heh heh heh…… Once Lord Bernstein is back from Thunderdoom,"
+d011:
+  who: Hanzo
+  en: "everything will be ready."

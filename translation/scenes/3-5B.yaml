@@ -1,0 +1,58 @@
+# 3-5B · see the matching 4-x scene.
+d000:
+  who: Locarno
+  en: "Aren't the barbarians here yet?"
+d001:
+  who: Duran
+  en: "I can feel it. The enemy is close."
+d002:
+  who: Duran
+  en: "The moment we make any move, they'll attack."
+d003:
+  who: Locarno
+  en: "If we move, you say?"
+d004:
+  who: Locarno
+  en: "Damn you, barbarians! Stop hiding like cowards and show yourselves!"
+d005:
+  who: Duran
+  en: "Just as I thought…"
+d006:
+  who: Iolin
+  en: "Locarno, back inside the fortress, now!"
+d007:
+  who: Duran
+  en: "Their armor seems unusual."
+d008:
+  who: GS
+  en: "That's the Kelifers' pride: rattan armor."
+d009:
+  who: Duran
+  en: "Rattan armor?"
+d010:
+  who: GS
+  en: "Armor made from hard northern wood, soaked in oil and dried in the shade."
+d011:
+  who: GS
+  en: "It's lighter than ordinary armor and makes them harder to hit."
+d012:
+  who: GS
+  en: "But it's weak to fire. If we can use that against them, so much the better."
+d013:
+  who: Iolin
+  en: "BLIZZARD STORM!!!!"
+d014:
+  who: Iolin
+  en: "Everyone, give it your all and crush them!"
+d015:
+  who: GS
+  en: "Is this where it ends…?"
+d016:
+  who: GS
+  en: "They'll be back, I'm sure of it. There are more Kelifers around here who can still fight."
+d017:
+  who: Cindy
+  en: "Kelifers who can fight? Surely… you don't mean every last one of them…?"
+d018:
+  who: GS
+  en: "Yes, exactly. The Kelifers don't know the meaning of giving up."

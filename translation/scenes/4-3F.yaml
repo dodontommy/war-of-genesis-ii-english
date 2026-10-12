@@ -1,0 +1,31 @@
+# 4-3F · cave room near the exit.
+d000:
+  who: GS
+  en: "We're not far now."
+d001:
+  who: GS
+  en: "Hold on, everyone…"
+d002:
+  who: Locarno
+  en: "I'm sick to death of these slimes."
+d003:
+  who: GS
+  en: "At this fork, go west, then take the exit to the south."
+d004:
+  who: Iolin
+  en: "Let's go back to the last cave."
+d005:
+  who: Iolin
+  en: "At last, we've found the exit."
+d006:
+  who: Iolin
+  en: "Let's try this way."
+d007:
+  who: GS
+  en: "Come, it's not much farther now."
+d008:
+  who: GS
+  en: "I made a mistake! I let my guard down…!"
+d009:
+  who: anyone
+  en: "Good heavens, if you die, then we…"

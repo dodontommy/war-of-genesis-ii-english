@@ -1,0 +1,7 @@
+# 22-2A · The first sealed temple. Speaker: [10:0] whoever.
+obj:
+  who: objective
+  en: "Find the Temple of the Seal"
+d000:
+  who: anyone
+  en: "It looks like this way leads underground."

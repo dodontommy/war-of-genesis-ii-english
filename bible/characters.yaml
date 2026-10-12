@@ -1,0 +1,454 @@
+# War of Genesis II: characters (FULL SPOILERS).
+#
+# Fields:
+#   core      true = sent with every call; others are sent only when present in the scene
+#   en        canonical English name
+#   status    locked or proposed (see README)
+#   voice     how their Korean speech level becomes English; apply this, don't copy it
+#   addresses / addressed_as   who calls whom what. The English column is what to write.
+
+- id: gs
+  core: true
+  ko: [GS, 그레이 스케빈져, 그레이 스케빈저, G.스케빈져]
+  en: GS (Gray Scavenger)
+  status: proposed
+  role: Amnesiac Bifrost ranger. Hired guide to the Pendragon remnant, then Silver Arrow's field commander with the Dagal Mercenaries.
+  secret: >-
+    He is the Black Prince Karl Steiner. He lost his memory when Beradin downed his burning airship.
+    His memory returns in scene 24-1A, and he then forgets ever having been GS. Late in the game he
+    leads the "Gray Knights" in disguise as GS. Iolin learns the truth only at the ending.
+  personality: Calm, deductive (reads campfires and tent marks), self-effacing, with a strong moral backbone. Keeps people at arm's length. Wry "heh".
+  voice: >-
+    Plain and steady. Courteous to royals (Your Highness). Plain and practical with old friends
+    (Strider, Sara). When he gets angry on principle (the Locarno confrontation) he turns blunt and
+    level, with no "sir" and no "my lady". Never flowery. His "1년만인가……" and his lines about his
+    past must stay ambiguous: no winks at the twist.
+  addresses: {iolin: "Your Highness → Iolin (when alone)", rashid: "Your Highness → Rashid", duran: "Duran", locarno: "Locarno"}
+  addressed_as: {iolin: "GS (warming over time)", rashid: "GS (affectionate, big-brother)", duran: "GS, lad", randam: "GS, my boy", locarno: "ranger (contemptuous)"}
+  samples: ["즉, 제국이지. → In other words, the Empire.", "제 힘이 닿는 한 왕자님을 끝까지 도와드리겠습니다. → I'll stand by you as long as I have strength left, Your Highness."]
+
+- id: black_prince
+  core: true
+  ko: [흑태자, 칼 스타이너, 스타이너, 레인하트]
+  en: the Black Prince (Karl Steiner)
+  status: proposed
+  role: Crown Prince of the Geysir Empire and its legendary general. Conquered Pendragon at the Gratias Plain. Same person as GS.
+  personality: Magnetic, arrogant, honourable, loves dueling strong swordsmen. A brilliant strategist and a teacher who thinks about morale and legend-making. Not a cartoon villain.
+  voice: >-
+    Imperious and terse. Commands with authority to subordinates ("lad", "you"). Dignified and
+    measured with equals and strangers. Cold and blunt to enemies. Dry humour ("Somehow I feel like
+    I've been played."). When disguised as GS late in the game he is humble and courteous. Keep the
+    two voices clearly distinct.
+  addressed_as: {his_men: "Your Highness", kasim: "Your Majesty", veradin: "Steiner / my friend", deimos: "Steiner"}
+  alias: Fights in the tournament as "Reinhart of Cyrups" (레인하트).
+
+- id: iolin
+  core: true
+  ko: [이올린]
+  en: Iolin
+  status: proposed
+  role: Princess of fallen Pendragon. Leads the Holy Knights and the Silver Arrow main army. Epithet "the Goddess of Vengeance" (복수의 여신), and the enemy's "Nemesis".
+  personality: Proud, brave, leads from the front. Vengeful (orders annihilation). Merciful to civilians. Self-loathing about her "hands stained with vengeance". Lost her father and brothers. Opens up to GS.
+  voice: >-
+    Gracious but commanding: courteous even to her own retainers. Affectionate or stern-regal with
+    Rashid. Ringing battle rhetoric ("Imperials! Let my blade wash away your sins!"). Uses
+    old-fashioned "-어요" spellings; that's era spelling, not a tic, so ignore it.
+  addresses: {rashid: "Rashid", gs: "GS (formal at first, then warm)", duran: "Duran", ice: "Brother → (pleading) please"}
+  addressed_as: {retainers: "Princess / Your Highness", iljimae: "Your Majesty → my liege", rashid: "Sister/sis (use her name when emotional)", gs: "Your Highness → Iolin"}
+  arc: >-
+    Wounded and lost in the Trisis desert (15-3) and later held in the Dark Castle. Rescued by Ice.
+    Loves GS. At the ending she discovers GS is the Black Prince, the man who killed her family.
+
+- id: rashid
+  core: true
+  ko: [라시드]
+  en: Rashid
+  status: proposed
+  role: Prince of Pendragon and Iolin's younger brother. Grows from a sheltered boy into Silver Arrow's leader and finally the Holy King (성왕).
+  personality: Gentle, empathetic (even toward monsters), merciful (leaves retreating enemies a way out), politically sharp (would disband the proud Holy Knights). Holds no grudge for his father's death. People follow him naturally.
+  voice: >-
+    Polite and earnest to elders. Casual and affectionate with his sister ("Sis" when emotional;
+    otherwise her name). Gains authority over time: blunt and dignified when confronting rulers.
+    Youthful "~거여요" endings mean earnestness, not dialect. Childlike exclamations early on
+    ("Whoa!"), fading later.
+  addressed_as: {most: "Your Highness / Prince Rashid", robin: "Your Lordship (mocking) → Your Highness", crow: "kid / little prince", iljimae: "my liege"}
+  addresses: {iolin: "Sister (formal) / Sis (emotional)", gs: "GS", crow: "Crow (big brother at 16-1A)"}
+  arc: Escapes the desert, is trained by Crow and receives Balisada, revives Heaven's Castle, leads the alliance, loses a duel to the Black Prince at Gratias but keeps the army intact, and becomes the Holy King.
+
+- id: duran
+  core: true
+  ko: [듀란, 듀란 램브란트]
+  en: Duran (Duran Rembrandt)
+  status: proposed
+  role: Captain of the Pendragon Holy Knights and guardian of the royal siblings, loyal to the late king. Tactician; gives the army tutorials.
+  personality: Prudent, procedural, the voice of chivalry ("Not humiliating those weaker than you is true strength").
+  voice: >-
+    The elder's paternal voice: "lad", "come now", slightly old-fashioned, to GS, Locarno and
+    juniors. Formal to the royals. Declarative orders to troops.
+  arc: Makes a last stand with Locarno in the desert (15-3); his fate is left open.
+
+- id: locarno
+  ko: [로카르노]
+  en: Locarno
+  status: proposed
+  role: Pendragon Holy Knight.
+  personality: Arrogant and class-contemptuous (sneers at rangers, mercenaries, "barbarians"). Hot-headed. Starts the Kelifer war and leads a massacre. Secretly infatuated with Iolin. Comic and menacing at once.
+  voice: >-
+    Servile upward ("Your Highness, leave it to me!"), contemptuous downward ("Get lost, you
+    cowardly rangers!"). The contrast must be visible; Iolin calls it out. Slang: damn, tch, hmph.
+    Pick one villain-laugh set and keep it.
+
+- id: michael
+  ko: [미카엘]
+  en: Michael
+  status: proposed
+  role: Pendragon party mage (Fire Field, Fire Blade). A scholar who explains the regalia and reads the weather.
+  voice: >-
+    Calm and polite, a scholar: explains the regalia and his own spells like a tutor, reads the weather.
+    Formal to the royals ("Your Highness", "Princess"). One of Cameo's pupils, present in WoG II only.
+    Male name; confirm gender from the portrait before using pronouns.
+
+- id: cameo
+  ko: [카메오]
+  en: Cameo
+  status: proposed
+  role: Head of Pendragon's Royal Mage Corps. FEMALE (an old woman who looks thirty-something), so use she/her. Teacher of Kun, Michael and Haya. Dies sealing Kun's magic (13-9).
+  voice: Formal and devoted to Iolin; stern-paternal with Kun. Last words "별로 도움이 되어 드리지 못하고…" → "I was so little help to you…"
+
+- id: iljimae
+  ko: [일지매]
+  en: Iljimae
+  status: locked
+  role: Last of Pendragon's Royal Assassin Corps (Shinpung squad), trained by their mother. Joins in 13-6A.
+  voice: Formal vassal speech throughout. Addresses Iolin as "Your Majesty", then "my liege". Gender is not stated, so avoid gendered pronouns.
+
+- id: crow_ice
+  core: true
+  ko: [크로우, 아이스]
+  en: Crow / Ice
+  status: proposed
+  role: >-
+    "Crow", a wandering knight, is secretly Ice, the third prince of Pendragon and the best swordsman
+    in a hundred years. He fled the field at Gratias after losing a duel to the Black Prince, and that
+    shame drives him. He trains Rashid and gives him Balisada (16-x). He rescues Iolin (33-x) and
+    dies dueling the Black Prince (38-1), with his last word "Ra…shid…".
+  voice: >-
+    Terse, aphoristic, enigmatic. Starts as a courteous stranger, then becomes a blunt mentor ("Take
+    the sword."). Never confirms who he is until 33-x. The pause at "big brother?" (16-1A) must
+    land.
+
+- id: gishne
+  ko: [기쉬네]
+  en: Gishne
+  status: proposed
+  role: Male Imperial scholar-mage and secret disciple of Vishnu, the Imperial Sage. Defects to Silver Arrow. Verbal tic in the lore is hedging lines that end in ~인 것 같습니다, rendered as "It seems…" or "I believe…".
+  voice: Gentlemanly, slightly stuffy, easily flustered by Robin. Hates being called "Professor".
+
+- id: robin
+  ko: [로빈]
+  en: Robin
+  status: proposed
+  role: Thieves'-Guild foundling, a lady thief from Cyrups who stole the parchment the Empire wants. Silver Arrow's scout.
+  voice: Sassy and quick, with a needling politeness. Calls Rashid "Your Lordship" mockingly, later "Your Highness". Calls Gishne "Professor Gishne". Tics "Hmph!" and "Eek!".
+
+- id: randam
+  ko: [랜담]
+  en: Landam
+  status: proposed
+  role: Captain of the Dagal Mercenaries. Astanian knight and ex-Templar. Seeks the spear Gungnir.
+  voice: Paternal and wry ("A man lives without regrets."). Calls GS "lad"/"my boy". Dignified with strangers.
+
+- id: alcyone
+  ko: [알시온]
+  en: Alcion
+  status: proposed
+  role: Ship captain and mercenary chief, captain of Kashmir (later its vice-captain under the incognito Black Prince). Family friend of Kaja's father.
+  voice: Hearty and jovial ("Hey, friends! Sorry I'm late!"), paternal with Kaja, generous in defeat.
+
+- id: kaja
+  ko: [카자]
+  en: Kaja
+  status: proposed
+  role: Heiress of the Amigo Trading Company, seeking a new sea route. Daughter of Baja (바자).
+  voice: Stubborn, touchy about her age ("Hmph! Some men you are."). Calls Alcion "Uncle Alcion".
+
+- id: shuri
+  ko: [슈리]
+  en: Shuri
+  status: proposed
+  role: Young Templar of Astania ("Shuri of the Blue Dragon"), loyal to Landam. Sweet on Kaja. Late-game death flag ("I haven't even told you I love you yet").
+  voice: Cocky but earnest; formal-then-dignified with Kaja.
+
+- id: arcia
+  ko: [아르시아]
+  en: Arcia
+  status: proposed
+  role: Male leader of the Curtis resistance and future leader of the Curtis Republic. Loves Erika and dreams of a small ranch.
+  voice: Idealistic and self-effacing ("It's all because I lacked the virtue."). Dignified in crisis; tender with Erika.
+  addressed_as: {his_men: "General Arcia", allies: "Arcia", ariana: "Arcia, my boy"}
+
+- id: erika
+  ko: [에리카]
+  en: Erika
+  status: proposed
+  role: Arcia's beloved. Nursed the resistance wounded.
+  voice: Soft and humble.
+
+- id: ariana
+  ko: [아리아나]
+  en: Ariana (father) / Ariana Jr.
+  status: proposed
+  role: The legendary Divine Archer (신궁), an old man; his attack is Ultimate Hellfire. He entrusts his son "Junior" (2세), the playable Ariana, to Arcia.
+  voice: Father is a jovial old man ("Ha ha", "lad"). Son is polite and emotional.
+
+- id: draupnir
+  ko: [드라우프니르, 드라우푸니르, 드라우프]
+  en: Draupnir
+  status: locked
+  role: Old lord of Dagal and the anchor of Silver Arrow. Rebuilt Arondight.
+  voice: Formal and respectful to Rashid.
+
+- id: sara
+  ko: [사라]
+  en: Sara
+  status: proposed
+  role: Captain of Bifrost's Valkyries (wyvern riders). Old friend of GS and Strider. Captured by the Black Prince (31-1A) but recognises GS in him. Later joins his secret force.
+  voice: Businesslike and warm to friends ("Good grief!"); calls her troops "my girls"; commanding to May.
+
+- id: strider
+  ko: [스트라이더]
+  en: Strider
+  status: proposed
+  role: Bifrost official (the Grand Duke's aide), investigator, later leads Dagal mercenaries. GS's old friend; in love with Sara.
+  voice: Casual and wry with friends ("Damn", "Good grief"); older-gentleman warmth to GS.
+
+- id: may
+  ko: [메이]
+  en: May
+  status: proposed
+  role: Sara's Valkyrie aide since childhood.
+  voice: Polite with a little sass.
+
+- id: mozel
+  ko: [모젤]
+  en: Mozel
+  status: proposed
+  role: Grand Duke of Bifrost (공왕). Assassinated by the Council's plot; GS is framed for it (12-8).
+
+- id: dykers
+  ko: [다이커스]
+  en: Dykers
+  status: proposed
+  role: Prince of Dagal, the "Genocider" who has never lost a fight against many. Lured into a trap and lost in the Trisis desert (15-2).
+  voice: Brash; dignified-equal to Iolin.
+
+- id: nangcheon
+  ko: [낭천]
+  en: Nangcheon
+  status: proposed
+  role: Wandering martial artist from the Eastern Continent who lives to fight the strong. Framed for Master Gwak's death. Joins the Black Prince after losing a challenge.
+  voice: Archaic martial-hero formality ("So be it. A promise is a promise.").
+
+- id: baek_okdang
+  ko: [백옥당]
+  en: Baek Okdang
+  status: proposed
+  role: Disciple of Old Master Gwak (곽노사부). Crossed the sea for revenge on Nangcheon.
+  voice: Polite to allies, cold to Nangcheon.
+
+- id: arcia_elder
+  ko: []
+  en: (unnamed Curtis elder)
+  role: Patriot and Arcia's mentor.
+  voice: Paternal ("my boy").
+
+# --- The Empire and its people ---
+
+- id: veradin
+  core: true
+  ko: [베라딘, 베라모드]
+  en: Beradin (true name Beramode)
+  status: proposed
+  role: >-
+    Imperial Chancellor (재상). Betrayed and nearly killed the Black Prince, then ruled the Empire and
+    collected the Destroyer Statues. Revealed to be the god Beramode, who used the Empire to return
+    to Arche.
+  voice: >-
+    Quiet, courtly, almost fatherly ("Leave it to me, my friend."). Sardonic. Oddly sincere about the
+    Black Prince ("We might have been true friends."). Never cackling. Haughty in true form.
+
+- id: kals
+  core: true
+  ko: [칼스]
+  en: Kals
+  status: proposed
+  role: >-
+    Head of the Four Heavenly Kings and "the Empire's finest swordsman". Secretly a double agent
+    loyal to the Black Prince and his sworn brothers (he saved Bernstein with a body double). Kills
+    the war goddess and dies saving the Black Prince (43-4B).
+  voice: Respectful and formal to the Black Prince; terse and imperious to enemies. Says "Lord Beradin" while undercover, then just "Beradin!".
+  addresses: {beradin: "Your Excellency / Lord Beradin", kasim: "brother", hanzo: "brother", bernstein: "my brother Bernstein"}
+  history: Was one of the Seven Champions; now head of the Four Heavenly Kings under Beradin.
+  note: The English name must stay visibly distinct from Karl Steiner.
+
+- id: bernstein
+  ko: [번스타인]
+  en: Bernstein
+  status: proposed
+  role: >-
+    Eldest of the Seven Champions and once the Imperial commander of Curtis. Deliberately lets
+    Iolin's party escape (2-5). Faked death; was then the mystery guide [113] who helped the
+    mercenaries in Curtis (9-x). Rejoins the Black Prince.
+  voice: >-
+    Wry and world-weary; terse commands. Formal with Silver Arrow; easy among brothers. To Kashtar he
+    is the plain-spoken elder (반말: "Kashtar", "lad" at most). He despises Beradin and says so dryly
+    (보기싫은 베라딘 녀석 = "that odious Beradin"). In 2-5 he chooses to let Iolin go; play his
+    reasons as weary pragmatism, never as a wink.
+  addresses: {kashtar: "Kashtar"}
+
+- id: kashtar
+  ko: [카슈타르, 커티]
+  en: Kashtar
+  status: proposed
+  role: Youngest of the Seven Champions; the Black Prince's former pupil (childhood name "Curty"). Pilots the Asura. Honourable and flirtatious toward Iolin.
+  voice: >-
+    Playful and chivalrous early; proclamations ("Remnants of Pendragon, hear me!"); earnest loyalty to
+    the Black Prince; contempt for Kals until the truth comes out. With Bernstein he is the cheeky
+    younger brother: polite -요 forms with an easy grin, and he calls him 형님 ("brother", per the
+    sworn-brother rule; never "big bro"). He talks about Beradin as "that Beradin", with open dislike.
+  addresses: {bernstein: "brother", iolin: "Princess Iolin / Nemesis (to others)"}
+
+- id: hanzo
+  ko: [한조]
+  en: Hanzo
+  status: locked
+  role: Leader of the Black Shadow Corps, a Seven Champion, and the Black Prince's intelligence chief. Secretly sabotages Beradin.
+  voice: Dry and theatrical ("I'll take my leave!"). Formal to the Black Prince. Recites the password couplet as verse.
+
+- id: agassi
+  ko: [아가시]
+  en: Agassi
+  status: proposed
+  role: Seven Champion, wyvern-knight commander of the Imperial Air Force.
+  voice: Blunt and soldierly ("Whoever he is, he's as cocky as the Black Prince!").
+
+- id: kasim
+  ko: [카심]
+  en: Kasim
+  status: proposed
+  role: Lord of Trisis, master of attrition warfare; cares for his men. One of the Seven Champions (5, t0502). Submits to the Black Prince (31-6A).
+  addresses: {kals: "Kals; \"Lord Kals\" when needling him"}
+  voice: Mock-courteous to enemies ("My apologies, gentlemen of Silver Arrow."); paternal to his men.
+
+- id: irus
+  ko: [이루스]
+  en: Irus
+  status: proposed
+  role: "One of the Four Heavenly Kings; brutish ambusher who is good at running away. Move: War God's Thunder Prison (무신멸뢰옥)."
+  voice: Crude gutter slang ("You'll pay for this!", "vermin").
+
+- id: diablo
+  ko: [디아블로]
+  en: Diablo
+  status: locked
+  role: One of the Four Heavenly Kings; a dark mage (Dark Armageddon, the curse of the Dark Gods).
+  voice: Sneering and sadistic.
+
+- id: kun
+  ko: [쿤]
+  en: Kun
+  status: proposed
+  role: Cameo's former pupil, left behind when Pendragon fell. Joined the Empire (Four Heavenly Kings). Female, judging by her late lines with Iolin. Wavering and guilty by the end.
+  voice: Mocking and sarcastic ("Ohoho") early; regretful late ("I'm sorry… I'm so sorry…").
+
+- id: robel
+  ko: [로벨]
+  en: Robel (Sir Robel)
+  status: proposed
+  role: Cowardly Imperial officer and serial deserter. Comic relief.
+  voice: "It wasn't running away! It was a tactical retreat!"
+
+- id: graham
+  ko: [그리엄, 그리엄jr]
+  en: Graham (Sir Graham) / Graham Jr.
+  status: proposed
+  role: Honourable Imperial commander of Pendragon who dies betrayed (13-4). His son later joins the Black Prince to get revenge on Beradin.
+
+- id: paltamila
+  ko: [팔타밀라]
+  en: Paltamila
+  status: proposed
+  role: Ogre trainer under Kals; giggling and fawning.
+
+- id: d_blade
+  ko: [D.블레이드]
+  en: D. Blade
+  status: proposed
+  role: Chivalrous Imperial knight who kills a comrade to protect a captive woman (18-4A).
+
+- id: vishnu
+  ko: [비쉬누]
+  en: Vishnu
+  status: locked
+  role: Retired Imperial general and sage (제국현자); teacher of Gishne. Distrusts Beradin; sharp-tongued.
+
+- id: erich
+  ko: [에리히]
+  en: Erich (Lord Erich)
+  status: proposed
+  role: Astanian noble who stages a coup. Secretly of the Devil race (true form Grima). Controls Garius with the Gae Bulg.
+
+- id: sengir
+  ko: [생기르]
+  en: Sengir
+  status: locked
+  role: "Vampire servant of Beradin (a Magic: The Gathering nod)."
+
+- id: deimos
+  ko: [데이모스]
+  en: Deimos
+  status: locked
+  role: Dark God, the Empire's guardian, and the Black Prince's benefactor. Gruff.
+
+- id: prios
+  ko: [프라이오스]
+  en: Prios
+  status: proposed
+  role: Head god, captain of the Odyssey. Coldly pragmatic.
+
+- id: shakvari
+  ko: [샤크바리]
+  en: Shakbari
+  status: proposed
+  role: War goddess, arrogant ("We are your creators!"). Killed by Kals.
+
+- id: minor_gods
+  ko: [엘가메데스, 비드고슈제, 비스바덴, 오브스쿠라, 아비도스]
+  en: [Elgamedes, Bydgoshze, Wiesbaden, Obscura, Abydos]
+  status: proposed
+
+# --- Minor named allies ---
+- {id: raymond, ko: [레이몬드], en: Raymond, role: "Dagal hunter/archer and royal retainer", status: proposed}
+- {id: heisenberg, ko: [하이젠버그], en: Heisenberg, role: "Pope of Astania (the game says 공왕; see world.md). Remake: Rubens Heisenberg. Address: Your Holiness", status: proposed}
+- {id: kevin, ko: [캐빈], en: Kevin, role: "Pendragon Holy Knight in Iolin's band (remake: Kevin Hastings); no lines in chapter 2", status: proposed}
+- {id: joel, ko: [죠엘, 조엘], en: Joel, role: "Pendragon Holy Knight in Iolin's band (remake: Joel Tirell); no lines in chapter 2", status: proposed}
+- {id: cindy, ko: [신디], en: Cindy, role: "Pendragon Holy Knight in Iolin's band (remake: Cindy Roseley); no lines in chapter 2", status: proposed}
+- {id: sieg, ko: [지크], en: Sieg, role: "guilt-ridden Pendragon knight", status: proposed}
+- {id: hamill, ko: [하밀], en: Hamill, role: "Bifrost royal ranger killed in 1-5; with Mark, a deliberate Mark Hamill joke", status: proposed}
+- {id: anagi, ko: [아나기], en: Anagi, role: "old ranger who found and trained GS", status: proposed}
+- {id: eisen_willow, ko: [아이센 윌로우], en: Eisen Willow, role: "first Grand Duke of Bifrost, pilot of Ascalon", status: proposed}
+- {id: penelo, ko: [페넬로], en: Captain Penelo, status: proposed}
+- {id: maetro, ko: [마에트로], en: Maetro, role: "Kasim's officer", status: proposed}
+- {id: ende_ennil, ko: [엔데, 엔닐], en: [Ende, Ennil], status: proposed}
+- {id: muller, ko: [뮐러], en: Muller, role: "fights with Iolin's band in chapter 2. The game font is ASCII, so Muller (remake: Müller)", status: proposed}
+- {id: nin, ko: [닌], en: Nin, role: "Valtan youth who found the Underground Palace", status: proposed}
+- {id: clotho, ko: [클로토], en: Clotho, role: "merfolk word-mage girl offered as a sacrifice to the Fire Dragon; she can speak with beasts. Companion: the skeleton monster Ashram (아슈람)", status: proposed}
+- {id: xaviere, ko: [자비에르, 빙룡], en: "Xaviere (the ice dragon)", role: "ice dragon of the Ice Castle, wounded by Beradin. Rashid heals and befriends it (3-7) and can later summon it", status: proposed}
+- {id: ragnum, ko: [라그넘], en: Ragnum, role: "Bifrost senator murdered by the Asura in 1-1A (speaker [7]); last words: Grand Duke Mozel… you were right.", status: proposed}
+- {id: mark, ko: [마크], en: Mark, role: "the Grand Duke's agent, partner of Hamill (a Mark Hamill joke)", status: proposed}
+- {id: recruits_26_6A, ko: [볼츠만, 울드, 우르다나, 아비게일, 키키], en: [Boltzmann, Urd, Urdana, Abigail, Kiki], status: proposed}
+- {id: tournament, ko: [가리드비, 최치호, 주화니, 썬더스탐, 제로나인], en: [Garidbi, Choi Chi-ho, Juhwani, Thunderstorm, Zero Nine], role: "gag tournament opponents", status: proposed}
+- {id: light, ko: [라이트], en: Light, role: "Vishnu's disciple", status: proposed}
+- {id: yggdfein, ko: [유그드페인], en: Yggdfein, role: "Pendragon's adventurer king, some 300 years back; rumored to have found the Underground Palace (t0680); also t0821, t0968", status: proposed}
+- {id: valtan_elder, ko: [발탄로드], en: "the Elder", role: "head of the Valtan village (TALK label 발탄로드; addressed as 장로님)", status: proposed}
+- {id: ashur, ko: [아슈르 17세], en: "King Ashur XVII", role: "Iolin's late father, the king (t0772, t0777)", status: proposed}

@@ -1,0 +1,55 @@
+# 1-10 · Goblins raid a village; Sara's Valkyries are already fighting them.
+obj:
+  who: objective
+  en: "Destroy all the goblins"
+d000:
+  who: Strider
+  en: "Hm? Someone's fighting goblins."
+d001:
+  who: Sara
+  en: "Oh! You girls…"
+d002:
+  who: Valkyrie
+  en: "Ah, Captain Sara!"
+d003:
+  who: Valkyrie
+  en: "These goblins came down into the village and hurt people. We're driving them off."
+d004:
+  who: GS
+  en: "Goblins attacked a village?"
+d005:
+  who: Strider
+  en: "Hard to believe. Cowards like goblins…"
+d006:
+  who: Sara
+  en: "I know goblins' habits well, but… this makes no sense at all."
+d007:
+  who: GS
+  en: "Either way, let's deal with them quickly and get back to the castle."
+d008:
+  who: Strider
+  en: "Wyverns, for a job like this! The Valkyries are something."
+d009:
+  who: Sara
+  en: "We fly wyverns in wartime, so we use them at times like this too. It's good training."
+d010:
+  who: Strider
+  en: "Is that all of them?"
+d011:
+  who: GS
+  en: "None nearby, at least."
+d012:
+  who: GS
+  en: "This goblin raid on the village… smells like someone's behind it."
+d013:
+  who: Sara
+  en: "You think so too, GS?"
+d014:
+  who: Sara
+  en: "I knew it. The Empire's…"
+d015:
+  who: GS
+  en: "We don't know enough yet. We'll have to investigate further."
+d016:
+  who: GS
+  en: "In any case, let's hurry back to the castle and report to the Grand Duke."

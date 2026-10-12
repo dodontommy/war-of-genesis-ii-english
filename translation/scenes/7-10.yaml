@@ -1,0 +1,90 @@
+# 7-10 · Trapped by Kashtar's Asura; the Divine Archer Ariana saves them with Ultimate Hellfire. Speakers
+# (global IDs): [18] GS, [2] Rashid, [3] Duran, [72] Arcia, [75] Ariana, [106] Kashtar; [10:0], [11:0], [12:0]
+# variable speakers (an ally, a resistance fighter, an Imperial soldier).
+obj:
+  who: objective
+  en: "Break through the Imperial encirclement and move south"
+d000:
+  who: Kashtar
+  en: "Fools! Did you think you could run from the Asura?"
+d001:
+  who: Kashtar
+  en: "You're rats in a trap. You'd be wise to surrender quietly!"
+d002:
+  who: Arcia
+  en: "The knight from before…"
+d003:
+  who: GS
+  en: "They've cornered us. Now that it's come to this, we'll have to break through head-on…"
+d004:
+  who: GS
+  en: "…whatever the losses. There's no other way."
+d005:
+  who: Arcia
+  en: "I was a fool. I never imagined the Imperials knew Curtis's terrain so well…"
+d006:
+  who: Arcia
+  en: "Our backs are to the wall. We'll break through south, where their commander is."
+d007:
+  who: Duran
+  en: "You mean to strike where they least expect it."
+d008:
+  who: Rashid
+  en: "That's too dangerous. If one of our own were behind their lines, it would be different, but…"
+d009:
+  who: Arcia
+  en: "We have no choice. Forgive me for putting you in such danger, Your Highness…"
+d010:
+  who: GS
+  en: "There's no time for further debate. We must act now."
+d011:
+  who: Arcia
+  en: "Everyone, follow me south!"
+d012:
+  who: Arcia
+  en: "That's the Blazing Blade known as Ultimate Hellfire…! Then that man must be Lord Ariana?!"
+d013:
+  who: Rashid
+  en: "Incredible. He truly deserves the title of Divine Archer."
+d014:
+  who: Ariana
+  en: "Arcia, my boy! Are you all right?"
+d015:
+  who: Arcia
+  en: "It is you, Lord Ariana! Thanks to you, we're safe."
+d016:
+  who: Ariana
+  en: "Is that so? Then it seems I wasn't too late."
+d017:
+  who: Arcia
+  en: "We were having a hard time against the Imperial Machina."
+d018:
+  who: Arcia
+  en: "Let's get out of here while they're in disarray."
+d019:
+  who: anyone
+  en: "Come, everyone, let's get out of here."
+d020:
+  who: Arcia
+  en: "Am I truly not worthy to win back Curtis's freedom…?"
+d021:
+  who: GS
+  en: "They got him! General Arcia…!"
+d022:
+  who: anyone
+  en: "No… I can't die in a place like this…"
+d023:
+  who: resistance fighter
+  en: "Long live a free and independent Curtis!"
+d024:
+  who: Imperial soldier
+  en: "Long live His Highness the Black Prince!"
+d025:
+  who: Rashid
+  en: "We've beaten their troops!"
+d026:
+  who: Arcia
+  en: "I'd call this operation a great success."
+d027:
+  who: Arcia
+  en: "Come, let's all get out of here."

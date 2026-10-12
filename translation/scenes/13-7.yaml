@@ -1,0 +1,63 @@
+# 13-7 · Kashtar's fortress. Robel arrives with a self-serving story (he deserted Graham), is sent to hit
+# Silver Arrow's rear, and flees instead. Speakers (global IDs): [106] Kashtar, [105] Robel; [2:29] an Imperial
+# soldier.
+obj:
+  who: objective
+  en: "Defeat the enemy commander, Kashtar"
+d000:
+  who: Kashtar
+  en: "So they've come this far…"
+d001:
+  who: Kashtar
+  en: "And so you ran all the way here?"
+d002:
+  who: Robel
+  en: "There was nothing I could do. Sir Graham, even as he met his end, sent us to safety, so"
+d003:
+  who: Robel
+  en: "…in all the confusion, it ended up looking like we ran."
+d004:
+  who: Robel
+  en: "But now that I think of it, it was a cowardly thing to do."
+d005:
+  who: Robel
+  en: "I should have laid my bones on the Pendragon plain alongside Sir Graham……"
+d006:
+  who: Kashtar
+  en: "Graham did that?"
+d007:
+  who: Kashtar
+  en: "Frankly, I'm surprised. I never knew Graham had it in him!"
+d008:
+  who: Kashtar
+  en: "Sir Robel, take a flying column and strike the rear of Silver Arrow's attack force."
+d009:
+  who: Robel
+  en: "Understood."
+d010:
+  who: Kashtar
+  en: "Well then, shall we see what Silver Arrow can do?"
+d011:
+  who: Robel
+  en: "Hmm… It looks like our side is losing."
+d012:
+  who: Robel
+  en: "Right, we'll fall back for now and wait for our chance!"
+d013:
+  who: Imperial
+  en: "What?! But Lord Kashtar……"
+d014:
+  who: Robel
+  en: "What, you're going to ignore my orders?"
+d015:
+  who: Imperial
+  en: "No, sir."
+d016:
+  who: Robel
+  en: "Off we go, then!"
+d017:
+  who: Kashtar
+  en: "What? What does Robel think he's doing!"
+d018:
+  who: Kashtar
+  en: "Curse it… But this isn't over!"

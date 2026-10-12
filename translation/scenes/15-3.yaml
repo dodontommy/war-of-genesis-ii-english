@@ -1,0 +1,112 @@
+# 15-3 · Encircled by Trisis Machina. Duran vows a last stand; Iolin sends Rashid away to find GS and recites the
+# Silver Arrow creed. Speakers (global IDs): [4] Locarno, [2] Rashid, [3] Duran, [115] Kasim, [1] Iolin (해라체 to
+# Rashid: an elder sister), [80] Erich, [72] Arcia, [116] Maetro. Rashid: 누나 when he breaks (d019, "Iolin"),
+# 누님 for the formal farewell (d025, "Sister"). The creed is ceremonial (style.md).
+d000:
+  who: Locarno
+  en: "……! Th… this is…!"
+d001:
+  who: Rashid
+  en: "A… a huge Machina force…!"
+d002:
+  who: Duran
+  en: "…They have us. We walked straight into their trap…"
+d003:
+  who: Kasim
+  en: "You must have had a hard time getting all the way here."
+d004:
+  who: Kasim
+  en: "Well, what do you say? Judging by our forces, there's no comparison."
+d005:
+  who: Kasim
+  en: "Besides, you're exhausted. Why not spare us both the trouble and rest as our prisoners?"
+d006:
+  who: Duran
+  en: "Never! As Captain of Pendragon's Holy Knights, I will protect my liege!"
+d007:
+  who: Duran
+  en: "I'll take you on myself. Come!"
+d008:
+  who: Iolin
+  en: "Duran…!"
+d009:
+  who: Duran
+  en: "It's for the prince. Whatever happens, he at least must come through safely."
+d010:
+  who: Duran
+  en: "While we hold the enemy back, break through their encirclement, Your Highness."
+d011:
+  who: Rashid
+  en: "What…?!"
+d012:
+  who: Rashid
+  en: "I… I can't do that! I can't run away alone while all of you fight!!!"
+d013:
+  who: Rashid
+  en: "Whatever happens, I'll fight with you to the end!"
+d014:
+  who: Iolin
+  en: "Rashid…! This may be the last thing your sister ever asks of you…"
+d015:
+  who: Iolin
+  en: "You are… Pendragon's… no, Silver Arrow's last hope."
+d016:
+  who: Iolin
+  en: "These hands, stained with the blood of vengeance; this heart, haunted by those they slew…"
+d017:
+  who: Iolin
+  en: "I am unfit to rule Pendragon, unfit even to be a woman… no…"
+d018:
+  who: Iolin
+  en: "…not even fit to be human. But you're different. You can do it…"
+d019:
+  who: Rashid
+  en: "Sis…"
+d020:
+  who: Iolin
+  en: "Go to GS… Yes… GS can help you do great things…"
+d021:
+  who: Erich
+  en: "Come, Princess Iolin. Hurry and get Prince Rashid to safety."
+d022:
+  who: Erich
+  en: "We can't hold them off forever."
+d023:
+  who: Rashid
+  en: "Then… all right. You have to… stay alive…! I hope I'll see you all again…"
+d024:
+  who: Iolin
+  en: "Go, Rashid…! And don't look back."
+d025:
+  who: Rashid
+  en: "Sister… and all of you… goodbye…"
+d026:
+  who: Locarno
+  en: "Heh… To die for one's lord is an honor. Well, Duran, shall we go?"
+d027:
+  who: Iolin
+  en: "Ye heirs of the holy name, be a light unto the world, an arrow to pierce the dark,"
+d028:
+  who: Iolin
+  en: "and ye shall be called the Silver Arrow, bane of evil…!"
+d029:
+  who: Erich
+  en: "Glory to Silver Arrow!"
+d030:
+  who: Duran
+  en: "Glory!"
+d031:
+  who: Arcia
+  en: "Glory!! Come on, spawn of the Dark Gods!!"
+d032:
+  who: Kasim
+  en: "A fine spirit, but wasted."
+d033:
+  who: Kasim
+  en: "That aside, Maetro. The men I had you prepare are in position, I trust?"
+d034:
+  who: Maetro
+  en: "They're in place, without fail. No one will slip through."
+d035:
+  who: Kasim
+  en: "Good. Then let's deal with the prey in front of us first."

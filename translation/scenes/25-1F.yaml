@@ -1,0 +1,59 @@
+# 25-1F · Emperor Argos's inscription: the Thirteen Dark Gods sealed themselves away; their resting place is north of
+# Geysir. Captions are the inscription (max 34 columns a line, no line limit). Speaker [18] is now Steiner (proud, terse; 하오체 to strangers, curt 반말 when he drops it).
+d000:
+  who: Steiner
+  en: "Strangely quiet…"
+d001:
+  who: Steiner
+  en: "What's this? A map of Antaria? …This script… The Sealed Land of the Dark Gods?!"
+c000:
+  who: caption
+  en: "To my descendant,\nwhose name I cannot know."
+c001:
+  who: caption
+  en: "I am Argos, seventh Emperor\nof the Empire. You must wonder\nabout the greatest treasure\nour forebears left behind."
+c002:
+  who: caption
+  en: "If a descendant of the Empire\nhas found this place, the Empire's\nfate must hang in the balance,\nand you may well be seeking\nsome tremendous power."
+c003:
+  who: caption
+  en: "To tell you plainly, it is a power\nbeyond your imagining.\nBut it will never be easy\nto obtain."
+c004:
+  who: caption
+  en: "For it is the power of the\nThirteen Dark Gods. As you know,\nthe Thirteen Dark Gods who guard\nthe Empire were defeated by the\nDestroyer Gods and sealed\nthemselves away."
+c005:
+  who: caption
+  en: "And they left us this tablet,\npromising to return one day,\nwhen the Destroyer Gods'\npower was spent."
+c006:
+  who: caption
+  en: "But the Destroyer Gods' power\ndid not last as long as\nthe Dark Gods had thought."
+c007:
+  who: caption
+  en: "With nothing left to destroy,\nthey turned to stone one by one,\nand to seal them, the humans who\nsurvived raised pyramids, flooded\na city and built a great temple."
+c008:
+  who: caption
+  en: "Yet even after they were sealed,\nthe Dark Gods did not return.\nPerhaps they still do not\nknow it."
+c009:
+  who: caption
+  en: "If you can call them back,\nthe Empire will have the mighty\nprotection of the Thirteen\nDark Gods. The place is shown\non the tablet below."
+c010:
+  who: caption
+  en: "But you must know this:\nsince the Destroyer Gods vanished,\nmany have gone to the place on\nthis tablet to break the seal,\nand not one has returned……"
+c011:
+  who: caption
+  en: "Perhaps the Thirteen Dark Gods\nlaid powerful traps to repel\nthe Destroyer Gods' invasion?"
+c012:
+  who: caption
+  en: "To spare our descendants\nneedless sacrifice, this\nImperial Sanctum, which holds\nthe inscription and the tablet,\nmay be opened only when the\nEmpire's survival is at stake."
+c013:
+  who: caption
+  en: "If you have entered this\nImperial Sanctum, the Empire\nmust be facing ruin. You must\nbreak the seal of the Thirteen\nDark Gods and revive them!"
+c014:
+  who: caption
+  en: "\n\n- Emperor Argos"
+d002:
+  who: Steiner
+  en: "Then do the Thirteen Dark Gods still exist?"
+d003:
+  who: Steiner
+  en: "The map points to the great volcanic region north of Geysir."

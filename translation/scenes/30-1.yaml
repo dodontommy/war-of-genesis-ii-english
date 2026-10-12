@@ -1,0 +1,105 @@
+# 30-1 · Erich's guards waylay Landam; Shuri saves him; Ende brings word of a coup. Speakers (global IDs): [22] Landam
+# (paternal, wry; "lad"), [81] Shuri, [83] Ende; [2:1] a royal guard. Astania's ruler (공왕) is the Pope: "His
+# Holiness". Rashid is now king: "His Majesty".
+obj:
+  who: objective
+  en: "Drive off Erich's men"
+d000:
+  who: Landam
+  en: "Phew…… My feelings for the Templars haven't changed, so why do we"
+d001:
+  who: Landam
+  en: "keep ending up on opposite sides like this?"
+d002:
+  who: RoyalGuard
+  en: "Halt! Traitor!"
+d003:
+  who: Landam
+  en: "Who goes there?"
+d004:
+  who: RoyalGuard
+  en: "Heh… We knew your guilty conscience would make you run!"
+d005:
+  who: Landam
+  en: "Don't tell me Erich sent you?"
+d006:
+  who: RoyalGuard
+  en: "That's right. Lord Erich foresaw that you'd run and sent us after you."
+d007:
+  who: Landam
+  en: "I'm not running away. I'm going home."
+d008:
+  who: RoyalGuard
+  en: "Hmph! Your punishment hasn't even been settled, and you think you can just leave?"
+d009:
+  who: Landam
+  en: "I don't want to hurt you. Go back, now!"
+d010:
+  who: RoyalGuard
+  en: "Now, strike down the traitor!"
+d011:
+  who: Shuri
+  en: "Erich's men, just as I thought!"
+d012:
+  who: Shuri
+  en: "Let's hurry and save Landam!"
+d013:
+  who: Landam
+  en: "You shouldn't have done that."
+d014:
+  who: Landam
+  en: "This could harm your prospects……"
+d015:
+  who: Shuri
+  en: "It doesn't matter. If Lord Erich treats us that way too, we'll go with you"
+d016:
+  who: Shuri
+  en: "and join the Dagal Mercenaries."
+d017:
+  who: Landam
+  en: "Young people these days make such promises too lightly."
+d018:
+  who: Landam
+  en: "When I first went to Dagal, I felt as if I were going off to die……"
+d019:
+  who: Shuri
+  en: "Truth is, aren't the Dagal Mercenaries the most respected force there is right now?"
+d020:
+  who: Shuri
+  en: "The Holy Knights exist in name only, and His Majesty's army centers on the mercenaries……"
+d021:
+  who: Ende
+  en: "Shuri! Captain Landam!"
+d022:
+  who: Shuri
+  en: "Ende! What's wrong?"
+d023:
+  who: Ende
+  en: "There's trouble at the castle!"
+d024:
+  who: Landam
+  en: "What kind of trouble?"
+d025:
+  who: Ende
+  en: "There's been a coup at the castle."
+d026:
+  who: Landam
+  en: "What?"
+d027:
+  who: Ende
+  en: "Lord Erich has rebelled, imprisoned His Holiness, and seized command of the whole army."
+d028:
+  who: Landam
+  en: "Good heavens, I can't believe it…!"
+d029:
+  who: Landam
+  en: "I knew his ambition ran too deep, but to rebel openly……"
+d030:
+  who: Ende
+  en: "And there are warrants out for you, Shuri and the rest. Soldiers are being sent everywhere."
+d031:
+  who: Shuri
+  en: "This is unthinkable."
+d032:
+  who: Shuri
+  en: "We'd best ask His Majesty Rashid of Pendragon for help."

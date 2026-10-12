@@ -1,0 +1,59 @@
+# 31-2A · Nangcheon's challenge (old-fashioned martial hero, 하오체). Branch lines: d011-d012 if he wins, d013-d017 if
+# he loses. [18] is Steiner, the Black Prince. [68] Nangcheon.
+c000:
+  who: caption
+  en: "\n\n\n<< Mountains near Garad Castle >>"
+d000:
+  who: Steiner
+  en: "Are you the one who sent me a challenge?"
+d001:
+  who: Nangcheon
+  en: "I am. I've heard you are the strongest man on this continent."
+d002:
+  who: Nangcheon
+  en: "I am Nangcheon, a swordsman. My life is to test myself against the strong."
+d003:
+  who: Nangcheon
+  en: "And so I sent you a challenge, wishing to match blades with you."
+d004:
+  who: Steiner
+  en: "The way you sent it was outrageous."
+d005:
+  who: Steiner
+  en: "You broke through a great army alone, snatched the Empire's flag, and left a letter."
+d006:
+  who: Steiner
+  en: "I could hardly refuse to answer."
+d007:
+  who: Nangcheon
+  en: "How else could I have stood face to face with you like this?"
+d008:
+  who: Steiner
+  en: "Very well. But I have one condition."
+d009:
+  who: Nangcheon
+  en: "What is it?"
+d010:
+  who: Steiner
+  en: "If you lose to me, I'd like you to serve under me…"
+d011:
+  who: Nangcheon
+  en: "A good bout. But you are not yet my equal!"
+d012:
+  who: Steiner
+  en: "A truly remarkable man. To let one like that slip away…"
+d013:
+  who: Nangcheon
+  en: "Remarkable. To think there was someone this skilled……"
+d014:
+  who: Steiner
+  en: "A good bout."
+d015:
+  who: Steiner
+  en: "As promised, will you serve under me?"
+d016:
+  who: Nangcheon
+  en: "A promise is a promise… So be it."
+d017:
+  who: Nangcheon
+  en: "With a man of your skill, there is no shame in serving under you."

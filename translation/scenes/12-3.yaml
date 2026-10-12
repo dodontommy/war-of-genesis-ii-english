@@ -1,0 +1,62 @@
+# 12-3 · The bandits take GS's group for the men who killed their comrades. Broad comedy.
+# Speakers (global IDs): [18] GS, [7] Joel, [22] Landam; [3:24] the bandit boss, [3:25] his lackey.
+obj:
+  who: objective
+  en: "Defeat the bandit boss"
+d000:
+  who: bandit boss
+  en: "Are those the ones who killed our boys?"
+d001:
+  who: bandit
+  en: "They got six of ours, so there must be at least four of them…"
+d002:
+  who: bandit
+  en: "…and they're the only armed bunch wandering around here right now."
+d003:
+  who: bandit boss
+  en: "Heh heh heh, they dared to tweak the tiger's whiskers!"
+d004:
+  who: bandit boss
+  en: "Everybody, take your positions and lie in wait! We'll send them to their graves!"
+d005:
+  who: bandit boss
+  en: "Now! Spring the ambush!"
+d006:
+  who: Joel
+  en: "Ack, an ambush!"
+d007:
+  who: GS
+  en: "Hm? These aren't Imperials. What are these fellows?"
+d008:
+  who: Joel
+  en: "Just ordinary bandits, it seems."
+d009:
+  who: Joel
+  en: "In the village they said the Imperials have all pulled out, and Arcia is gone too…"
+d010:
+  who: Joel
+  en: "…so Curtis is as good as lawless."
+d011:
+  who: GS
+  en: "In any case, let's get out of here quickly."
+d012:
+  who: bandit boss
+  en: "Ugh… These guys are no joke…"
+d013:
+  who: bandit boss
+  en: "Argh! Tactical retreat! Everybody, scram!"
+d014:
+  who: GS
+  en: "Strange fellows."
+d015:
+  who: Landam
+  en: "Come, pay them no mind. Let's be on our way."
+d016:
+  who: bandit boss
+  en: "Bwahaha!! Revenge! We got our revenge! Wahahaha!"
+d017:
+  who: GS
+  en: "Strange fellows."
+d018:
+  who: GS
+  en: "Come, everyone, let's go."

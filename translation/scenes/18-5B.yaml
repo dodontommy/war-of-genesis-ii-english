@@ -1,0 +1,86 @@
+# 18-5B · Rashid and Robin fall to a lower floor; she was a foundling of the Thieves' Guild, he lost his parents and
+# brothers. Speakers (global IDs): [2] Rashid, [49] Robin; [10:0] whoever. d016/d017 are alternate takes.
+d000:
+  who: Rashid
+  en: "Ugh……"
+d001:
+  who: Rashid
+  en: "This is bad. Where on earth am I?"
+d002:
+  who: Rashid
+  en: "Where are the others?"
+d003:
+  who: Robin
+  en: "Eeeek!!"
+d004:
+  who: Rashid
+  en: "That's Miss Robin screaming…!"
+d005:
+  who: anyone
+  en: "Come on, let's hurry downstairs."
+d006:
+  who: anyone
+  en: "These stairs go up."
+d007:
+  who: anyone
+  en: "We need to go down…"
+d008:
+  who: Rashid
+  en: "Are you all right?"
+d009:
+  who: Robin
+  en: "Ugh… Hey, Your Lordship! Do I look all right?"
+d010:
+  who: Robin
+  en: "Hmph! How could you let a lady fall into a place like this all alone?"
+d011:
+  who: Rashid
+  en: "I'm sorry……"
+d012:
+  who: Robin
+  en: "Hmph, why are you apologizing, Your Lordship? It's not as if you dropped me!"
+d013:
+  who: Rashid
+  en: "But why do you call me \"Your Lordship\" every time?"
+d014:
+  who: Robin
+  en: "Well, aren't you one?"
+d015:
+  who: Robin
+  en: "Everyone you meet fawns over you: \"Your Highness, Your Highness!\""
+d016:
+  who: Rashid
+  en: "That's probably because they pity me for losing my parents and brothers when I was young."
+d017:
+  who: Rashid
+  en: "That's probably because they feel for me, losing my parents and older brothers as a child."
+d018:
+  who: Robin
+  en: "Ohoho… I don't even know what my parents looked like!"
+d019:
+  who: Rashid
+  en: "Why…"
+d020:
+  who: Robin
+  en: "Oh, I was left at the Thieves' Guild as a baby, or so they say…"
+d021:
+  who: Rashid
+  en: "Oh… I'm sorry."
+d022:
+  who: Robin
+  en: "Well, there's no need to pity me."
+d023:
+  who: Robin
+  en: "I've done fine so far…"
+d024:
+  who: Robin
+  en: "Honestly, I envy how everyone looks up to you. But we were born different, that's all."
+d025:
+  who: Robin
+  en: "But someday, when you're king, you'll spare a thought for poor folk like me too, won't you?"
+d026:
+  who: Rashid
+  en: "Somehow I feel I owe you an apology."
+d027:
+  who: Robin
+  en: "Anyway, let's hurry downstairs and find the others!"

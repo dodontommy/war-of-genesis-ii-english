@@ -1,0 +1,68 @@
+# 43-1 · Aboard the Odyssey: Asmodeus gives chase; the gods resolve to use their true power. Speakers: [99] Beradin, [2:1]
+# Prios, [2:6] Bydgoshze, [2:7] and [2:9] other gods.
+d000:
+  who: Bydgoshze
+  en: "This is bad…"
+d001:
+  who: Prios
+  en: "What is it, Bydgoshze?"
+d002:
+  who: Bydgoshze
+  en: "Heaven's Castle is right behind us!"
+d003:
+  who: Beradin
+  en: "A nuisance to the very end."
+d004:
+  who: god
+  en: "I can't believe it…"
+d005:
+  who: Prios
+  en: "What is it?"
+d006:
+  who: god
+  en: "It's Asmodeus."
+d007:
+  who: Prios
+  en: "What?!"
+d008:
+  who: Prios
+  en: "Unbelievable… Someone who can move that monster…"
+d009:
+  who: Prios
+  en: "Can it be… the one they call the Black Prince…?"
+d010:
+  who: Beradin
+  en: "So that's the strongest Machina?"
+d011:
+  who: Prios
+  en: "It is. We have no choice."
+d012:
+  who: Prios
+  en: "At this rate, Asmodeus will destroy the Odyssey. We'll go out and stop it ourselves."
+d013:
+  who: god
+  en: "Prios, when you say we go out… surely you don't mean…"
+d014:
+  who: Prios
+  en: "I do. Our true power…"
+d015:
+  who: god
+  en: "No! If we use that power… we'll…"
+d016:
+  who: Prios
+  en: "We may run wild, like the Destroyer Gods."
+d017:
+  who: Bydgoshze
+  en: "Not only that. Even our immortality…!"
+d018:
+  who: Prios
+  en: "Do we need immortality any longer?"
+d019:
+  who: Prios
+  en: "If only I can return to Arche, I'll gladly die the moment I set foot there."
+d020:
+  who: Beradin
+  en: "A fine resolve, Prios. But hurry, or the Odyssey may fall before you unleash that power."
+d021:
+  who: Beradin
+  en: "You'd best stop Asmodeus at once."

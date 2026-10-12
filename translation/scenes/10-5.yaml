@@ -1,0 +1,154 @@
+# 10-5 · see the matching 9- scene (shared lines carry identical English).
+obj:
+  who: objective
+  en: "Defeat the Imperial commander"
+d000:
+  who: GS
+  en: "Our main force is fighting the Imperials."
+d001:
+  who: Landam
+  en: "Let's hurry and help them!"
+d002:
+  who: Imperial
+  en: "What on earth happened to the Asura?"
+d003:
+  who: Imperial
+  en: "Disaster! Enemies suddenly appeared inside the fortress, and the Asura……"
+d004:
+  who: Imperial
+  en: "What?"
+d005:
+  who: Imperial
+  en: "I can't believe it. How did enemies get inside the fortress?"
+d006:
+  who: Imperial
+  en: "No choice! Bring out the rebels we captured and show them to the enemy!"
+d007:
+  who: Imperial
+  en: "About that……"
+d008:
+  who: Imperial
+  en: "Why are you dawdling?"
+d009:
+  who: Imperial
+  en: "The intruders rescued them, too."
+d010:
+  who: Imperial
+  en: "I can't believe it."
+d011:
+  who: Iolin
+  en: "The Imperial defenses are formidable."
+d012:
+  who: Duran
+  en: "The terrain here is rough, making it hard for Machina to get in."
+d013:
+  who: Duran
+  en: "If the enemy brings out Machina, it could be a hard fight."
+d014:
+  who: Cameo
+  en: "What's more, the Imperials seem to have a good many mages."
+d015:
+  who: Cameo
+  en: "If they cast their spells all at once, our ordinary soldiers, with their weak magic defense…"
+d016:
+  who: Cameo
+  en: "…could suffer terrible losses."
+d017:
+  who: Locarno
+  en: "Didn't we bring our own mage corps?"
+d018:
+  who: Cameo
+  en: "Yes. We'll counter with wide-area attack spells of our own."
+d019:
+  who: Duran
+  en: "If the mercenaries would help, this would be much easier…"
+d020:
+  who: Locarno
+  en: "Are you still counting on those cowards?"
+d021:
+  who: Iolin
+  en: "I'm sure the mercenaries have their reasons."
+d022:
+  who: Iolin
+  en: "Come, let's begin the operation."
+d023:
+  who: Imperial
+  en: "Ugh……"
+d024:
+  who: anyone
+  en: "At last, the enemy commander is down."
+d025:
+  who: GS
+  en: "Everyone's safe, I see."
+d026:
+  who: Duran
+  en: "But where did all of you come from?"
+d027:
+  who: Locarno
+  en: "Hmph! Showing up just as the fighting ends!"
+d028:
+  who: Erika
+  en: "Arcia……"
+d029:
+  who: Arcia
+  en: "What? You're here!"
+d030:
+  who: Erika
+  en: "The Imperials raided our hideout and brought me here, but these people saved me……"
+d031:
+  who: Marsha
+  en: "They took care of all the fortress's Machina, too."
+d032:
+  who: Iolin
+  en: "GS, how did you get inside the fortress?"
+d033:
+  who: ally
+  en: "Huff, huff……"
+d034:
+  who: Duran
+  en: "A messenger has arrived from Lord Draupnir."
+d035:
+  who: Duran
+  en: "It seems Astania has been invaded by the Imperial garrison from Pendragon."
+d036:
+  who: Duran
+  en: "Lord Draupnir bids us set out for Astania with all speed."
+d037:
+  who: Iolin
+  en: "We have no choice. Details later; the Holy Knights will go ahead by airship."
+d038:
+  who: Iolin
+  en: "The rest of you mercenaries, please get to Astania as quickly as you can."
+d039:
+  who: Rashid
+  en: "It's a shame the airship can't carry everyone."
+d040:
+  who: Iolin
+  en: "Erika, please come with us on the airship."
+d041:
+  who: Erika
+  en: "No. I'll go with these people."
+d042:
+  who: Arcia
+  en: "Erika, the sea route will be very hard……"
+d043:
+  who: Erika
+  en: "But they're the ones who saved me."
+d044:
+  who: Erika
+  en: "I don't know how much help I'll be, but I can at least help with the cooking and the washing."
+d045:
+  who: Arcia
+  en: "You're still……"
+d046:
+  who: Arcia
+  en: "You were so beautiful, tending the wounded with all your heart…"
+d047:
+  who: Arcia
+  en: "…that's when I fell in love with you."
+d048:
+  who: Arcia
+  en: "Very well, if that's what you want……"
+d049:
+  who: Arcia
+  en: "Princess Iolin, forgive me, but I'll go with them to Astania by sea as well."

@@ -1,0 +1,29 @@
+# 20-8A · Cheolsango, a castaway captured by the pirates, fights free and joins. Speakers (global IDs): [65] Cheolsango,
+# [2] Rashid; [10:0] whoever.
+d000:
+  who: Cheolsango
+  en: "Damn, have they surrounded me?"
+d001:
+  who: Cheolsango
+  en: "Hyaah!"
+d002:
+  who: Cheolsango
+  en: "Damn… you cowards! But still!"
+d003:
+  who: Cheolsango
+  en: "Are you pirates too?"
+d004:
+  who: anyone
+  en: "We've come from the continent."
+d005:
+  who: Cheolsango
+  en: "In any case, thank you for your help."
+d006:
+  who: Cheolsango
+  en: "The kraken attacked my comrades and me at sea, and we ended up captured by pirates."
+d007:
+  who: Rashid
+  en: "If you've nowhere else to go, why not come with us?"
+d008:
+  who: Cheolsango
+  en: "Thank you. I'll repay you by doing all I can to help."

@@ -1,0 +1,20 @@
+# 20-8 · Harpies harry the pirates; the pirates try to stop the landing. Speakers (global IDs): [2] Rashid, [18] GS;
+# [3:1] the pirate boss.
+obj:
+  who: objective
+  en: "Defeat the pirates blocking the landing"
+d000:
+  who: Rashid
+  en: "Are they fighting among themselves?"
+d001:
+  who: GS
+  en: "Those winged beasts are called harpies. It seems they don't like pirates."
+d002:
+  who: Pirate
+  en: "I can't believe it. The kraken, beaten!"
+d003:
+  who: Pirate
+  en: "No choice! Everyone, stop them from landing!"
+d004:
+  who: Rashid
+  en: "Come on, let's head farther inland!"

@@ -1,0 +1,53 @@
+# 23-4B · Kals alone in the empty castle challenges the party to a duel. Branch lines are interleaved (hazards.md): each
+# must stand alone. Speakers (global IDs): [2] Rashid, [18] GS, [100] Kals. d016 is his line if the party loses.
+d000:
+  who: Rashid
+  en: "It's very quiet."
+d001:
+  who: GS
+  en: "Looks like they've all left the castle…"
+d002:
+  who: Kals
+  en: "Is that Silver Arrow over there?"
+d003:
+  who: Kals
+  en: "I am Kals of the Empire!"
+d004:
+  who: Rashid
+  en: "The head of the Empire's Four Heavenly Kings!"
+d005:
+  who: GS
+  en: "The Empire's finest swordsman, here alone……"
+d006:
+  who: Kals
+  en: "As you can see, I'm alone. Will any of you face me one on one?"
+d007:
+  who: Kals
+  en: "Heh…… So you mean to come at me all at once?"
+d008:
+  who: Kals
+  en: "Then so be it!"
+d009:
+  who: Kals
+  en: "Very well! If that's how you want it!"
+d010:
+  who: Kals
+  en: "Not bad. But!"
+d011:
+  who: Kals
+  en: "Hmph."
+d012:
+  who: Kals
+  en: "Not bad."
+d013:
+  who: Kals
+  en: "Very well, that's enough for today!"
+d014:
+  who: Rashid
+  en: "He's gone."
+d015:
+  who: GS
+  en: "The Four Heavenly Kings' reputation is no empty boast."
+d016:
+  who: Kals
+  en: "Hmph. Is this all Silver Arrow can do?"

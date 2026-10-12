@@ -1,0 +1,84 @@
+# 23-5B · Side event: Baek Okdang confronts Nangcheon over Old Master Gwak's death; Nangcheon says he was framed. Branch
+# lines are interleaved (d011-d015 if Baek Okdang loses, d016-d024 if he wins). Speakers (global IDs): [68] Nangcheon
+# (old-fashioned martial hero, 하오체), [67] Baek Okdang (archaic martial formality), [2] Rashid, [18] GS.
+d000:
+  who: Nangcheon
+  en: "What's this, have you surrounded me?"
+d001:
+  who: Nangcheon
+  en: "I don't know your reasons, but I won't forgive this!"
+d002:
+  who: Baek Okdang
+  en: "Wait, is that…?"
+d003:
+  who: Rashid
+  en: "What is it?"
+d004:
+  who: Baek Okdang
+  en: "That is the special technique of Nangcheon, my master's killer, whom I came here to find."
+d005:
+  who: Nangcheon
+  en: "And who might you be?"
+d006:
+  who: Baek Okdang
+  en: "I am Baek Okdang, disciple of Old Master Gwak, whom you slew!"
+d007:
+  who: Nangcheon
+  en: "That old man merely died in a fair duel. What grudge could you bear!"
+d008:
+  who: Nangcheon
+  en: "No matter! Whoever you are, come at me!"
+d009:
+  who: Rashid
+  en: "Should we help?"
+d010:
+  who: GS
+  en: "It's a personal feud. We'd best not interfere."
+d011:
+  who: Nangcheon
+  en: "Heh… Not bad, but still green!"
+d012:
+  who: Nangcheon
+  en: "Train some more, and then come and find me again!"
+d013:
+  who: Baek Okdang
+  en: "Ngh!"
+d014:
+  who: Baek Okdang
+  en: "Forgive me, Master."
+d015:
+  who: Rashid
+  en: "Don't be too disappointed. Someday you'll have another chance."
+d016:
+  who: Nangcheon
+  en: "Hmph. Not bad."
+d017:
+  who: Nangcheon
+  en: "To surpass your master… Old Master Gwak must be pleased in the next world."
+d018:
+  who: Nangcheon
+  en: "But I am not the one who killed Old Master Gwak."
+d019:
+  who: Baek Okdang
+  en: "What? What do you mean?"
+d020:
+  who: Nangcheon
+  en: "I won our duel, but we came to respect each other. Despite the difference in our ages,"
+d021:
+  who: Nangcheon
+  en: "we became friends."
+d022:
+  who: Nangcheon
+  en: "I believe someone killed Old Master Gwak as he lay wounded from our duel, and blamed me."
+d023:
+  who: Baek Okdang
+  en: "Making excuses now?"
+d024:
+  who: Nangcheon
+  en: "If you won't believe me, so be it."
+d025:
+  who: Baek Okdang
+  en: "He's gone!"
+d026:
+  who: Baek Okdang
+  en: "Coward… running away…"

@@ -1,0 +1,96 @@
+# 12-10D · The vampire Sengir corners Robin and Gishne; GS's mercenaries arrive; Gishne defects with
+# intelligence on Beradin. Speakers (global IDs): [49] Robin, [104] Gishne, [18] GS; [2:1] Sengir; [10:0]
+# whoever of the mercenaries reaches Gishne. GS and Gishne speak as wary equals (하오체).
+obj:
+  who: objective
+  en: "Rescue Robin and Gishne"
+d000:
+  who: Robin
+  en: "Oh no…"
+d001:
+  who: Gishne
+  en: "It seems we've ventured too deep."
+d002:
+  who: Sengir
+  en: "Heh heh heh… Aren't you Gishne, of the Imperial Mage Corps?"
+d003:
+  who: Gishne
+  en: "You're Sengir, the vampire!"
+d004:
+  who: Sengir
+  en: "I heard you betrayed the Empire."
+d005:
+  who: Gishne
+  en: "What on earth is Beradin doing in a place like this?"
+d006:
+  who: Sengir
+  en: "Whatever Lord Beradin does is none of your concern."
+d007:
+  who: Gishne
+  en: "Is it the Destroyer Statue?"
+d008:
+  who: Sengir
+  en: "You know more than I thought."
+d009:
+  who: Sengir
+  en: "He has already gone back to the Empire with the Destroyer Statue that was here."
+d010:
+  who: Gishne
+  en: "What does Beradin mean to do with the Destroyer Statues?"
+d011:
+  who: Sengir
+  en: "That's not for you to know. In any case, you'll have to die here."
+d012:
+  who: Sengir
+  en: "I'll show you a traitor's fate!"
+d013:
+  who: Robin
+  en: "Damn it, who's Beradin, and what's a Destroyer Statue? Just my luck to get mixed up in this."
+d014:
+  who: anyone
+  en: "Let's get out of here."
+d015:
+  who: Gishne
+  en: "Who are you?"
+d016:
+  who: anyone
+  en: "We're the Dagal Mercenaries, of Silver Arrow. And who are you, to be fighting the Imperials?"
+d017:
+  who: Gishne
+  en: "I'd like to speak with your commander."
+d018:
+  who: GS
+  en: "I'm Gray Scavenger, commander of this unit."
+d019:
+  who: Gishne
+  en: "I am Gishne, a mage who worked in the Empire."
+d020:
+  who: Gishne
+  en: "I have useful information about the Empire's Chancellor, Beradin."
+d021:
+  who: GS
+  en: "You mean to defect?"
+d022:
+  who: Gishne
+  en: "You could call it that."
+d023:
+  who: Gishne
+  en: "I have information I must deliver to your leader, Lord Draupnir."
+d024:
+  who: GS
+  en: "Very well. Then for now, we'll travel together."
+d025:
+  who: GS
+  en: "But what became of Beradin, who they say came in here?"
+d026:
+  who: Gishne
+  en: "He seems to have left already. With the Destroyer Statue……"
+d027:
+  who: GS
+  en: "A Destroyer Statue here too…"
+d028:
+  who: Gishne
+  en: "More importantly, it would be wise to leave here at once and return to Dagal."
+d029:
+  who: GS
+  en: "Understood. We'll do as you say."

@@ -1,0 +1,25 @@
+# 33-1 · Inside the Dark Castle. Speakers: [48] Crow; [2:7] an Imperial soldier.
+obj:
+  who: objective
+  en: "Find the stairs to the dungeon"
+d000:
+  who: Crow
+  en: "Now, shall we look for Iolin?"
+d001:
+  who: Crow
+  en: "Now, shall we go down?"
+d002:
+  who: Imperial
+  en: "Urk!"
+d003:
+  who: Crow
+  en: "Keep your voice down and answer me! Where is the dungeon?"
+d004:
+  who: Imperial
+  en: "Th… the stairs to the right…"
+d005:
+  who: Crow
+  en: "Thank you."
+d006:
+  who: Crow
+  en: "Farewell, then!"

@@ -1,0 +1,13 @@
+# 3-7 · The Ice Castle, GS alone.
+d000:
+  who: GS
+  en: "Hmm… No air moving…?"
+d001:
+  who: GS
+  en: "What's this…?"
+d002:
+  who: GS
+  en: "No one seems to be on this floor. I'll search the one below."
+d003:
+  who: GS
+  en: "What a fool I am…"

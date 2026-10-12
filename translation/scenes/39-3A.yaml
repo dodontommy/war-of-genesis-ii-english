@@ -1,0 +1,35 @@
+# 39-3A · Breaking through to the "Black Prince". hazards.md: [1] is Iolin here; [2]'s d006/d007 are alternate takes; [2:1] is
+# the Black Prince. Speakers: [2] Rashid, [1] Iolin, [18] GS.
+obj:
+  who: objective
+  en: "Defeat the Black Prince"
+d000:
+  who: Rashid
+  en: "What a huge army."
+d001:
+  who: Iolin
+  en: "The Empire's wyvern force is formidable."
+d002:
+  who: Iolin
+  en: "Yet the Gray Knights seem every bit their equal."
+d003:
+  who: GS
+  en: "You flatter us."
+d004:
+  who: GS
+  en: "We must keep the losses on both sides low."
+d005:
+  who: GS
+  en: "I suggest we break through and face the Black Prince directly."
+d006:
+  who: Rashid
+  en: "Agreed! I'll break through the enemy lines with GS!"
+d007:
+  who: Rashid
+  en: "All right, GS! Let's cut a path through together!"
+d008:
+  who: Black Prince
+  en: "Ugh… To think I'd lose…"
+d009:
+  who: Black Prince
+  en: "All forces, retreat!"

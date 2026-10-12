@@ -1,0 +1,44 @@
+# 17-6 · The ruined Temple of the Sun: the Sunstone. Speakers (global IDs): [121] Kaja, [122] Lloyd, [81] Shuri,
+# [123] Maharaja, [64] Maha; [10:0] whoever finds it.
+obj:
+  who: objective
+  en: "Obtain the Sunstone and escape"
+d000:
+  who: Kaja
+  en: "So this is… the Temple of the Sun…?"
+d001:
+  who: Lloyd
+  en: "It's spookier than I expected."
+d002:
+  who: Shuri
+  en: "Ruined temple or not, I don't understand how it became a den of monsters…"
+d003:
+  who: Shuri
+  en: "Anyway, let's hurry and find the Sunstone we came for."
+d004:
+  who: Maharaja
+  en: "By the way, what does the Sunstone look like?"
+d005:
+  who: Kaja
+  en: "According to Captain Penelo, it's a stone that glows red… It should catch the eye right away."
+d006:
+  who: anyone
+  en: "What's this…? The Sunstone…!"
+d007:
+  who: Shuri
+  en: "No doubt about it. The light welling up from inside it is worthy of the name."
+d008:
+  who: Lloyd
+  en: "It takes the place of a compass? What kind of power could it have?"
+d009:
+  who: Maha
+  en: "Anyway, let's take this stone and head back."
+d010:
+  who: Maha
+  en: "Now we can really set sail."
+d011:
+  who: anyone
+  en: "Come on, let's hurry back to Pendragon."
+d012:
+  who: Shuri
+  en: "Fighting monsters is pointless. Let's hurry and find the Sunstone."

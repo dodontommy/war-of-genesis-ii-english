@@ -1,0 +1,53 @@
+# 29-0 · Captions set the scene (max 34 columns a line); Strider brings Dagal's mercenaries to Sara's surrounded
+# Valkyries. Speakers (global IDs): [120] May, [119] Sara, [118] Strider, [5] Michael, [7] Joel.
+obj:
+  who: objective
+  en: "Rescue Sara and drive off the Imperial troops"
+c000:
+  who: caption
+  en: "\nBifrost's civil war between the\nGrand Duke's faction and the\nCouncil of Elders grew fiercer,\nand the Grand Duke's faction,\nwith no one to rally around,\nwas driven into a corner."
+c001:
+  who: caption
+  en: "\nAs the Council's offensive, backed\nby Imperial troops, grew fiercer,\nDagal sent Strider to Bifrost\nto rescue the Valkyries who\nsided with Silver Arrow."
+d000:
+  who: May
+  en: "There are too many of them!"
+d001:
+  who: Sara
+  en: "Are we surrounded?"
+d002:
+  who: Sara
+  en: "Filthy Imperials! Everyone, give it everything and break through!"
+d003:
+  who: Strider
+  en: "Damn…! Sara's Valkyries…!"
+d004:
+  who: Michael
+  en: "They seem to be surrounded."
+d005:
+  who: Joel
+  en: "Let's hurry and save them."
+d006:
+  who: Strider
+  en: "What on earth happened?"
+d007:
+  who: Sara
+  en: "It's been a long time, Strider…"
+d008:
+  who: Strider
+  en: "Lord Draupnir sent us. I've brought the Dagal Mercenaries."
+d009:
+  who: Sara
+  en: "Lord Draupnir is as remarkable as ever."
+d010:
+  who: Sara
+  en: "We did find conclusive proof that the Council had called in Imperial troops, but……"
+d011:
+  who: Sara
+  en: "I never thought they'd openly send a whole Imperial army against us……"
+d012:
+  who: Strider
+  en: "Now that it's come to this, force is the only answer."
+d013:
+  who: Strider
+  en: "Then join us in attacking Bifrost Castle, now held by the Elders."

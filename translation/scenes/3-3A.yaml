@@ -1,0 +1,10 @@
+# 3-3A · see the matching 4-x scene.
+d000:
+  who: GS
+  en: "This cave doesn't seem to lead anywhere."
+d001:
+  who: GS
+  en: "We'd better go back the way we came."
+d002:
+  who: anyone
+  en: "Come, let's go back."

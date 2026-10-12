@@ -1,0 +1,115 @@
+# 42-3D · As 42-3C, without the last line. Speakers: [99] Beradin, [2:1] Prios, [2:7] Elgamedes, other gods.
+d000:
+  who: Beradin
+  en: "Heh… Now no one can stop us."
+d001:
+  who: god
+  en: "At last… our dream of thousands of years is coming true…!"
+d002:
+  who: god
+  en: "Wait, Shakbari isn't here yet."
+d003:
+  who: Prios
+  en: "Shakbari? When Heaven's Castle shook, she went to inspect"
+d004:
+  who: Prios
+  en: "the power room, but she never came back."
+d005:
+  who: god
+  en: "If we haven't left the atmosphere, she should still be able to reach us, but…"
+d006:
+  who: god
+  en: "Surely… the humans…?"
+d007:
+  who: Beradin
+  en: "Hm… I see. She may have fallen to Kals."
+d008:
+  who: Elgamedes
+  en: "Nonsense! Shakbari is one of our mightiest warriors."
+d009:
+  who: Elgamedes
+  en: "She's not one to fall to a mere human!"
+d010:
+  who: Elgamedes
+  en: "Besides, isn't Kals your own man, Beradin?"
+d011:
+  who: Beradin
+  en: "Strictly speaking, he isn't my man."
+d012:
+  who: god
+  en: "What do you mean?"
+d013:
+  who: Beradin
+  en: "He was only the Black Prince's faithful dog, feigning loyalty to me."
+d014:
+  who: Prios
+  en: "You knew that, and still you brought him aboard Heaven's Castle?!"
+d015:
+  who: Beradin
+  en: "Ah… Had I refused, he would have forced his way aboard. That would have been worse."
+d016:
+  who: Beradin
+  en: "After the Black Prince, he's the most troublesome fellow there is."
+d017:
+  who: Beradin
+  en: "I knew he was disloyal, but keeping him close let me watch his every move."
+d018:
+  who: Elgamedes
+  en: "Then… are you telling me you knew this Kals would sabotage Heaven's Castle,"
+d019:
+  who: Elgamedes
+  en: "all along?"
+d020:
+  who: Beradin
+  en: "Heh… Of course I knew. I'm sorry it came to this, but in the end Shakbari stopped him"
+d021:
+  who: Beradin
+  en: "in my place, so to speak."
+d022:
+  who: Elgamedes
+  en: "You…! Shakbari…!!"
+d023:
+  who: Beradin
+  en: "Ah… I said I was sorry."
+d024:
+  who: Elgamedes
+  en: "Is \"sorry\" all you have to say? What about Shakbari?!"
+d025:
+  who: Beradin
+  en: "To put it bluntly, that depends on her skill."
+d026:
+  who: Beradin
+  en: "If she can beat Kals, she'll come back here. If she loses, that's the end of her."
+d027:
+  who: Elgamedes
+  en: "You bastard!"
+d028:
+  who: Prios
+  en: "Enough, Elgamedes!"
+d029:
+  who: Elgamedes
+  en: "But Prios…!"
+d030:
+  who: Prios
+  en: "We must abandon her."
+d031:
+  who: god
+  en: "Prios!"
+d032:
+  who: Prios
+  en: "There's nothing to be done now."
+d033:
+  who: Prios
+  en: "It isn't as if we've never lost comrades before."
+d034:
+  who: Prios
+  en: "If we can't sacrifice one small thing, our dream of thousands of years will come to nothing."
+d035:
+  who: god
+  en: "Prios……"
+d036:
+  who: Prios
+  en: "Now, take us out of the atmosphere!"
+d037:
+  who: Beradin
+  en: "A wise decision indeed."

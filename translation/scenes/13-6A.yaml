@@ -1,0 +1,71 @@
+# 13-6A · Iljimae, last of the Royal Assassin Corps' Shinpung squad, swears service to Iolin. Speakers (global
+# IDs): [17] Iljimae (formal vassal speech; "Your Majesty", then "my liege"), [1] Iolin, [3] Duran.
+d000:
+  who: Iljimae
+  en: "Your Majesty. It is an honor to meet you."
+d001:
+  who: Iljimae
+  en: "I am Iljimae, of the Royal Assassin Corps, Shinpung squad."
+d002:
+  who: Iolin
+  en: "There are Shinpung squad members still left?"
+d003:
+  who: Duran
+  en: "I understood they all fell alongside the late king in the last war……"
+d004:
+  who: Iljimae
+  en: "I was barely ten years old then, too young to go with them."
+d005:
+  who: Iolin
+  en: "Then you must be only…"
+d006:
+  who: Iljimae
+  en: "I still have much to learn."
+d007:
+  who: Iljimae
+  en: "But my mother raised me in the assassin's arts from childhood, so I don't"
+d008:
+  who: Iljimae
+  en: "believe I fall behind any other assassin."
+d009:
+  who: Iolin
+  en: "But how were you able to help us?"
+d010:
+  who: Iljimae
+  en: "While training in a village, I heard Silver Arrow had taken back Pendragon Castle, and came."
+d011:
+  who: Iljimae
+  en: "The Black Shadows had laid a death array, so I struck its leader and drove them off."
+d012:
+  who: Iolin
+  en: "Surely the assassins didn't flee from you alone……"
+d013:
+  who: Iljimae
+  en: "It was my family's name more than me, I think."
+d014:
+  who: Iljimae
+  en: "They say the Shinpung squad once turned a Black Shadow array back on them and routed them."
+d015:
+  who: Iljimae
+  en: "They must have taken fright and fled."
+d016:
+  who: Duran
+  en: "Thanks to you, we're out of danger."
+d017:
+  who: Iljimae
+  en: "Your Majesty, I have a request."
+d018:
+  who: Iolin
+  en: "What is it?"
+d019:
+  who: Iljimae
+  en: "Please let me fight in this war too."
+d020:
+  who: Iljimae
+  en: "By the tradition of the Shinpung squad, I wish to serve at my liege's side."
+d021:
+  who: Iolin
+  en: "Of course you're welcome. Your help will make us much stronger."
+d022:
+  who: Iljimae
+  en: "Thank you, my liege."

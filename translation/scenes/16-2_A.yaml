@@ -1,0 +1,52 @@
+# 16-2_A · Returning to the pyramid's first floor. Speakers (global IDs): [48] Crow, [2] Rashid. Shared lines match 16-2.
+d000:
+  who: Crow
+  en: "Back to the floor below."
+d001:
+  who: Crow
+  en: "Did you forget something here?"
+d002:
+  who: Rashid
+  en: "Well… somehow…"
+d003:
+  who: Crow
+  en: "Are you still not ready?"
+d004:
+  who: Rashid
+  en: "Not yet… I'll train some more and try again."
+d005:
+  who: Rashid
+  en: "Let's go back up."
+d006:
+  who: Crow
+  en: "Hm, very well."
+d007:
+  who: Crow
+  en: "No…! Was this still too much for Rashid…?"
+d008:
+  who: Crow
+  en: "I'll have to rethink this…"
+d009:
+  who: Crow
+  en: "Good. Looks like we've cleared out all the monsters here."
+d010:
+  who: Rashid
+  en: "Let's go back up."
+d011:
+  who: Crow
+  en: "Ngh… I let my guard down… Wounded by mere monsters…"
+d012:
+  who: Rashid
+  en: "Crow!"
+d013:
+  who: Crow
+  en: "This wound is worse than I thought… I'll go on ahead and wait for you."
+d014:
+  who: Crow
+  en: "Will you be all right alone, Rashid?"
+d015:
+  who: Rashid
+  en: "Ah… Don't worry about me. I can do it on my own."
+d016:
+  who: Crow
+  en: "Right… Then I'll trust you."

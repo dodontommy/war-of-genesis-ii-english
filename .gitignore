@@ -1,0 +1,16 @@
+# copyrighted game data and anything derived from it
+game/
+states/
+*.zip
+*.bin
+*.cue
+*.iso
+*.isz
+*.i0[0-9]
+*.state
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/

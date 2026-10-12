@@ -1,0 +1,19 @@
+# 22-2BI · The Temple of the Scepter. Speakers (global IDs): [104] Gishne, [2] Rashid, [18] GS.
+d000:
+  who: Gishne
+  en: "This seems to be the Temple of the Scepter."
+d001:
+  who: Rashid
+  en: "Then the Scepter of Glory?"
+d002:
+  who: Gishne
+  en: "Yes. The scepter symbolizes royal authority. It seems to be the key to this seal."
+d003:
+  who: Rashid
+  en: "Right, let's place the scepter here!"
+c000:
+  who: caption
+  en: "\n<< Scepter of Glory:\nSeal Released >>"
+d004:
+  who: GS
+  en: "The temple and the scepter are resonating."

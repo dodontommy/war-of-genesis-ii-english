@@ -1,0 +1,47 @@
+# 39-1 · Thunderdoom besieged; the Gray Knights arrive. From here [18] appears to Silver Arrow as GS. Speakers (global IDs):
+# [7] Joel, [2] Rashid (calls him 형님: "GS"), [18] GS, [81] Shuri, [1] Iolin, [49] Robin.
+obj:
+  who: objective
+  en: "Defend Thunderdoom Fortress"
+d000:
+  who: Joel
+  en: "The first wall has fallen."
+d001:
+  who: Rashid
+  en: "First-line defenders, deal with the enemies coming over the wall. Archers,"
+d002:
+  who: Rashid
+  en: "shoot down the enemy's wyvern corps, please."
+d003:
+  who: Rashid
+  en: "The Black Prince…… Same army, but far stronger than in Beradin's day!"
+d004:
+  who: GS
+  en: "Looks like we're not too late."
+d005:
+  who: GS
+  en: "All units, charge, and support Silver Arrow!"
+d006:
+  who: Shuri
+  en: "A strange force has appeared behind the enemy."
+d007:
+  who: Iolin
+  en: "Enemy reinforcements?"
+d008:
+  who: Rashid
+  en: "GS!"
+d009:
+  who: Iolin
+  en: "GS… you're alive."
+d010:
+  who: GS
+  en: "It's been a long time, Your Highness… and Rashid."
+d011:
+  who: Robin
+  en: "Heavens… so the rumor was true."
+d012:
+  who: Iolin
+  en: "Are those the Phantom Corps?"
+d013:
+  who: GS
+  en: "They are. The Gray Knights."

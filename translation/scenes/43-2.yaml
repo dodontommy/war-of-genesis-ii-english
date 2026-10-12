@@ -1,0 +1,101 @@
+# 43-2 · Against the High Gods in their true forms. Captions are the gods' voices, each headed with the speaker's name
+# (max 34 columns a line). Speakers (global IDs): [18] Steiner, [2] Rashid, [22] Landam, [106] Kashtar, [115] Kasim.
+obj:
+  who: objective
+  en: "Defeat the Twelve Gods"
+c000:
+  who: caption
+  en: "\n\n\nPrios\n\nFoolish humans!\nHow dare you defy\nthe majesty of the gods!"
+d000:
+  who: Steiner
+  en: "Do you think casting aside the world you made like an old shoe is the work of gods?"
+c001:
+  who: caption
+  en: "\n\n\nPrios\n\nVery well.\nNo more words are needed.\nBehold the wrath of the gods!"
+d001:
+  who: Steiner
+  en: "What's that?"
+c002:
+  who: caption
+  en: "\n\n\nErzias\n\nMy friends,\nyou must destroy the humans\nand set foot on Arche"
+c003:
+  who: caption
+  en: "\n\n\nErzias\n\nI give my life for you"
+d002:
+  who: Rashid
+  en: "Ngh…!"
+d003:
+  who: Rashid
+  en: "We can't lose like this! Everyone, don't give up until the very end!"
+d004:
+  who: Landam
+  en: "Gods we served or not, they have no right to destroy us!"
+d005:
+  who: Landam
+  en: "I may not beat you myself, but together, we will surely overcome you!"
+d006:
+  who: Kashtar
+  en: "Ngh…!"
+d007:
+  who: Kashtar
+  en: "So this is where you shake me off?"
+d008:
+  who: Kashtar
+  en: "If even I can withstand you like this, His Highness the Black Prince will crush you!"
+d009:
+  who: Kashtar
+  en: "Gods, know the fear of standing before true strength!"
+d010:
+  who: Kasim
+  en: "Ugh!!"
+d011:
+  who: Kasim
+  en: "Though I retreat in defeat, His Highness the Black Prince will avenge this humiliation."
+d012:
+  who: Kasim
+  en: "Everyone!! Do not fear the gods!"
+c004:
+  who: caption
+  en: "\n\n\nPrios\n\nSo…\nthis is the strongest Machina…"
+d013:
+  who: Steiner
+  en: "Your own creation."
+c005:
+  who: caption
+  en: "\n\n\nPrios\n\nYes… All our works\nsurpass us…"
+c006:
+  who: caption
+  en: "\n\n\nPrios\n\nPerhaps…\nI was wrong"
+c007:
+  who: caption
+  en: "\n\n\nPrios\n\nBut there was something\nI left behind on Arche"
+c008:
+  who: caption
+  en: "\n\n\nPrios\n\nThis world is precious too,\nbut I could not give up Arche"
+c009:
+  who: caption
+  en: "\n\n\nPrios\n\nAll the more, since\nit was I who destroyed it\n……"
+c010:
+  who: caption
+  en: "\n\n\nPrios\n\nNow, go to Beradin"
+c011:
+  who: caption
+  en: "\n\n\nPrios\n\nI don't know whether you can\nstop him, but I will pray\nthat your strong will…\nprevails…"
+d014:
+  who: Rashid
+  en: "Crown Prince Steiner, our Machina can't follow the Odyssey any further."
+d015:
+  who: Rashid
+  en: "The rest is now up to you."
+d016:
+  who: Kashtar
+  en: "Forgive us, Your Highness… We must turn back here."
+d017:
+  who: Kasim
+  en: "Your Highness… We leave this world, Antaria, in your hands."
+d018:
+  who: Steiner
+  en: "The power of will shall prevail."
+c012:
+  who: caption
+  en: "\n\n\nPrios\n\nFools…\nBe buried along with this world"

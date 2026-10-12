@@ -1,0 +1,86 @@
+# 18-5C · Gishne confronts Beradin over a Destroyer Statue and reveals he is Vishnu's disciple. Speakers (global IDs):
+# [99] Beradin (quiet, courtly, sardonic), [104] Gishne, [2] Rashid, [49] Robin.
+d000:
+  who: Beradin
+  en: "Heh. So this is the Destroyer Statue?"
+d001:
+  who: Gishne
+  en: "Stop right there, Beradin!"
+d002:
+  who: Beradin
+  en: "Hm…? Someone in my way?"
+d003:
+  who: Gishne
+  en: "I am Gishne, disciple of Lord Vishnu!"
+d004:
+  who: Beradin
+  en: "Oho… A disciple of the Imperial Sage."
+d005:
+  who: Beradin
+  en: "But to show yourself in a place like this, alone… I'm impressed."
+d006:
+  who: Gishne
+  en: "Very well! Now tell me this."
+d007:
+  who: Gishne
+  en: "Why are you using the Empire's power to gather the Destroyer Statues!"
+d008:
+  who: Beradin
+  en: "You seem to have misunderstood something."
+d009:
+  who: Beradin
+  en: "What do you suppose your situation is right now?"
+d010:
+  who: Gishne
+  en: "You mean these soldiers?"
+d011:
+  who: Beradin
+  en: "What? Chain magic!"
+d012:
+  who: Gishne
+  en: "I have already mastered all that Lord Vishnu taught me!"
+d013:
+  who: Beradin
+  en: "Very well. Let's see what you can do."
+d014:
+  who: Beradin
+  en: "Now, enough games. I think I'll be on my way."
+d015:
+  who: Beradin
+  en: "Until we meet again, disciple of the Imperial Sage!"
+d016:
+  who: Rashid
+  en: "Gishne, are you all right?"
+d017:
+  who: Gishne
+  en: "Beradin?"
+d018:
+  who: Rashid
+  en: "He's vanished, along with the Destroyer Statue."
+d019:
+  who: Gishne
+  en: "A formidable man indeed. Had he wished it, I believe he could have killed me with ease."
+d020:
+  who: Robin
+  en: "You were pretty amazing yourself, Gishne!"
+d021:
+  who: Gishne
+  en: "Forgive me for hiding my powers. In truth, I am a disciple of Lord Vishnu, the Imperial Sage."
+d022:
+  who: Gishne
+  en: "Troubled by Beradin's abuses, my master went home long ago and teaches his disciples there."
+d023:
+  who: Gishne
+  en: "He also found Beradin's latest exploration of ruins suspicious, so he sent me."
+d024:
+  who: Rashid
+  en: "In any case, the Destroyer Statue has been taken from us."
+d025:
+  who: Rashid
+  en: "It can't be helped. What's lost is lost."
+d026:
+  who: Rashid
+  en: "Let's go upstairs and help GS."
+d027:
+  who: Beradin
+  en: "Hmph!"

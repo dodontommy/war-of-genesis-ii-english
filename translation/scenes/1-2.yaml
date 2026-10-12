@@ -1,0 +1,56 @@
+# 1-2 · Royal rangers Hamill and Mark search the Sulfur Cavern for "Ascalon".
+# d010-d017 are position-triggered variants: whichever ranger reaches the spot speaks.
+d000:
+  who: Hamill
+  en: "This is strange… Ascalon? Don't tell me it was buried in a place like this."
+d001:
+  who: Mark
+  en: "That makes no sense. Whatever the legends say, Ascalon isn't a god."
+d002:
+  who: Mark
+  en: "It's only a Machina the gods made. It can't move without a pilot."
+d003:
+  who: Mark
+  en: "It's just a hunk of machinery. Everybody knows that."
+d004:
+  who: Hamill
+  en: "Well, none of us has ever seen it, so who can say? You never know."
+d005:
+  who: Hamill
+  en: "Maybe Ascalon really is an agent of the gods."
+d006:
+  who: Mark
+  en: "More to the point… I think they mistook some other Machina for it."
+d007:
+  who: Hamill
+  en: "Another Machina? What are you saying? It's not as if some other nation means to invade."
+d008:
+  who: Mark
+  en: "Who's to say?"
+d009:
+  who: Mark
+  en: "Either way, if we search this cave properly, we might turn up a clue."
+d010:
+  who: Mark
+  en: "Hey! Found anything?"
+d011:
+  who: Hamill
+  en: "Take a look at this. Footprints, leading off that way."
+d012:
+  who: Hamill
+  en: "This could be the lead we need."
+d013:
+  who: Mark (code says Hamill)
+  en: "Hamill! Slow down, will you!"
+d014:
+  who: Hamill (code says Mark)
+  en: "There's no time to dawdle. We could be onto something important."
+d015:
+  who: either ranger
+  en: "Hey! Find anything?"
+d016:
+  who: either ranger
+  en: "Hmm… look at this!"
+d017:
+  who: either ranger
+  en: "Footprints, heading this way. This could be our lead."

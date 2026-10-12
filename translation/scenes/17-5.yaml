@@ -1,0 +1,32 @@
+# 17-5 · The river crossing toward Astania; bandits. Speakers (global IDs): [64] Maha, [121] Kaja, [81] Shuri,
+# [122] Lloyd.
+obj:
+  who: objective
+  en: "Defeat the bandit boss"
+d000:
+  who: Maha
+  en: "Once we cross this river, the way to Astania is open."
+d001:
+  who: Kaja
+  en: "Anyway, thank you for coming along."
+d002:
+  who: Shuri
+  en: "But finding the Sunstone won't be as easy as you think."
+d003:
+  who: Lloyd
+  en: "That's right, miss! It's not too late to turn back……"
+d004:
+  who: Kaja
+  en: "Hmph! Some men you are…"
+d005:
+  who: Maha
+  en: "That aside, they say bandits are turning up everywhere lately. We have to be careful."
+d006:
+  who: Shuri
+  en: "It's starting to rain. This is getting to be a nuisance……"
+d007:
+  who: Maha
+  en: "From the look of the sky, it'll rain soon. Let's cross the river quickly."
+d008:
+  who: Shuri
+  en: "Now, Astania isn't far."

@@ -1,0 +1,89 @@
+# 7-10A · After the escape: Ariana entrusts his son, Ariana Jr., to Arcia. Speakers (global IDs):
+# [72] Arcia, [75] Ariana, [76] Ariana Jr.
+d000:
+  who: Ariana
+  en: "Well, that should have thrown them off our trail."
+d001:
+  who: Arcia
+  en: "Thanks to you, sir, we escaped disaster. Thank you, truly."
+d002:
+  who: Ariana
+  en: "Ha ha… Old as I am, a man has to do what needs doing, or he isn't really living."
+d003:
+  who: Ariana
+  en: "Be that as it may… as it happens, I have a favor to ask of you…"
+d004:
+  who: Arcia
+  en: "If Lord Ariana asks it, the honor is mine."
+d005:
+  who: Arcia
+  en: "Just say the word. I'll help however I can."
+d006:
+  who: Ariana
+  en: "Hmm… It's nothing much… but it may be a bother."
+d007:
+  who: Ariana
+  en: "Junior, come here and greet this gentleman."
+d008:
+  who: Ariana Jr.
+  en: "How do you do."
+d009:
+  who: Arcia
+  en: "And this young man is…?"
+d010:
+  who: Ariana
+  en: "This one is my son."
+d011:
+  who: Arcia
+  en: "What a handsome young man."
+d012:
+  who: Ariana
+  en: "Takes after me: fine on the outside, but still half-grown on the inside!"
+d013:
+  who: Arcia
+  en: "Your son, Lord Ariana? Surely he's nothing of the sort…"
+d014:
+  who: Ariana
+  en: "No, I'm not joking. That's why I'm asking… I'd like you to take him under your wing."
+d015:
+  who: Ariana Jr.
+  en: "Father! What are you saying?!"
+d016:
+  who: Ariana
+  en: "Junior, it's time you learned about the wide world and about life. No arguing; off you go."
+d017:
+  who: Ariana
+  en: "I know I can trust you. Make a real man of him. I'm counting on you."
+d018:
+  who: Arcia
+  en: "I don't know if I'll do it well… but I'll do my best."
+d019:
+  who: Ariana
+  en: "Good… Now that you've agreed, my mind is at ease…"
+d020:
+  who: Ariana
+  en: "Ah, and these are my pupils. They'll be of some small help."
+d021:
+  who: Ariana
+  en: "Well then, I must be on my way again… I'm counting on you. Farewell."
+d022:
+  who: Ariana Jr.
+  en: "Father!"
+d023:
+  who: Ariana Jr.
+  en: "Fatheeer!!! Ngh…"
+d024:
+  who: Arcia
+  en: "Well, Ariana Junior. May I just call you Ariana?"
+d025:
+  who: Arcia
+  en: "Your father didn't want to keep you in his own shadow."
+d026:
+  who: Arcia
+  en: "I don't know if I can make a fine man of you, but I'd like to show you the wider world."
+d027:
+  who: Arcia
+  en: "From now on, think of me as an older brother, and follow me."
+d028:
+  who: Ariana Jr.
+  en: "Yes, sir…"

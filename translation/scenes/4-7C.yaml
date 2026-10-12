@@ -1,0 +1,7 @@
+# 4-7C · Locarno, alone, fighting off monsters. The caption ends the dungeon.
+d000:
+  who: Locarno
+  en: "Huff, huff… Just how many more of them are coming?"
+c000:
+  who: caption
+  en: "Locarno made it back\nto the village three days later."

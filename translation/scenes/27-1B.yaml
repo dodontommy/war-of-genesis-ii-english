@@ -1,0 +1,32 @@
+# 27-1B · The bandits' main base is the Resistance's old mountain camp. Speakers (global IDs): [73] Erika, [75]
+# Ariana, [72] Arcia.
+d000:
+  who: Erika
+  en: "The last rain has raised the water quite a bit."
+d001:
+  who: Ariana
+  en: "The stream's risen so much… At least the folk below won't fret over their crops."
+d002:
+  who: Arcia
+  en: "I sense killing intent."
+d003:
+  who: Ariana
+  en: "Hm… You're right. There seem to be bandits lying in wait nearby."
+d004:
+  who: Ariana
+  en: "Bandits really do keep turning up everywhere."
+d005:
+  who: Arcia
+  en: "It can't be helped. We'll have to raid their base and root them out."
+d006:
+  who: Erika
+  en: "They say the bandits' main base is the old camp the Resistance once used."
+d007:
+  who: Arcia
+  en: "What?"
+d008:
+  who: Erika
+  en: "Just as those bandits said, they're posing as the Resistance and robbing people in your name."
+d009:
+  who: Arcia
+  en: "I won't stand for this…!"

@@ -1,0 +1,71 @@
+# 12-5 · The bandits try the very same ambush again, on the boss's "genius" logic. Broad comedy.
+# Speakers (global IDs): [18] GS, [7] Joel; [3:24] the bandit boss, [3:25] his lackey.
+obj:
+  who: objective
+  en: "Wipe out the bandits"
+d000:
+  who: bandit
+  en: "They're way stronger than we thought. What do we do, boss?"
+d001:
+  who: bandit boss
+  en: "Hmm… We can't just back off like this!"
+d002:
+  who: bandit boss
+  en: "Right, lie in wait like before!"
+d003:
+  who: bandit
+  en: "Aw… But they'll catch on right away, won't they?"
+d004:
+  who: bandit boss
+  en: "You really are an idiot."
+d005:
+  who: bandit
+  en: "Huh…? Why…"
+d006:
+  who: bandit boss
+  en: "They'd never imagine we'd attack the exact same way!"
+d007:
+  who: bandit boss
+  en: "They'll never think we'd pull the same ambush twice."
+d008:
+  who: bandit boss
+  en: "Turning the enemy's thinking against him is fine tactics."
+d009:
+  who: bandit boss
+  en: "Without a genius brain like mine, no one could ever see through it."
+d010:
+  who: bandit boss
+  en: "Understand?!"
+d011:
+  who: bandit
+  en: "Uh…"
+d012:
+  who: bandit boss
+  en: "Good! Then get ready to ambush again."
+d013:
+  who: bandit boss
+  en: "Now! Spring the ambush!"
+d014:
+  who: bandit boss
+  en: "Bwahaha! You fell for my advanced tactics and froze up!! Now's our chance! Attack!"
+d015:
+  who: Joel
+  en: "…This is so… absurd… I'm speechless…"
+d016:
+  who: GS
+  en: "Now I see… they're not bandits. They're fools."
+d017:
+  who: Joel
+  en: "Let's just ignore them and keep going."
+d018:
+  who: GS
+  en: "Yes, that's best."
+d019:
+  who: bandit boss
+  en: "What, you're ignoring us?!"
+d020:
+  who: bandit boss
+  en: "Fight! Fight them, I said!"
+d021:
+  who: GS
+  en: "Now I've seen everything."

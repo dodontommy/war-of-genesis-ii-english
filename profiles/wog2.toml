@@ -1,0 +1,20 @@
+# War of Genesis II profile for wogctl. Paths are relative to the repo root.
+
+[core.options]
+dosbox_pure_cycles = "77000"  # fixed Pentium-100 speed: "auto"/"max" follow host load, which breaks replay determinism
+dosbox_pure_machine = "svga"
+dosbox_pure_memory_size = "16"
+dosbox_pure_mouse_input = "true"
+dosbox_pure_auto_mapping = "false"
+dosbox_pure_on_screen_keyboard = "false"
+dosbox_pure_savestate = "rewind"  # rewind mode steps emulation in lockstep with frames (deterministic replays)
+
+[boot]
+menu_row = 3            # C:\GENE2.COM in the dosbox-pure start menu (CHP, COMBATII, DOS4GW, GENE2)
+menu_wait_frames = 300  # max frames to wait for the start menu to appear
+title_wait_frames = 3000
+
+[cursor]
+sprite = "game/cursor.png"   # captured by `wogctl capture-cursor`; gitignored because it is game art
+hotspot = [0, 0]
+mickeys_per_pixel = [1.5, 1.5]

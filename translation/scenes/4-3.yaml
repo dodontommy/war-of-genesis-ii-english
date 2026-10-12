@@ -1,0 +1,41 @@
+# 4-3 · The cave between Bifrost and the Arctic (a branching maze; the variant files are its rooms).
+# Speakers (global IDs): [18] GS, [1] Iolin, [3] Duran, [4] Locarno.
+d000:
+  who: GS
+  en: "This cave connects Bifrost with the Arctic."
+d001:
+  who: GS
+  en: "It's an easier way through than crossing the mountains."
+d002:
+  who: Duran
+  en: "Somehow I don't like the feel of this place."
+d003:
+  who: GS
+  en: "Stay right behind me and you'll get through fairly safely."
+d004:
+  who: Locarno
+  en: "Hmph, what a show-off!"
+d005:
+  who: Locarno
+  en: "In any case, we follow Her Highness's wishes."
+d006:
+  who: Locarno
+  en: "We'll take whichever cave Her Highness chooses."
+d007:
+  who: Iolin
+  en: "Let's go through this passage."
+d008:
+  who: Iolin
+  en: "Let's try this passage."
+d009:
+  who: Iolin
+  en: "Come, let's follow GS through this passage."
+d010:
+  who: anyone
+  en: "Let's get out of this cave for now."
+d011:
+  who: Iolin
+  en: "Ah… To fall in a place like this…"
+d012:
+  who: GS
+  en: "Is this where it ends…?"

@@ -1,0 +1,39 @@
+# 8-2 · Robin, fleeing through a forest full of Imperial searchers; a nameless swordsman (Crow) cuts into
+# them. Speakers (global IDs): [49] Robin, [48] Crow (never named here); [2:3] the Imperial commander,
+# [2:8], [2:9] soldiers.
+d000:
+  who: Robin
+  en: "Imperials everywhere…"
+d001:
+  who: Imperial commander
+  en: "Still nothing?"
+d002:
+  who: Imperial soldier
+  en: "We're searching every corner of the forest. We should have news soon."
+d003:
+  who: Imperial commander
+  en: "The whole Imperial army run ragged over one lousy thief!"
+d004:
+  who: Robin
+  en: "No going back to Cyrups now. I'd better head west, into the desert."
+d005:
+  who: Crow
+  en: "Imperials?"
+d006:
+  who: Crow
+  en: "Running riot in a place like this…"
+d007:
+  who: Robin
+  en: "Good, while they're busy, I'll slip away west."
+d008:
+  who: Imperial commander
+  en: "What are you doing? Haven't you caught her yet?"
+d009:
+  who: Robin
+  en: "Ohoho, keep up the good work, Imperial gentlemen~"
+d010:
+  who: Imperial soldier
+  en: "Who goes there!"
+d011:
+  who: Crow
+  en: "Hmph. I have no name to give the likes of you."

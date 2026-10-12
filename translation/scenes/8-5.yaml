@@ -1,0 +1,57 @@
+# 8-5 · Robin cornered near Suscas; the Imperial mage Gishne turns on his own men and takes her side.
+# Speakers (global IDs): [49] Robin, [104] Gishne; [2:1] the Imperial commander, [2:5], [2:6] soldiers.
+# Gishne speaks to her as a dignified stranger (하오체) at first.
+d000:
+  who: Robin
+  en: "Huff, huff… If I can just get out of here, I can slip into Suscas…"
+d001:
+  who: Imperial soldier
+  en: "Damn it! All this trouble over one lousy thief!"
+d002:
+  who: Imperial soldier
+  en: "This time, let's finish her off!"
+d003:
+  who: Imperial commander
+  en: "Heh! Just as I thought, she's coming this way!"
+d004:
+  who: Robin
+  en: "Eek! I'm surrounded!"
+d005:
+  who: Gishne
+  en: "Hmm… So that young lady is the thief who stole the parchment in question?"
+d006:
+  who: Gishne
+  en: "Let's get out of here!"
+d007:
+  who: Robin
+  en: "Who are you?"
+d008:
+  who: Gishne
+  en: "Whoever I am, you have little choice, do you not?"
+d009:
+  who: Gishne
+  en: "First let us get out of here. Then come with me to Bifrost."
+d010:
+  who: Robin
+  en: "Hah! Die, Imperials!"
+d011:
+  who: Gishne
+  en: "Miss, please calm down."
+d012:
+  who: Gishne
+  en: "I am on your side. Let us get out of here first."
+d013:
+  who: Imperial commander
+  en: "What? Master Gishne! What are you doing?"
+d014:
+  who: Gishne
+  en: "I'll raise a sandstorm to confuse the Imperials. Let us get out of here, quickly."
+d015:
+  who: Gishne
+  en: "Head east, and we can shake off their pursuit."
+d016:
+  who: Robin
+  en: "Ohh, you're quite something, aren't you?"
+d017:
+  who: Robin
+  en: "All right. I'll trust you, for now."

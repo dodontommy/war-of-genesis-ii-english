@@ -1,0 +1,17 @@
+# 20-6B · Clotho before the Fire Dragon; her skeleton companion Ashram comes for her. Speakers (global IDs):
+# [69] Clotho, [70] Ashram (a monster; only cries).
+d000:
+  who: Clotho
+  en: "Can my worthless body truly calm the Fire Dragon's wrath?"
+d001:
+  who: Ashram
+  en: "Kraaaah!"
+d002:
+  who: Clotho
+  en: "No, Ashram!!! You mustn't anger the Fire Dragon!"
+d003:
+  who: Clotho
+  en: "Ashram!!! You came all this way to save me?"
+d004:
+  who: Clotho
+  en: "But at this rate, we'll both die!!!"

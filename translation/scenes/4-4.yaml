@@ -1,0 +1,113 @@
+# 4-4 · The Arctic exit. The Kelifer toll-takers; Locarno strikes one, and the tribe will come.
+# Speakers (global IDs): [18] GS, [1] Iolin, [2] Rashid, [4] Locarno; [3:4]-[3:6] are Kelifers.
+d000:
+  who: Rashid
+  en: "Ah, we're finally outside."
+d001:
+  who: Rashid
+  en: "But it's freezing!"
+d002:
+  who: GS
+  en: "This is the coldest inhabited land in all of Antaria."
+d003:
+  who: GS
+  en: "It's bearable now, but when a blizzard hits…"
+d004:
+  who: Locarno
+  en: "Then we'd better move. Let's find a village nearby and get some rest."
+d005:
+  who: Locarno
+  en: "Thanks to those bats, or slimes, or whatever, I'm worn out…"
+d006:
+  who: GS
+  en: "Besides blizzards, there's something else to watch out for here."
+d007:
+  who: GS
+  en: "A warlike tribe called the Kelifers. They'll risk their lives over the slightest thing."
+d008:
+  who: Iolin
+  en: "To think there are still tribes so primitive…"
+d009:
+  who: Iolin
+  en: "In any case, let's hurry on."
+d010:
+  who: GS
+  en: "Ah, this place…"
+d011:
+  who: Kelifer
+  en: "Who are you?"
+d012:
+  who: Kelifer
+  en: "Outsiders."
+d013:
+  who: Kelifer
+  en: "You can't pass this way. Turn back."
+d014:
+  who: Rashid
+  en: "What, we can't go this way…? Then do we have to turn back?"
+d015:
+  who: GS
+  en: "Not necessarily. Let me talk to them."
+d016:
+  who: GS
+  en: "We've come from the royal castle of Bifrost."
+d017:
+  who: GS
+  en: "We won't defile your holy ground. Please allow us to use this road."
+d018:
+  who: Kelifer
+  en: "Well… that's a hard thing to ask…"
+d019:
+  who: Kelifer
+  en: "The mere footsteps of outsiders already defile the holy ground."
+d020:
+  who: GS
+  en: "As your custom requires, we'll leave our weapons here and collect them on our way out."
+d021:
+  who: Locarno
+  en: "Hey, what's taking so long?"
+d022:
+  who: GS
+  en: "Ah…"
+d023:
+  who: Kelifer
+  en: "All right. Offer our god ten thousand Eld, and we'll make an exception and let you pass."
+d024:
+  who: Locarno
+  en: "What?! This is highway robbery!"
+d025:
+  who: Kelifer
+  en: "Robbery? I'm not forcing anyone!"
+d026:
+  who: Kelifer
+  en: "Pay if you like. If not, turn back!"
+d027:
+  who: Locarno
+  en: "Why, you…!"
+d028:
+  who: Kelifer
+  en: "Ugh!"
+d029:
+  who: GS
+  en: "Locarno!"
+d030:
+  who: Locarno
+  en: "Hmph. How dare you mock the Holy Knights."
+d031:
+  who: Kelifer
+  en: "Gaah!"
+d032:
+  who: Kelifer
+  en: "Aaagh! Help!"
+d033:
+  who: GS
+  en: "Now we're in serious trouble."
+d034:
+  who: Iolin
+  en: "What on earth happened?"
+d035:
+  who: Locarno
+  en: "Tch. It's his own fault for trying to swindle us."
+d036:
+  who: GS
+  en: "It can't be helped. The Kelifers will swarm here soon. Let's get away from here, quickly."

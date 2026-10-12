@@ -1,0 +1,10 @@
+# 12-10C · Diablo raises the dark spirits. Speakers (global IDs): [102] Diablo; [10:0] whoever triggers the event.
+d000:
+  who: Diablo
+  en: "Spirits of darkness, rise again!"
+d001:
+  who: Diablo
+  en: "There, that should be enough."
+d002:
+  who: anyone
+  en: "Come, on to the next level…"

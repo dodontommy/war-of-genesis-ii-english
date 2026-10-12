@@ -1,0 +1,205 @@
+# 16-0 · Rashid escapes the encirclement with Kevin and Raymond; Trisis assassins catch them and Crow cuts them
+# down. Speakers (global IDs): [2] Rashid, [10] Kevin, [6] Raymond (hazards.md: name them only where the Korean
+# does), [48] Crow (courteous stranger, 자네); [2:n] and [12:0] Trisis assassins; [10:0] whoever. Rashid: 누님 is
+# "Sister", 누나 when he breaks (d013) is "Sis". Crow's introduction (d054) matches 16-0A d005.
+d000:
+  who: Rashid
+  en: "Sister…"
+d001:
+  who: Rashid
+  en: "Ah… why…"
+d002:
+  who: Rashid
+  en: "What… have I done…"
+d003:
+  who: Rashid
+  en: "Why… am I so powerless…"
+d004:
+  who: Rashid
+  en: "I couldn't save my comrades… not even my own sister…"
+d005:
+  who: Kevin
+  en: "Your Highness!"
+d006:
+  who: Rashid
+  en: "Kevin! And… Raymond too…!"
+d007:
+  who: Rashid
+  en: "How… did you get here…?"
+d008:
+  who: Raymond
+  en: "Ah… The princess… sent us away to protect you, Your Highness."
+d009:
+  who: Rashid
+  en: "My sister… Ah… What happened to her? What happened to my sister?"
+d010:
+  who: Kevin
+  en: "The princess…"
+d011:
+  who: Raymond
+  en: "…… We don't know for certain what happened."
+d012:
+  who: Raymond
+  en: "But… the princess… to let us escape… she was badly wounded…"
+d013:
+  who: Rashid
+  en: "No… Sis…! Sis!!"
+d014:
+  who: Raymond
+  en: "You mustn't, Your Highness!"
+d015:
+  who: Kevin
+  en: "Calm yourself! If you go back now… all the others' sacrifices will be for nothing!"
+d016:
+  who: Kevin
+  en: "Your Highness, please… What was the princess's wish?"
+d017:
+  who: Raymond
+  en: "You must return to Dagal, Your Highness, bear this grim news, and rally our forces."
+d018:
+  who: Rashid
+  en: "…All right."
+d019:
+  who: Rashid
+  en: "I'll go back to Dagal. I can't let any more people be sacrificed…"
+d020:
+  who: Trisian
+  en: "I agree, Prince Rashid!"
+d021:
+  who: Rashid
+  en: "Assassins…!!"
+d022:
+  who: Trisian
+  en: "As the prince says, there's no need for more sacrifice."
+d023:
+  who: Trisian
+  en: "If the prince dies here, no one else need be sacrificed. Prepare yourself, Prince Rashid!"
+d024:
+  who: Kevin
+  en: "Nonsense! We'll never allow it!"
+d025:
+  who: Kevin
+  en: "You won't lay a finger on His Highness!"
+d026:
+  who: Raymond
+  en: "Come on!"
+d027:
+  who: Rashid
+  en: "Ugh… Sister…"
+d028:
+  who: Kevin
+  en: "Your Highness!!"
+d029:
+  who: Crow
+  en: "Am I too late?"
+d030:
+  who: Trisian
+  en: "Who's that?! Someone getting in our way?!"
+d031:
+  who: Crow
+  en: "Get lost."
+d032:
+  who: Trisian
+  en: "What a fool! Kill him!"
+d033:
+  who: Crow
+  en: "Oh… you're quick…!"
+d034:
+  who: Crow
+  en: "Secret Art…"
+d035:
+  who: Crow
+  en: "SNOW BLOSSOM SHADOWBRAND!"
+d036:
+  who: Crow
+  en: "Oh… you're quick…!"
+d037:
+  who: Trisian
+  en: "Quick, you say? We're the Trisis mercenaries, the strongest on the continent!"
+d038:
+  who: Trisian
+  en: "We've never lost on equal terms. One man like you is nothing. Don't make me laugh."
+d039:
+  who: Crow
+  en: "You think so?"
+d040:
+  who: Crow
+  en: "Secret Art…"
+d041:
+  who: Crow
+  en: "SNOW BLOSSOM SHADOWBRAND!!"
+d042:
+  who: anyone
+  en: "Are they… all beaten…?"
+d043:
+  who: Crow
+  en: "Not bad, Prince of Pendragon."
+d044:
+  who: Kevin
+  en: "More of the Trisis army?!"
+d045:
+  who: Crow
+  en: "Heh. Don't worry. I'm not your enemy."
+d046:
+  who: Rashid
+  en: "Then who are you…?"
+d047:
+  who: Crow
+  en: "Who I am doesn't matter. But I like you. What do you say? Shall we travel together?"
+d048:
+  who: Kevin
+  en: "We cannot travel with someone whose identity we do not know."
+d049:
+  who: Kevin
+  en: "And the fact that you know who His Highness is makes you all the more suspicious."
+d050:
+  who: Crow
+  en: "A cautious man. But getting out of this area comes first, doesn't it?"
+d051:
+  who: Crow
+  en: "As you are, you'll be dead before you ever make it out of this desert."
+d052:
+  who: Rashid
+  en: "You're right. Getting out of this desert comes first."
+d053:
+  who: Crow
+  en: "Good. I like a man who knows his mind."
+d054:
+  who: Crow
+  en: "I'm called Crow. A wandering knight."
+d055:
+  who: Raymond
+  en: "Crow?! You mean the wandering swordsman, Crow?"
+d056:
+  who: Crow
+  en: "Heh… You've heard the name Crow?"
+d057:
+  who: Raymond
+  en: "Of course. Talk of you is everywhere these days. How could I not have heard?"
+d058:
+  who: Rashid
+  en: "Raymond, is he really that famous?"
+d059:
+  who: Kevin
+  en: "They say Crow roams the land alone, wiping out Imperial troops. But…"
+d060:
+  who: Kevin
+  en: "How do we know you're Crow?"
+d061:
+  who: Crow
+  en: "Heh… Believe it or not, as you please. A name is only a burdensome shell anyway."
+d062:
+  who: Rashid
+  en: "I don't know what kind of man Crow is anyway, so it doesn't matter to me."
+d063:
+  who: Crow
+  en: "An interesting prince. Very well. Brace yourselves; we'll be together a good while."
+d064:
+  who: Rashid
+  en: "Very well."
+d065:
+  who: Crow
+  en: "Is it over?"
+d066:
+  who: Crow
+  en: "Still breathing…! Good. This one's quite tenacious too…"

@@ -1,0 +1,13 @@
+# 3-3B · see the matching 4-x scene.
+d000:
+  who: GS
+  en: "As I recall, this cave doesn't lead to the Arctic."
+d001:
+  who: GS
+  en: "We'd better turn back."
+d002:
+  who: anyone
+  en: "Let's go back to the first cave."
+d003:
+  who: anyone
+  en: "Let's go deeper, through here."

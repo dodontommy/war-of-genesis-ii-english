@@ -1,0 +1,147 @@
+# 23-1 · Kun besieges Dagal; Rashid and GS return with Heaven's Castle; Iljimae rejoins; Arondight can now be
+# summoned with Balisada; word that Iolin is a prisoner. Speakers (global IDs): [103] Kun, [12] Siren, [19] Draupnir,
+# [2] Rashid, [18] GS, [17] Iljimae, [29] Alcion.
+obj:
+  who: objective
+  en: "Rescue Draupnir and wipe out the Imperial troops"
+d000:
+  who: Kun
+  en: "Come on, surrender already! Dagal Castle is surrounded!"
+d001:
+  who: Siren
+  en: "Nonsense! Even if Silver Arrow falls here today, our prince will surely"
+d002:
+  who: Siren
+  en: "come back and avenge us."
+d003:
+  who: Kun
+  en: "Hmph, that greenhorn prince? We've caught Princess Iolin too. You think he can beat us?"
+d004:
+  who: Draupnir
+  en: "Is Princess Iolin safe?"
+d005:
+  who: Kun
+  en: "That's none of your business, old man!"
+d006:
+  who: Kun
+  en: "Well then, shall we begin?"
+d007:
+  who: Kun
+  en: "Triple Elemental Blast!"
+d008:
+  who: Rashid
+  en: "Are they in trouble? Where's Lord Draupnir?"
+d009:
+  who: GS
+  en: "Looks like we're not too late yet."
+d010:
+  who: Rashid
+  en: "It's lucky we came on ahead."
+d011:
+  who: GS
+  en: "But Lord Draupnir is surrounded. We'll have to hurry."
+d012:
+  who: Iljimae
+  en: "Your Highness!"
+d013:
+  who: Rashid
+  en: "That voice… it can't be…! Iljimae!"
+d014:
+  who: Iljimae
+  en: "Forgive me for not being at your side all this time, Your Highness."
+d015:
+  who: Rashid
+  en: "Not at all. I'm just glad you've come, Iljimae!"
+d016:
+  who: Rashid
+  en: "Come on! Let's fight together!"
+d017:
+  who: Iljimae
+  en: "Yes, my liege!"
+d018:
+  who: Draupnir
+  en: "Ugh… Your Highness…"
+d019:
+  who: Siren
+  en: "I won't lose!"
+d020:
+  who: Siren
+  en: "I won't lose!"
+d021:
+  who: Siren
+  en: "Is this the last of my strength…?"
+d022:
+  who: Rashid
+  en: "Are you all right, Draupnir?"
+d023:
+  who: Draupnir
+  en: "Your Highness, you're safe."
+d024:
+  who: Rashid
+  en: "Yes. I'm on my way back from completing our mission."
+d025:
+  who: Draupnir
+  en: "Then…?"
+d026:
+  who: Rashid
+  en: "We've revived Heaven's Castle and returned with the Twelve Gods."
+d027:
+  who: Draupnir
+  en: "Oh…"
+d028:
+  who: Rashid
+  en: "Dagal Castle is badly damaged. We should use Heaven's Castle as our base until it's rebuilt."
+d029:
+  who: Draupnir
+  en: "Ah, and there's something that will please Your Highness."
+d030:
+  who: Rashid
+  en: "Something that will please me?"
+d031:
+  who: Draupnir
+  en: "Yes. First, the modifications to Arondight using Balisada's data are complete."
+d032:
+  who: Draupnir
+  en: "Now Balisada lets you summon and control Arondight from up to 300 paraths away."
+d033:
+  who: Draupnir
+  en: "Three hundred paraths is about the height of a mountain."
+d034:
+  who: Draupnir
+  en: "So you can summon it straight from an airship or Heaven's Castle."
+d035:
+  who: Rashid
+  en: "That's amazing…! Does this mean I can use Arondight now?"
+d036:
+  who: Draupnir
+  en: "The second is news of Princess Iolin."
+d037:
+  who: Rashid
+  en: "What, my sister?"
+d038:
+  who: Draupnir
+  en: "It isn't certain, but I overheard the Empire's Four Heavenly Kings talking just now."
+d039:
+  who: Draupnir
+  en: "It seems she was taken captive to the Empire."
+d040:
+  who: Rashid
+  en: "She's alive… Sis…"
+d041:
+  who: GS
+  en: "Come to think of it, where has Landam gone?"
+d042:
+  who: Draupnir
+  en: "He left when he heard his homeland, Astania, was in danger……"
+d043:
+  who: GS
+  en: "If the enemy has come this far, Astania can't be safe either."
+d044:
+  who: Alcion
+  en: "Sorry, but there's somewhere I need to go for a while."
+d045:
+  who: Rashid
+  en: "You're worried about your mercenaries, aren't you?"
+d046:
+  who: Rashid
+  en: "Please, go at once."

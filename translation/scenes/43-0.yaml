@@ -1,0 +1,71 @@
+# 43-0 · Deimos returns and sends Steiner into Asmodeus. hazards.md: [2:2] is a god (probably Wiesbaden), kept neutral
+# ("twenty gods of our caliber"). Speakers (global IDs): [81] Shuri, [2] Rashid, [18] Steiner; [2:13] Deimos.
+d000:
+  who: Shuri
+  en: "It seems Beradin has already set the Odyssey in motion."
+d001:
+  who: Rashid
+  en: "Is this the end, then?"
+d002:
+  who: Steiner
+  en: "In the end… are we to be defeated so helplessly…?"
+d003:
+  who: Deimos
+  en: "It's been a long time, Steiner. And you, my friends."
+d004:
+  who: god
+  en: "Deimos! You're still alive!"
+d005:
+  who: Deimos
+  en: "Thanks to my friend here."
+d006:
+  who: Deimos
+  en: "That aside, it seems Beramode has revived the Odyssey after all."
+d007:
+  who: Steiner
+  en: "He has. What are we to do now…"
+d008:
+  who: Deimos
+  en: "There's still a way."
+d009:
+  who: Deimos
+  en: "You haven't idled away thousands of years either, have you? If I recall… Asmodeus?"
+d010:
+  who: god
+  en: "Yes, we made a monster called Asmodeus, but no one could control it."
+d011:
+  who: Deimos
+  en: "No one…? Does it need that much psychic energy?"
+d012:
+  who: god
+  en: "In sheer output, it's nearly the Odyssey's equal. And it can cross hyperspace, too."
+d013:
+  who: god
+  en: "In other words, it would take twenty gods of our caliber pooling their power to move it."
+d014:
+  who: Deimos
+  en: "That much…? Hm… It might be possible…"
+d015:
+  who: Deimos
+  en: "Steiner! Have you ever used the power I passed on to you?"
+d016:
+  who: Steiner
+  en: "Well… apart from when I fought the High Gods, I never needed that much."
+d017:
+  who: Deimos
+  en: "Heh… Then you don't yet know the power of the Ultimate Grima."
+d018:
+  who: Deimos
+  en: "Now, board Asmodeus, quickly. And pour all your strength and spirit into it!"
+d019:
+  who: god
+  en: "It can't be…"
+d020:
+  who: Deimos
+  en: "Go, Steiner! And put an end to Beramode!"
+d021:
+  who: Rashid
+  en: "Right. Even Heaven's Castle can follow them part of the way."
+d022:
+  who: Rashid
+  en: "Black Prince Steiner… you are our last hope."

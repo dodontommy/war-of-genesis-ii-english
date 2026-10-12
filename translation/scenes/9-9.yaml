@@ -1,0 +1,44 @@
+# 9-9 · Hanzo's half-hearted ambush: he won't exert himself for Graham. Speakers (global IDs): [111] Hanzo,
+# [18] GS, [22] Landam; [2:24]-[2:28] his assassins.
+d000:
+  who: Hanzo
+  en: "Now, we wait here for the enemy."
+d001:
+  who: assassin
+  en: "We'll make short work of those mercenaries."
+d002:
+  who: Hanzo
+  en: "No. There's no need to put ourselves out for that Graham."
+d003:
+  who: Hanzo
+  en: "We'll only pretend to fight, then pull back."
+d004:
+  who: assassin
+  en: "Heh. I'm off!"
+d005:
+  who: assassin
+  en: "Heh, I'm off!"
+d006:
+  who: Landam
+  en: "They're running off more easily than I expected."
+d007:
+  who: GS
+  en: "Something's not right."
+d008:
+  who: assassin
+  en: "Farewell!"
+d009:
+  who: assassin
+  en: "Not bad……"
+d010:
+  who: assassin
+  en: "Until next time."
+d011:
+  who: Hanzo
+  en: "Pardon the intrusion, everyone."
+d012:
+  who: GS
+  en: "What on earth was that about?"
+d013:
+  who: Landam
+  en: "In any case, let's hurry on to Astania Castle."

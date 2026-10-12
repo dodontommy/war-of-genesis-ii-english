@@ -1,0 +1,127 @@
+# 3-8 · The Kelifer village and the duel (see 4-8). [10] Kevin, [13] Cindy join Locarno.
+d000:
+  who: Rashid
+  en: "Oh! This is…!"
+d001:
+  who: Rashid
+  en: "It's a Kelifer village!"
+d002:
+  who: Locarno
+  en: "A Kelifer village? Damn, this is dangerous."
+d003:
+  who: Locarno
+  en: "We have to wipe this place out before they spot us."
+d004:
+  who: GS
+  en: "What are you saying?! These Kelifers are civilians. They've done nothing wrong!"
+d005:
+  who: Locarno
+  en: "Fine! I'm worthless, I'm wicked, I'm a coward. If you don't want to help, stay out of it!"
+d006:
+  who: Duran
+  en: "What's gotten into you lately? It's like watching the Imperials."
+d007:
+  who: Locarno
+  en: "No, Duran! Look at those sharp spears! How can they be civilians?"
+d008:
+  who: Locarno
+  en: "With my own hands, I'll…"
+d009:
+  who: GS
+  en: "Very well! If you insist, you'll have to go through me!"
+d010:
+  who: Locarno
+  en: "Oh! Is that so? A challenge? Fine by me."
+d011:
+  who: Locarno
+  en: "I've wanted to cross swords with you for a long time!"
+d012:
+  who: Iolin
+  en: "What are you saying, GS?! Stop this, Locarno!"
+d013:
+  who: Locarno
+  en: "I cannot, Your Highness. When a knight's honor is at stake, a duel…"
+d014:
+  who: Locarno
+  en: "…cannot be halted, even by my liege's command."
+d015:
+  who: GS
+  en: "Very well! If I lose to you, I'll step aside without another word."
+d016:
+  who: Rashid
+  en: "Sis! What do we do?"
+d017:
+  who: Iolin
+  en: "There's nothing for it. Now that it's come to this, all we can do is watch…"
+d018:
+  who: Duran
+  en: "GS drew steel on Locarno, one of our Holy Knights. For now, we must treat him as an enemy."
+d019:
+  who: Rashid
+  en: "That's ridiculous!"
+d020:
+  who: Locarno
+  en: "Now, let me teach you a lesson!"
+d021:
+  who: GS
+  en: "Ugh!"
+d022:
+  who: Iolin
+  en: "GS! Are you all right?"
+d023:
+  who: Locarno
+  en: "Tch, pathetic. Now then, let's wipe out these barbarians."
+d024:
+  who: GS
+  en: "Despicable!"
+d025:
+  who: Locarno
+  en: "The obstacle's out of the way. Everyone, let's finish off the Kelifers."
+d026:
+  who: Rashid
+  en: "Hmph! I'm going with GS!"
+d027:
+  who: Duran
+  en: "I don't much feel like fighting either."
+d028:
+  who: Iolin
+  en: "A promise is a promise. Do as you like, Locarno."
+d029:
+  who: Iolin
+  en: "But whether to take part in a massacre is each person's own choice. I'll wait here."
+d030:
+  who: Cindy
+  en: "I agree with Locarno."
+d031:
+  who: Kevin
+  en: "I'll help Locarno too."
+d032:
+  who: Michael
+  en: "I'll wait here."
+d033:
+  who: Locarno
+  en: "Heh heh heh… Shall we begin, then?"
+d034:
+  who: Locarno
+  en: "Ugh!"
+d035:
+  who: GS
+  en: "Had enough? Or shall we go on?"
+d036:
+  who: Duran
+  en: "Locarno, it's decided. Don't shame your knighthood further. Take his offer and stop here."
+d037:
+  who: Locarno
+  en: "Bah! Fine. I'll back off, for today."
+d038:
+  who: Locarno
+  en: "But this isn't over!"
+d039:
+  who: GS
+  en: "Good. Now, everyone, let's head for Dagal."
+d040:
+  who: Locarno
+  en: "Heh. I'll show you the true strength of Pendragon's Holy Knights!"
+d041:
+  who: GS
+  en: "The sword of justice?! You call a blade red with civilians' blood justice?!"

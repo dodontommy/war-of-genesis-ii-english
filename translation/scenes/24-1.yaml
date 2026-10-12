@@ -1,0 +1,46 @@
+# 24-1 · The exchange. Speakers (global IDs): [18] GS (하오체 to Iolin); [2:1] and [103] Kun.
+d000:
+  who: GS
+  en: "Will they really hand Iolin over?"
+d001:
+  who: GS
+  en: "Iolin, you're safe!"
+d002:
+  who: Kun
+  en: "Ohoho… You fell for it after all!"
+d003:
+  who: GS
+  en: "What? You!"
+d004:
+  who: GS
+  en: "So it was a trap after all?"
+d005:
+  who: Kun
+  en: "Ohoho… Even the great GS, hero of Silver Arrow!"
+d006:
+  who: Kun
+  en: "You won't escape this place so easily!"
+d007:
+  who: GS
+  en: "You coward……"
+d008:
+  who: Kun
+  en: "Now, taste Hellfire!"
+d009:
+  who: GS
+  en: "Is this from the spell that hit me just now?"
+d010:
+  who: GS
+  en: "My head is splitting……"
+d011:
+  who: GS
+  en: "First, I have to get out of here somehow!"
+d012:
+  who: GS
+  en: "Come on, pull yourself together!"
+d013:
+  who: GS
+  en: "I have to get out of here, fast!"
+d014:
+  who: Kun
+  en: "Ohoho…!"

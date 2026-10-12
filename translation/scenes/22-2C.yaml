@@ -1,0 +1,7 @@
+# 22-2C · The third sealed temple. Speaker: [10:0] whoever.
+obj:
+  who: objective
+  en: "Find the Temple of the Seal"
+d000:
+  who: anyone
+  en: "Let's head underground through here."

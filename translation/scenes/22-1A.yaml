@@ -1,0 +1,66 @@
+# 22-1A · Kaja's ship: the pirates they rescued turn on them; Alcion finds Kaja; Baek Okdang joins. Speakers (global
+# IDs): [81] Shuri, [18] GS, [29] Alcion (paternal with Kaja), [67] Baek Okdang (archaic martial formality), [121]
+# Kaja ("Uncle Alcion"); [2:30] a pirate.
+obj:
+  who: objective
+  en: "Rescue Kaja's party"
+d000:
+  who: Shuri
+  en: "You ungrateful wretches!"
+d001:
+  who: Pirate
+  en: "Heh. Sorry, but we'll be taking this ship!"
+d002:
+  who: GS
+  en: "Looks like there's a fight going on aboard."
+d003:
+  who: Alcion
+  en: "Wait, is that…!"
+d004:
+  who: Baek Okdang
+  en: "Hmph!"
+d005:
+  who: Alcion
+  en: "Kaja! Is that you?"
+d006:
+  who: Kaja
+  en: "Ah, Uncle Alcion!"
+d007:
+  who: Alcion
+  en: "What on earth happened?"
+d008:
+  who: Shuri
+  en: "We'll explain later. First, let's deal with these pirates together."
+d009:
+  who: Alcion
+  en: "Kaja, what on earth is going on? Do you have any idea how worried your father is?"
+d010:
+  who: Kaja
+  en: "I'm sorry, Uncle. But I couldn't just stand by"
+d011:
+  who: Kaja
+  en: "and watch the company struggle."
+d012:
+  who: Alcion
+  en: "Hm… Your concern for the company does you credit, but if you go off on your own like this,"
+d013:
+  who: Alcion
+  en: "you'll only cause trouble for others."
+d014:
+  who: Alcion
+  en: "And how did you end up fighting pirates?"
+d015:
+  who: Kaja
+  en: "Last night's storm wrecked a pirate ship. We rescued them, and they tried to seize ours…"
+d016:
+  who: Shuri
+  en: "If the swordsman over there hadn't helped us, we'd have been in real trouble."
+d017:
+  who: Baek Okdang
+  en: "I am Baek Okdang, from the Eastern Continent."
+d018:
+  who: Baek Okdang
+  en: "I was pursuing a sworn enemy when yesterday's storm set me adrift, and these people took me in."
+d019:
+  who: GS
+  en: "We're Silver Arrow's mercenaries. For now, let's travel together."

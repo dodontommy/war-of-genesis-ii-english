@@ -1,0 +1,59 @@
+# 12-9 · Imperial troops massacring a Valtan village. Speakers (global IDs): [18] GS, [118] Strider;
+# [2:4] the Imperial commander, [2:8] a soldier, [1:2] a Valtan villager. d016-d017 are the failure branch.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops before the Valtans are wiped out"
+d000:
+  who: Imperial commander
+  en: "Just as I thought, the Valtans are helpless against archers."
+d001:
+  who: Imperial soldier
+  en: "Shall we wipe them out completely?"
+d002:
+  who: Imperial commander
+  en: "If word of this gets out, the Empire will be in trouble. Wipe the village out entirely!"
+d003:
+  who: GS
+  en: "Imperial troops are attacking the village!"
+d004:
+  who: Strider
+  en: "I don't believe it… Imperial troops this far inland!"
+d005:
+  who: GS
+  en: "First, let's save the villagers!"
+d006:
+  who: Valtan
+  en: "Who are you?"
+d007:
+  who: Valtan
+  en: "Thank you so much."
+d008:
+  who: GS
+  en: "Not at all. But why did the Imperials attack the village?"
+d009:
+  who: Valtan
+  en: "Not long ago Nin, the chief's son, stumbled on the Underground Palace, one of the Eight Wonders."
+d010:
+  who: Valtan
+  en: "Then a man called Beradin, the Empire's Chancellor, turned up and asked to be guided there."
+d011:
+  who: Valtan
+  en: "No sooner had he and Nin's party left than Imperial troops fell on the village…"
+d012:
+  who: GS
+  en: "Beradin! He came all the way here…"
+d013:
+  who: Strider
+  en: "If he came here in person, there must be some scheme behind it."
+d014:
+  who: GS
+  en: "Can you guide us there?"
+d015:
+  who: Valtan
+  en: "Very well. We'll take you."
+d016:
+  who: GS
+  en: "The Valtans have been massacred…!"
+d017:
+  who: Strider
+  en: "Are we already too late?"

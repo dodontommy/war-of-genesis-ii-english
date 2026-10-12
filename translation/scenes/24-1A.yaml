@@ -1,0 +1,78 @@
+# 24-1A · Hazard (hazards.md): [18] speaks throughout, but the voice changes at d005. Nothing before d005 may hint at
+# it. d013 is a shouted move (glossary: Asura Heaven Divide); d010 uses the locked "You'll pay for this!".
+# Speakers: [18]; [2:1] an Imperial dark knight.
+d000:
+  who: GS
+  en: "Damn… Is my retreat completely cut off?"
+d001:
+  who: GS
+  en: "Anyway, I have to get out of here, and fast……"
+d002:
+  who: GS
+  en: "Ugh… My head feels like it's splitting open."
+d003:
+  who: Imperial
+  en: "Heh… Truly impressive. To break through four Machina and make it all the way here……"
+d004:
+  who: Imperial
+  en: "But this is the end!"
+d005:
+  who: GS
+  en: "But… why am I wearing these clothes?"
+d006:
+  who: GS
+  en: "I see…… Beradin…… He betrayed me……"
+d007:
+  who: GS
+  en: "But I fell from a burning airship. I'm certain of it."
+d008:
+  who: GS
+  en: "So why am I here, fighting Imperial troops?"
+d009:
+  who: GS
+  en: "First I'll break out of here. I can think later!"
+d010:
+  who: GS
+  en: "You'll pay for this! Beradin!"
+d011:
+  who: GS
+  en: "Heh… Still more of you?"
+d012:
+  who: GS
+  en: "Come forth! Asura!"
+d013:
+  who: GS
+  en: "A-SU-RA… HEAVEN… DIVIDE!"
+d014:
+  who: GS
+  en: "Hahaha!!!"
+d015:
+  who: GS
+  en: "This is the true power of the Black Prince, Karl Steiner!"
+d016:
+  who: GS
+  en: "Ugh…… But… I cannot lose!"
+d017:
+  who: GS
+  en: "Aaargh…"
+d018:
+  who: GS
+  en: "Ugh… My head feels like it's being torn apart!"
+d019:
+  who: GS
+  en: "Aaaaaaaargh!!!!"
+d020:
+  who: GS
+  en: "Where on earth… am I?"
+d021:
+  who: GS
+  en: "These men are Imperials!"
+d022:
+  who: GS
+  en: "Imperial troops, attacking me?"
+d023:
+  who: GS
+  en: "Unforgivable!"
+d024:
+  who: GS
+  en: "I cannot die in a place like this! Beradin!!!!!"

@@ -1,0 +1,23 @@
+# 2-4 · The ambush plan in the forest near Clips.
+# Speakers (global IDs): [1] Iolin, [3] Duran, [4] Locarno.
+c000:
+  who: caption
+  en: "The forest near Clips Village"
+d000:
+  who: Duran
+  en: "The enemy convoy will pass through here shortly."
+d001:
+  who: Duran
+  en: "We should split our force: one group blocks the road, the other hits the convoy from behind."
+d002:
+  who: Iolin
+  en: "Very well. Duran, you'll lead the rear attack. I'll lead the vanguard up front myself."
+d003:
+  who: Locarno
+  en: "Your Highness, the vanguard is too dangerous! Leave it to me."
+d004:
+  who: Iolin
+  en: "You disappoint me, all of you. If a ruler shrinks from danger, who will follow?"
+d005:
+  who: Iolin
+  en: "Enough talk. Everyone, take your positions."

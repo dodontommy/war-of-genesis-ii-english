@@ -1,0 +1,29 @@
+# 5-2 · Inside the pyramid in the Trisis desert. Kals helps Kasim past the spirit guardians.
+# Speakers (global IDs): [100] Kals, [115] Kasim. d007 is Kals's death line.
+obj:
+  who: objective
+  en: "Help Kasim obtain the Destroyer Statue"
+d000:
+  who: Kasim
+  en: "We're inside the pyramid now."
+d001:
+  who: Kasim
+  en: "The trouble is the guardians. Most are spirits, so physical attacks are useless."
+d002:
+  who: Kasim
+  en: "Our desert army relies on warriors, so they're hard for us to fight."
+d003:
+  who: Kals
+  en: "I see. So that's why you need my Giga Death."
+d004:
+  who: Kasim
+  en: "Yes. Against that Giga Death of yours, not even guardian spirits stand a chance."
+d005:
+  who: Kasim
+  en: "Now, let's go!"
+d006:
+  who: Kals
+  en: "Shall we head up to the next floor?"
+d007:
+  who: Kals
+  en: "Th-this is absurd… Beaten by mere spirits…"

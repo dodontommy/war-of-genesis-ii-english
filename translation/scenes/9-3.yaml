@@ -1,0 +1,177 @@
+# 9-3 · The mercenary route: Landam's mercenaries break from the knights' battle to reach the prisoners.
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [18] GS, [22] Landam, [113] the guide
+# (secretly Bernstein; never named in the text). 9-3 ≈ 10-4: keep shared lines identical.
+obj:
+  who: objective
+  en: "Cross the battlefield and head straight for the fortress to the west"
+d000:
+  who: Iolin
+  en: "All forces, attack!"
+d001:
+  who: Landam
+  en: "Our main force."
+d002:
+  who: GS
+  en: "They seem to be fighting the Imperials."
+d003:
+  who: Landam
+  en: "Should we help them?"
+d004:
+  who: guide
+  en: "If we delay now, it'll be hard to save the Resistance prisoners."
+d005:
+  who: GS
+  en: "There's no choice. We'll go around and advance on the fortress."
+d006:
+  who: Duran
+  en: "The mercenaries following us seem to have arrived."
+d007:
+  who: Iolin
+  en: "Good. That will make the enemy easier to beat."
+d008:
+  who: Duran
+  en: "I'll signal them to strike the enemy's flank."
+d009:
+  who: Duran
+  en: "The mercenaries are acting strangely. They seem to be ignoring our signal."
+d010:
+  who: Locarno
+  en: "Hey, mercenaries! What are you doing? Attack the enemy, now!"
+d011:
+  who: Locarno
+  en: "You cowards!"
+d012:
+  who: Landam
+  en: "The main force is making a racket, telling us to attack."
+d013:
+  who: Landam
+  en: "What do you think, GS? Should we help them fight?"
+d014:
+  who: GS
+  en: "The Mercenaries are yours to command, Captain Landam. I'll follow your judgment."
+d015:
+  who: Landam
+  en: "Heh. Just like that time."
+d016:
+  who: GS
+  en: "That time?"
+d017:
+  who: Landam
+  en: "Never mind…"
+d018:
+  who: Landam
+  en: "No, it's nothing. I was just remembering something from long ago."
+d019:
+  who: Landam
+  en: "A man lives without regrets. I'll take full responsibility."
+d020:
+  who: Landam
+  en: "Mercenaries, advance on the fortress!"
+d021:
+  who: Duran
+  en: "The mercenaries seem to be leaving the line."
+d022:
+  who: Iolin
+  en: "Why would they ignore our signal?"
+d023:
+  who: Locarno
+  en: "Isn't that just what mercenaries are like?"
+d024:
+  who: Locarno
+  en: "They take the money, then do as they please."
+d025:
+  who: Duran
+  en: "It is strange… But Landam must have had a reason."
+d026:
+  who: GS
+  en: "We have to rescue the prisoners held in the fortress…"
+d027:
+  who: GS
+  en: "We're too late…! Can we still save the prisoners?"
+d028:
+  who: Landam
+  en: "It couldn't be helped, I'd say. Your judgment wasn't wrong."
+d029:
+  who: guide
+  en: "Now we truly have no time. We'll have to change the plan."
+d030:
+  who: guide
+  en: "Have Silver Arrow's main force attack the fortress from the front, as planned."
+d031:
+  who: guide
+  en: "And we'll take the side path around and slip inside the fortress."
+d032:
+  who: guide
+  en: "It's riskier than before, but there's no other way to save the prisoners."
+d033:
+  who: Landam
+  en: "If we can kill two birds with one stone, so much the better."
+d034:
+  who: Landam
+  en: "Mercenaries, break away from the main force and take the detour!"
+d035:
+  who: Locarno
+  en: "Running away again? What a worthless bunch."
+d036:
+  who: Locarno
+  en: "They show up late when we're winning, grab a share of the glory, then run off again."
+d037:
+  who: Locarno
+  en: "We don't need a unit like that, Your Highness."
+d038:
+  who: Rashid
+  en: "GS would never go along with something cowardly without a reason. They must have one."
+d039:
+  who: Locarno
+  en: "Why do you always take that fellow's side, Your Highness?"
+d040:
+  who: Locarno
+  en: "When I serve you and the princess so loyally!!!"
+d041:
+  who: Duran
+  en: "Enough, Locarno!"
+d042:
+  who: Duran
+  en: "Who do you think you're raising your voice to?"
+d043:
+  who: Locarno
+  en: "Duran! This is really…"
+d044:
+  who: Duran
+  en: "Silence! We're at war, so I won't punish you now, but if you keep behaving like this…"
+d045:
+  who: Duran
+  en: "…as Captain of the Holy Knights, I may expel you from the order!"
+d046:
+  who: Locarno
+  en: "D-Duran…"
+d047:
+  who: Rashid
+  en: "Duran, calm down. Locarno didn't mean any disrespect."
+d048:
+  who: Iolin
+  en: "Come, this is no time for this. We must advance on the enemy fortress."
+d049:
+  who: Iolin
+  en: "And… Locarno. I'll consider this matter closed. I hope you'll keep serving us well."
+d050:
+  who: Locarno
+  en: "…Thank you, Your Highness…"
+d051:
+  who: GS
+  en: "I can't believe it…! The main force has been beaten!!"
+d052:
+  who: GS
+  en: "We have to save them!"
+d053:
+  who: guide
+  en: "Hmm… It can't be helped. We'll have to help them first."
+d054:
+  who: Landam
+  en: "I'd hoped the main force could hold out a little longer…"
+d055:
+  who: Landam
+  en: "Come, let's hit the enemy before us. Fighting our main force has worn them down."
+d056:
+  who: Landam
+  en: "Let's beat them quickly, then go rescue the prisoners in the fortress."

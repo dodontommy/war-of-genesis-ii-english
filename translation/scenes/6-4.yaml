@@ -1,0 +1,69 @@
+# 6-4 · An inland village area: Imperial raiders. GS has joined the Dagal Mercenaries and meets their
+# captain, Landam. Speakers (global IDs): [1] Iolin, [3] Duran, [4] Locarno, [18] GS, [22] Landam; [2:20] is
+# the raiders' commander, [2:5] one of his men.
+obj:
+  who: objective
+  en: "Wipe out the Imperial raiders blocking your advance"
+d000:
+  who: Iolin
+  en: "Imperial raiders."
+d001:
+  who: Duran
+  en: "To come this far inland…"
+d002:
+  who: Iolin
+  en: "Has Astania's guard grown lax lately?"
+d003:
+  who: Duran
+  en: "Either way, left alone they'll harm the villagers. We had best deal with them ourselves."
+d004:
+  who: raider commander
+  en: "Heh heh… Just as expected, the Silver Arrow rabble has shown up."
+d005:
+  who: raider commander
+  en: "Your job is to hold the enemy here."
+d006:
+  who: raider commander
+  en: "Pin them down as long as you can!"
+d007:
+  who: raider
+  en: "Understood."
+d008:
+  who: raider commander
+  en: "Then I leave it to you."
+d009:
+  who: GS
+  en: "There seem to be merfolk among the enemy over here."
+d010:
+  who: Iolin
+  en: "I'm so glad you came with us, GS."
+d011:
+  who: GS
+  en: "As of today, I'm one of the Dagal Mercenaries too. Of course I'd come."
+d012:
+  who: Landam
+  en: "Welcome to the Mercenaries, GS, my boy."
+d013:
+  who: Iolin
+  en: "Oh, have you already met Landam?"
+d014:
+  who: GS
+  en: "Come to think of it, I've never been properly introduced to Captain Landam."
+d015:
+  who: GS
+  en: "I've heard a great deal about you from Lord Draupnir."
+d016:
+  who: GS
+  en: "I look forward to working with you."
+d017:
+  who: Iolin
+  en: "The Mercenaries always take on the hardest missions, so the rest of us can fight with confidence."
+d018:
+  who: Locarno
+  en: "Isn't that what mercenaries are for? The dirty work? They're paid well enough for it."
+d019:
+  who: Iolin
+  en: "Ah… The clouds are clearing."
+d020:
+  who: Iolin
+  en: "Now, let's go to Astania Castle and pay our respects to His Holiness."

@@ -1,0 +1,66 @@
+# 18-4 · The landing at Mystic Island. Beradin leaves Kun to delay Silver Arrow; Robin and Rashid squabble.
+# Speakers (global IDs): [99] Beradin, [103] Kun, [2] Rashid ("Miss Robin"), [49] Robin (도련님 "Your Lordship",
+# 꼬마 왕자 "little prince"); [2:12] an Imperial soldier.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Beradin
+  en: "Silver Arrow will be landing any moment now."
+d001:
+  who: Beradin
+  en: "It will be difficult to stop them with so few troops, but delay them as long as you can."
+d002:
+  who: Kun
+  en: "Ohoho… I think you underestimate me far too much, Lord Beradin!"
+d003:
+  who: Kun
+  en: "The remnants of Silver Arrow are nothing my magic can't…"
+d004:
+  who: Beradin
+  en: "Always making light of the enemy. That is your weakness."
+d005:
+  who: Beradin
+  en: "Kals would have been more careful."
+d006:
+  who: Beradin
+  en: "I leave it to you, then."
+d007:
+  who: Rashid
+  en: "Miss Robin! Slow down!"
+d008:
+  who: Robin
+  en: "Hmph. And I have to team up with Your Lordship."
+d009:
+  who: Imperial
+  en: "Ah! The enemy!"
+d010:
+  who: Robin
+  en: "Wha…! Imperials!"
+d011:
+  who: Robin
+  en: "Eek!"
+d012:
+  who: Rashid
+  en: "Oh no…! Miss Robin!"
+d013:
+  who: Rashid
+  en: "That was close!"
+d014:
+  who: Rashid
+  en: "See? I told you not to go so fast!"
+d015:
+  who: Robin
+  en: "Hmph, as if anyone would worry about someone like me!"
+d016:
+  who: Robin
+  en: "I'm not like a little prince that everyone worries over!"
+d017:
+  who: Rashid
+  en: "You're the one sulking like a child, Miss Robin!"
+d018:
+  who: Robin
+  en: "S… sulking?"
+d019:
+  who: Rashid
+  en: "You don't seem to like your lot in life, Miss Robin. But that's true of everyone."

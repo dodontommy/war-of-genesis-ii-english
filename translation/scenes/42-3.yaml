@@ -1,0 +1,41 @@
+# 42-3 · Heaven's Castle's barrier; Shuri flies out ("I haven't even told you I love you yet"). Speakers (global IDs):
+# [2] Rashid, [18] Steiner, [49] Robin, [81] Shuri ("Shuri of the Blue Dragon"), [121] Kaja.
+d000:
+  who: Rashid
+  en: "Those are…!"
+d001:
+  who: Steiner
+  en: "Heaven's Castle's barrier?"
+d002:
+  who: Robin
+  en: "What an enormous barrier…! What do we do now?"
+d003:
+  who: Shuri
+  en: "There's nothing for it but to fly out in fighters and take them one on one!"
+d004:
+  who: Kaja
+  en: "Shuri…!"
+d005:
+  who: Shuri
+  en: "Don't worry, Kaja. I'm Shuri of the Blue Dragon. I won't lose to the likes of them."
+d006:
+  who: Shuri
+  en: "I'll use every ounce of strength I've gained to break through that barrier."
+d007:
+  who: Kaja
+  en: "You have to come back alive…"
+d008:
+  who: Shuri
+  en: "As if I'd die? I haven't even told you I love you yet."
+d009:
+  who: Kaja
+  en: "What?"
+d010:
+  who: Shuri
+  en: "I'm not joking. I'll bring down the gods, come back, and tell you properly."
+d011:
+  who: Kaja
+  en: "Shuri…!"
+d012:
+  who: Shuri
+  en: "Now, everyone, prepare to sortie!"

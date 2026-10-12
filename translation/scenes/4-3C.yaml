@@ -1,0 +1,216 @@
+# 4-3C · The Basi slime cave. Locarno drives GS off; the slimes sap the party; GS returns with an
+# herb. Speakers (global IDs): [18] GS, [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [5] Michael.
+# d056/d057 are two versions of the same line.
+d000:
+  who: Locarno
+  en: "Heh, mere slimes… We can just stomp them flat on the way through…"
+d001:
+  who: GS
+  en: "No, be careful. The slimes here are nothing to laugh at."
+d002:
+  who: GS
+  en: "Most are ordinary slimes, but one kind lives only in certain caves."
+d003:
+  who: GS
+  en: "They're called Basi slimes, and they're extremely dangerous."
+d004:
+  who: Locarno
+  en: "Heh heh heh… A grown man calling slimes dangerous? That's a first."
+d005:
+  who: Duran
+  en: "Basi slimes… I've never heard of such a kind."
+d006:
+  who: Duran
+  en: "Even if they are dangerous, what can creatures that slow do? We'll be fine if we hurry."
+d007:
+  who: GS
+  en: "But Basi slimes…"
+d008:
+  who: Locarno
+  en: "Shaking and going \"slimes, slimes\"… Rangers really are hopeless."
+d009:
+  who: Locarno
+  en: "Get lost, you cowardly rangers! You're as useless as I thought."
+d010:
+  who: GS
+  en: "Locarno!"
+d011:
+  who: Locarno
+  en: "What, first you were going \"slimes, slimes\" out of fright. Now I frighten you too?"
+d012:
+  who: Locarno
+  en: "Is that why you're calling my name?"
+d013:
+  who: GS
+  en: "If that's what you think, very well."
+d014:
+  who: GS
+  en: "Just as I thought. They're in trouble."
+d015:
+  who: GS
+  en: "I'd better help them quickly."
+d016:
+  who: Iolin
+  en: "Locarno, don't you think what you said just now was discourteous?"
+d017:
+  who: Locarno
+  en: "Your Highness, a mere ranger like that…"
+d018:
+  who: Iolin
+  en: "Do you think people of high birth owe no courtesy to those beneath them?"
+d019:
+  who: Locarno
+  en: "P-Princess Iolin…"
+d020:
+  who: Iolin
+  en: "Courtesy applies even between superior and subordinate. All the more so toward a stranger…"
+d021:
+  who: Iolin
+  en: "It seems we can no longer count on his help. Let's get through this cave ourselves."
+d022:
+  who: Duran
+  en: "Hmm… I don't like the feel of this cave."
+d023:
+  who: Duran
+  en: "And this fog is strangely thick…"
+d024:
+  who: Iolin
+  en: "You feel it too, Duran? My head aches as well…"
+d025:
+  who: Rashid
+  en: "Ugh… I feel sick."
+d026:
+  who: Locarno
+  en: "Some kind of poison gas…"
+d027:
+  who: Locarno
+  en: "Damn, these slimes seem to be getting stronger…"
+d028:
+  who: Iolin
+  en: "No… that's not it. This is…"
+d029:
+  who: Locarno
+  en: "What is it?"
+d030:
+  who: Iolin
+  en: "It's our own strength that's fading."
+d031:
+  who: Duran
+  en: "I believe Her Highness is right."
+d032:
+  who: Duran
+  en: "Even my armor feels heavy now."
+d033:
+  who: Locarno
+  en: "Damn it, my head is splitting…"
+d034:
+  who: GS
+  en: "I have three firebombs on me. I'll have to make each one count."
+d035:
+  who: Michael
+  en: "These are no ordinary slimes, I fear."
+d036:
+  who: Michael
+  en: "Ordinary physical attacks hardly seem to hurt them."
+d037:
+  who: Michael
+  en: "Magic should be more effective."
+d038:
+  who: Locarno
+  en: "Right! Michael! Cast Fire Blade on me!"
+d039:
+  who: Michael
+  en: "But the fog is so thick it's hard to concentrate. Powerful spells will be difficult."
+d040:
+  who: Iolin
+  en: "Still, Michael's magic has limits, and we don't know how long this cave goes on."
+d041:
+  who: Iolin
+  en: "Let's use magic sparingly."
+d042:
+  who: GS
+  en: "The passage here was to the south, I think."
+d043:
+  who: Iolin
+  en: "Let's go in this way."
+d044:
+  who: Iolin
+  en: "Let's go this way."
+d045:
+  who: Iolin
+  en: "Let's go this way."
+d046:
+  who: GS
+  en: "Is everyone all right?"
+d047:
+  who: Iolin
+  en: "Ah, GS."
+d048:
+  who: Iolin
+  en: "I thought you'd left… You came back for us."
+d049:
+  who: Locarno
+  en: "Tch."
+d050:
+  who: GS
+  en: "Everyone, chew some of this herb."
+d051:
+  who: Rashid
+  en: "Huh? Grass?"
+d052:
+  who: Locarno
+  en: "Damn it, chewing grass? What are we, cattle?"
+d053:
+  who: GS
+  en: "Does your head hurt? Are you growing weaker?"
+d054:
+  who: Rashid
+  en: "I see! It's an antidote herb for the poison gas."
+d055:
+  who: GS
+  en: "Strictly speaking, it isn't poison gas."
+d056:
+  who: GS
+  en: "Basi slimes give off ultrasonic cries that paralyze the nerves of people and beasts."
+d057:
+  who: GS
+  en: "Basi slimes give off ultrasonic cries that paralyze the nerves of people and beasts."
+d058:
+  who: GS
+  en: "A little longer, and you wouldn't have been able to move a finger."
+d059:
+  who: GS
+  en: "This herb reverses the paralysis those cries cause."
+d060:
+  who: Iolin
+  en: "I see… Thank you…"
+d061:
+  who: Iolin
+  en: "GS, if you hadn't helped us, by now…"
+d062:
+  who: Locarno
+  en: "Your Highness, he was hired for money anyway."
+d063:
+  who: Locarno
+  en: "Helping us is only what he's paid for. There's no need to thank him so."
+d064:
+  who: GS
+  en: "Getting you all through safely is my job. I only did what I had to."
+d065:
+  who: Duran
+  en: "Come, everyone. Gather your strength. Let's get out of this cave."
+d066:
+  who: GS
+  en: "For now, follow me."
+d067:
+  who: GS
+  en: "Here goes! Firebomb!"
+d068:
+  who: GS
+  en: "Once more!"
+d069:
+  who: GS
+  en: "I'd better keep the last one, just in case."
+d070:
+  who: Iolin
+  en: "Ah… To fall in a place like this…"

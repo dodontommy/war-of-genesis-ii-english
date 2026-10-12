@@ -1,0 +1,20 @@
+# 39-3 · The "Black Prince" on the field. Speakers: [2:1] the Black Prince (as Silver Arrow sees him), [2] Rashid,
+# [18] GS.
+obj:
+  who: objective
+  en: "Defeat the Imperial army"
+d000:
+  who: Black Prince
+  en: "Heh heh heh… You think Silver Arrow can beat us? I'll grant you did well to get this far."
+d001:
+  who: Rashid
+  en: "Black Prince! How much more blood must flow before you end this war?"
+d002:
+  who: Black Prince
+  en: "My goal is the unification of the continent. When will you surrender?"
+d003:
+  who: GS
+  en: "Unity won by force breeds only destruction!"
+d004:
+  who: GS
+  en: "I'll show you how those who live only to destroy end up."

@@ -1,0 +1,22 @@
+# 22-2AI · The Temple of the Crown. Speakers (global IDs): [2] Rashid, [104] Gishne, [18] GS.
+d000:
+  who: Rashid
+  en: "What is this place?"
+d001:
+  who: Gishne
+  en: "According to the records, this is the Temple of the Crown."
+d002:
+  who: Gishne
+  en: "Place the crown on the central altar, and one of the seals on Heaven's Castle will be released."
+d003:
+  who: Rashid
+  en: "Right, let's set the crown here."
+c000:
+  who: caption
+  en: "\n\n<< Crown of the Overlord:\nSeal Released >>"
+d004:
+  who: GS
+  en: "The altar is sinking."
+d005:
+  who: Gishne
+  en: "It seems to act as some kind of switch."

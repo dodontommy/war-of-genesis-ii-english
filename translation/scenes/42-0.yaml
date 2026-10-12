@@ -1,0 +1,44 @@
+# 42-0 · The gods aboard Heaven's Castle. Speakers: [1:1] Prios (coldly pragmatic), [99] Beradin (courtly, sardonic),
+# [1:5] and [1:9] other gods.
+d000:
+  who: Prios
+  en: "Must we wait still longer?"
+d001:
+  who: Beradin
+  en: "You know well enough that harnessing the Destroyer Gods' power is no simple matter."
+d002:
+  who: Prios
+  en: "The human alliance has already landed on this island."
+d003:
+  who: Prios
+  en: "Surely the plan isn't going awry?"
+d004:
+  who: Beradin
+  en: "That's why I said we had to deal with those three!"
+d005:
+  who: god
+  en: "Unbelievable. That mere creations should push us back like this."
+d006:
+  who: god
+  en: "Instead of all this haste, why don't we go out ourselves and wipe them out?"
+d007:
+  who: god
+  en: "Those slain by our hands may count themselves fortunate."
+d008:
+  who: Beradin
+  en: "Easy to say, but this Black Prince is special. Let our guard down, and we'll fall."
+d009:
+  who: Beradin
+  en: "The odds were one in hundreds of millions, but he was born stronger even than we are."
+d010:
+  who: Beradin
+  en: "Not that all that power will matter for much longer."
+d011:
+  who: Beradin
+  en: "Put other thoughts aside, and let's concentrate on raising the Odyssey."
+d012:
+  who: Beradin
+  en: "With the power of Heaven's Castle, it should be simple."
+d013:
+  who: Prios
+  en: "Very well. Carry on, quickly."

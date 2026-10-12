@@ -1,0 +1,51 @@
+# 13-1A · The first army battle, on the Pendragon plain; Duran explains troop types (rock-paper-scissors:
+# cavalry > infantry > spearmen > cavalry). Speakers (global IDs): [1] Iolin, [3] Duran, [112] Graham,
+# [105] Robel.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Iolin
+  en: "Now, let's cross the river and enter Pendragon!"
+d001:
+  who: Duran
+  en: "You know this already, of course, but let me briefly explain how to command an army."
+d002:
+  who: Duran
+  en: "Cavalry is fast, with excellent attack and defense, but you can't field many of them."
+d003:
+  who: Duran
+  en: "Cavalry is strong against infantry and weak against spearmen."
+d004:
+  who: Duran
+  en: "Infantry is the most common kind of unit, middling in every respect, and easy to raise."
+d005:
+  who: Duran
+  en: "Infantry is weak against cavalry and strong against spearmen."
+d006:
+  who: Duran
+  en: "Spearmen are slow, but their defense is steady, and they aren't hard to raise either."
+d007:
+  who: Duran
+  en: "Spearmen are weak against infantry and strong against cavalry."
+d008:
+  who: Duran
+  en: "Archers and mage corps can attack from long range, so where possible, it's best they"
+d009:
+  who: Duran
+  en: "stay out of direct combat."
+d010:
+  who: Duran
+  en: "Beyond that, if your war funds allow, you can field artillery, and even use Machina."
+d011:
+  who: Graham
+  en: "All units, give everything you have! Hold this land to the last!"
+d012:
+  who: Robel
+  en: "Tch, it's a hopeless fight anyway!"
+d013:
+  who: Duran
+  en: "We've broken the enemy's main army!"
+d014:
+  who: Iolin
+  en: "Now, let's make haste into Pendragon Castle!"

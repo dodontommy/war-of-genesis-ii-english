@@ -1,0 +1,71 @@
+# 37-3F · The final: Alcion knows him as GS. Dramatic irony (hazards.md): d005 is deadpan ("GS again! I've told you, I don't
+# know the man!"). Steiner speaks 하오체 to Alcion. [18] is Steiner, entering as "Reinhart". [29] Alcion (hearty).
+d000:
+  who: Referee
+  en: "Ladies and gentlemen, thank you for waiting."
+d001:
+  who: Referee
+  en: "Here he is, Kashmir's own Captain Alcion!"
+d002:
+  who: Alcion
+  en: "Wait… you?"
+d003:
+  who: Alcion
+  en: "GS! You're GS, aren't you, my boy?"
+d004:
+  who: Alcion
+  en: "Where have you been all this time?"
+d005:
+  who: Steiner
+  en: "GS again! I've told you, I don't know the man!"
+d006:
+  who: Alcion
+  en: "You think I wouldn't recognize you?"
+d007:
+  who: Alcion
+  en: "Anyway, I never thought you'd have your eye on Kashmir!"
+d008:
+  who: Steiner
+  en: "More than that, I wanted to fight you!"
+d009:
+  who: Alcion
+  en: "Good. Shall we begin?"
+d010:
+  who: Alcion
+  en: "All right! I lose!"
+d011:
+  who: Alcion
+  en: "You seem even better than before."
+d012:
+  who: Alcion
+  en: "Well… you always did improve fast……"
+d013:
+  who: Steiner
+  en: "You're quite good yourself."
+d014:
+  who: Alcion
+  en: "Good. With you in charge, I can rest easy about Kashmir."
+d015:
+  who: Alcion
+  en: "As of this moment, you are Kashmir's captain!"
+d016:
+  who: Steiner
+  en: "Thank you. Then, as Kashmir's captain, I'll give you your first assignment."
+d017:
+  who: Steiner
+  en: "First, I appoint you vice-captain."
+d018:
+  who: Steiner
+  en: "For now, lead Kashmir, and under no circumstances take part in this war!"
+d019:
+  who: Alcion
+  en: "What are you saying? With the Black Prince right on our doorstep?"
+d020:
+  who: Steiner
+  en: "I have my reasons."
+d021:
+  who: Steiner
+  en: "I'll send word later, then!"
+d022:
+  who: Referee
+  en: "The winner of this bout is… Mr. Reinhart!!!"

@@ -1,0 +1,62 @@
+# 13-6 · Hanzo's Black Shadow Death Array in the fog; Iljimae breaks it. Speakers (global IDs): [111] Hanzo,
+# [1] Iolin, [3] Duran, [2] Rashid, [17] Iljimae (gender never stated; no pronouns).
+obj:
+  who: objective
+  en: "Defeat the enemy leader, Hanzo"
+d000:
+  who: Hanzo
+  en: "Silver Arrow's lot will be passing through any moment."
+d001:
+  who: Hanzo
+  en: "Everyone, set up the Black Shadow Death Array!"
+d002:
+  who: Iolin
+  en: "A fog, all of a sudden…?"
+d003:
+  who: Duran
+  en: "Could it be?"
+d004:
+  who: Rashid
+  en: "The Empire's assassins!"
+d005:
+  who: Duran
+  en: "They nearly had us last time…"
+d006:
+  who: Iolin
+  en: "We're already within their reach. Stay calm. We must root them out one by one"
+d007:
+  who: Iolin
+  en: "and take them down."
+d008:
+  who: Hanzo
+  en: "Heh. Silver Arrow is nothing special."
+d009:
+  who: Hanzo
+  en: "At this rate, we'll finish them all soon."
+d010:
+  who: Iljimae
+  en: "Wait, this fog……"
+d011:
+  who: Iljimae
+  en: "Just as I thought. The Black Shadows are up to their tricks."
+d012:
+  who: Iljimae
+  en: "Whoever cast this array must be hiding somewhere nearby."
+d013:
+  who: Iljimae
+  en: "First, I'll ambush the array's caster."
+d014:
+  who: Iljimae
+  en: "That one is the leader."
+d015:
+  who: Hanzo
+  en: "This is… it can't be!"
+d016:
+  who: Hanzo
+  en: "A hidden weapon of the Shinpung squad?"
+d017:
+  who: Hanzo
+  en: "Impossible… One of them is still alive?"
+d018:
+  who: Hanzo
+  en: "No choice! All units, fall back!"

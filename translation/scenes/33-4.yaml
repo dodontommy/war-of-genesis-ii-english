@@ -1,0 +1,95 @@
+# 33-4 · Ice's confession. d012-d013 match Steiner's account in 28-3 (hazards.md): "rode off alone and abandoned the
+# field". Iolin's 오빠 in d025 is "Ice". Speakers: [1] Iolin, [48] Crow (Ice).
+d000:
+  who: Iolin
+  en: "Now, will you answer me?"
+d001:
+  who: Crow
+  en: "Keep it a secret that I'm alive."
+d002:
+  who: Iolin
+  en: "Why?"
+d003:
+  who: Crow
+  en: "Because I am no longer a prince of Pendragon."
+d004:
+  who: Iolin
+  en: "Why do you deny your own past?"
+d005:
+  who: Crow
+  en: "That day… the day we lost Father and our brothers…"
+d006:
+  who: Crow
+  en: "Out of nothing but pride, I made a mistake I can never wash away."
+d007:
+  who: Iolin
+  en: "A mistake?"
+d008:
+  who: Crow
+  en: "That day…… I reached the battlefield late, and I was desperate to make up for it."
+d009:
+  who: Crow
+  en: "So I led the troops in my charge straight at the Black Prince's main camp."
+d010:
+  who: Crow
+  en: "Too sure of my own swordsmanship, of course."
+d011:
+  who: Crow
+  en: "I thought that if I beat him one on one, victory would surely be ours."
+d012:
+  who: Crow
+  en: "But in a fair fight he defeated me utterly, and I couldn't bear the shock."
+d013:
+  who: Crow
+  en: "I left our father and my men behind, rode off alone and abandoned the field."
+d014:
+  who: Iolin
+  en: "It can't be……"
+d015:
+  who: Crow
+  en: "My selfishness led to the slaughter of the left wing under my command."
+d016:
+  who: Crow
+  en: "And so the war ended in our crushing defeat."
+d017:
+  who: Iolin
+  en: "So that's what happened."
+d018:
+  who: Crow
+  en: "Because of me, Pendragon suffered a shameful defeat…"
+d019:
+  who: Crow
+  en: "I couldn't forgive myself."
+d020:
+  who: Iolin
+  en: "But you can't keep running from reality!"
+d021:
+  who: Crow
+  en: "Reality? What does reality matter?"
+d022:
+  who: Crow
+  en: "But now I have a purpose."
+d023:
+  who: Crow
+  en: "The Black Prince has returned."
+d024:
+  who: Iolin
+  en: "Please, stop talking nonsense and come back to Dagal with me!"
+d025:
+  who: Iolin
+  en: "Silver Arrow needs someone like you to rally around, Ice!"
+d026:
+  who: Crow
+  en: "Heh heh… Dagal… no, Silver Arrow already has Rashid."
+d027:
+  who: Iolin
+  en: "Rashid is still too young!"
+d028:
+  who: Crow
+  en: "You don't know yet, do you? The renown of Rashid, the Holy King!"
+d029:
+  who: Iolin
+  en: "The Holy King?"
+d030:
+  who: Crow
+  en: "You'll soon see for yourself."

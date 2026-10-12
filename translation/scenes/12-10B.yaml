@@ -1,0 +1,101 @@
+# 12-10B · Robin and Gishne in the Underground Palace; they save Nin. Robin needles Gishne ("Professor").
+# Speakers (global IDs): [49] Robin, [104] Gishne, [50] Nin; [10:0] whoever triggers the event.
+d000:
+  who: Robin
+  en: "Imperials everywhere. What did we come to a place like this for?"
+d001:
+  who: Gishne
+  en: "This is Bifrost's Underground Palace, which is connected to the parchment you brought."
+d002:
+  who: Robin
+  en: "I didn't ask what it is. I asked what we came here for."
+d003:
+  who: Gishne
+  en: "Ah… That's… ……"
+d004:
+  who: Gishne
+  en: "I'm sorry, but I only followed Beradin here myself."
+d005:
+  who: Nin
+  en: "These brutes killed all my friends!"
+d006:
+  who: Gishne
+  en: "A Valtan youth seems to be surrounded by Imperial troops."
+d007:
+  who: Robin
+  en: "If the Imperials are after him too, he's in the same boat as me."
+d008:
+  who: Robin
+  en: "Help him, Professor Gishne. Please?"
+d009:
+  who: Gishne
+  en: "Ugh… Don't call me that! \"Professor,\" of all things…"
+d010:
+  who: Gishne
+  en: "And… think of our own position. We're on the run too. We can't afford to help others."
+d011:
+  who: Gishne
+  en: "Besides, we aren't strong enough to fight them. My magic has its limits too…"
+d012:
+  who: Robin
+  en: "Now I see it… you're pretty selfish, aren't you!"
+d013:
+  who: Gishne
+  en: "S… selfish…"
+d014:
+  who: Robin
+  en: "You only helped me because you were up to something…"
+d015:
+  who: Robin
+  en: "Once I'm no use to you, you'll drop me too, won't you?"
+d016:
+  who: Gishne
+  en: "S… selfish? I only… have to sacrifice the lesser for the greater good…"
+d017:
+  who: Gishne
+  en: "If you knew the circumstances, Miss Robin, you'd understand…"
+d018:
+  who: Robin
+  en: "Circumstances or not, if you don't save that young man, you'll never so much as glimpse…"
+d019:
+  who: Robin
+  en: "…the parchment I'm carrying, for as long as you live!"
+d020:
+  who: Gishne
+  en: "V… very well. Let's try to save him."
+d021:
+  who: anyone
+  en: "Let's go down the stairs for now."
+d022:
+  who: Robin
+  en: "The Imperials got him…"
+d023:
+  who: Gishne
+  en: "It can't be helped. We'll have to go down on our own."
+d024:
+  who: Nin
+  en: "Thank you for helping me."
+d025:
+  who: Robin
+  en: "Why were the Imperials tormenting you in a place like this?"
+d026:
+  who: Nin
+  en: "I'm Nin, of the Valtans. A man named Beradin came to our village and asked us to guide him…"
+d027:
+  who: Nin
+  en: "…to the Underground Palace, so my friends and I brought him here, and then this happened."
+d028:
+  who: Gishne
+  en: "Beradin is here?"
+d029:
+  who: Nin
+  en: "He said he was looking for some statue, and went down below."
+d030:
+  who: Gishne
+  en: "So he is after the Destroyer Statue."
+d031:
+  who: Robin
+  en: "So what now?"
+d032:
+  who: Gishne
+  en: "The entrance will already be sealed, so let's go in as far as we can."

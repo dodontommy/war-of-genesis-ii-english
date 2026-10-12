@@ -1,0 +1,50 @@
+# 36-2 · The narrows; the Empire's ironclad. [18] is Steiner, the Black Prince. [111] Hanzo, [106] Kashtar, [109] Agassi, [81] Shuri, [2] Rashid,
+# [7] Joel.
+obj:
+  who: objective
+  en: "Destroy Silver Arrow's navy"
+d000:
+  who: Hanzo
+  en: "These are very narrow waters."
+d001:
+  who: Steiner
+  en: "A perfect place to be surrounded."
+d002:
+  who: Kashtar
+  en: "It seems the enemy aren't fools either."
+d003:
+  who: Kashtar
+  en: "Enemies have appeared ahead and on our flank."
+d004:
+  who: Steiner
+  en: "Heh. It's about time it showed up."
+d005:
+  who: Agassi
+  en: "Your Highness! As ordered, I've brought the ironclad!"
+d006:
+  who: Shuri
+  en: "An unknown warship has appeared behind us!"
+d007:
+  who: Hanzo
+  en: "Wait, what is that…?"
+d008:
+  who: Steiner
+  en: "An ironclad, built against the day we'd fight at sea."
+d009:
+  who: Rashid
+  en: "This is too strange. To walk into our trap so easily…"
+d010:
+  who: Joel
+  en: "Strange, yes, but the Empire was never very strong at sea."
+d011:
+  who: Rashid
+  en: "Then why would they risk a battle at sea?"
+d012:
+  who: Rashid
+  en: "Good heavens! That's…!"
+d013:
+  who: Shuri
+  en: "It's an ironclad! A ship plated in metal!"
+d014:
+  who: Rashid
+  en: "For now, everyone, fall back to Port Dakama."

@@ -1,0 +1,22 @@
+# 35-2 · Rashid proposes a duel. [18] is Steiner, the Black Prince. [111] Hanzo, [2] Rashid.
+obj:
+  who: objective
+  en: "Neutralize Silver Arrow's ground forces!"
+d000:
+  who: Steiner
+  en: "This Rashid, Silver Arrow's leader… quite a man."
+d001:
+  who: Hanzo
+  en: "Sir?"
+d002:
+  who: Steiner
+  en: "To give up a fortress, where the defender has every advantage, and choose open battle……"
+d003:
+  who: Rashid
+  en: "Black Prince!"
+d004:
+  who: Rashid
+  en: "To spare us pointless bloodshed, why not settle who holds this land with a duel between us?"
+d005:
+  who: Steiner
+  en: "An interesting fellow. Very well! I accept."

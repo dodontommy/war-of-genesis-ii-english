@@ -1,0 +1,19 @@
+# 41-1 · Beradin's hired pirates. [18] appears to Silver Arrow as GS, captain of the Gray Knights. [49] Robin, [2] Rashid.
+obj:
+  who: objective
+  en: "Wipe out the pirates"
+d000:
+  who: GS
+  en: "The sea's getting rough."
+d001:
+  who: Robin
+  en: "Enemies! Pirates are swarming in from every side!"
+d002:
+  who: GS
+  en: "They look like pirates Beradin hired."
+d003:
+  who: Rashid
+  en: "A ploy to slow our advance."
+d004:
+  who: GS
+  en: "Then all we can do is break through as fast as we can…"

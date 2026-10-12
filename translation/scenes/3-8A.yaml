@@ -1,0 +1,55 @@
+# 3-8A · After the duel: GS alone, then Rashid.
+d000:
+  who: GS
+  en: "Damn it… Men who believe strength lets them do anything."
+d001:
+  who: GS
+  en: "Must I keep doing this job for people like that?"
+d002:
+  who: Rashid
+  en: "GS!"
+d003:
+  who: GS
+  en: "Your Highness! What are you doing here…?"
+d004:
+  who: Rashid
+  en: "Don't worry, GS. You're a ranger. Losing to a knight in heavy armor…"
+d005:
+  who: Rashid
+  en: "…is nothing to be ashamed of."
+d006:
+  who: GS
+  en: "It's not losing to Locarno that I regret. It's that I couldn't stop his savagery…"
+d007:
+  who: Rashid
+  en: "Hmph. Locarno doesn't deserve to be a Holy Knight!"
+d008:
+  who: Rashid
+  en: "If I ever become king, the first thing I'll do is disband Pendragon's Holy Knights."
+d009:
+  who: GS
+  en: "What? Ah… Even as a joke…"
+d010:
+  who: Rashid
+  en: "I mean it. The truth is, our kingdom fell because of the Holy Knights' pride."
+d011:
+  who: Rashid
+  en: "The Black Prince studied us closely and carried out a meticulous plan…"
+d012:
+  who: Rashid
+  en: "…while the Holy Knights went on about honor and glory…"
+d013:
+  who: GS
+  en: "Come, that's enough. And I've already forgotten what happened earlier, so don't worry about it."
+d014:
+  who: Rashid
+  en: "No, I'm not saying it to cheer you up, GS. I really mean it."
+d015:
+  who: GS
+  en: "Heh… I think you'll make a fine king one day, Your Highness."
+d016:
+  who: Rashid
+  en: "Heh, you think so? Well… maybe, if you help me, GS."
+d017:
+  who: GS
+  en: "I'll stand by you as long as I have strength left, Your Highness."

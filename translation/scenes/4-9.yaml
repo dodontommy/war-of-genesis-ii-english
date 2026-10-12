@@ -1,0 +1,41 @@
+# 4-9 · The blizzard before the cave to Dagal; the Kelifers attack again.
+# Speakers (global IDs): [18] GS, [1] Iolin, [2] Rashid, [4] Locarno.
+d000:
+  who: GS
+  en: "The cave to Dagal is just ahead."
+d001:
+  who: Iolin
+  en: "What a blizzard."
+d002:
+  who: Locarno
+  en: "Now what?!"
+d003:
+  who: GS
+  en: "So it's come at last. Until every Kelifer in these parts is wiped out…"
+d004:
+  who: GS
+  en: "…they will keep throwing themselves at us."
+d005:
+  who: Locarno
+  en: "Damn it! If that's what they want, I'll wipe them out!"
+d006:
+  who: GS
+  en: "It's too late now, but you show no sign of remorse."
+d007:
+  who: Locarno
+  en: "I did nothing wrong!"
+d008:
+  who: Locarno
+  en: "Their ways are strange, and you blame it all on me!"
+d009:
+  who: Iolin
+  en: "Pull yourselves together! What good will fighting among ourselves do?"
+d010:
+  who: Iolin
+  en: "Everyone, focus! Let's break through their encirclement!"
+d011:
+  who: GS
+  en: "Come, let's press on."
+d012:
+  who: Rashid
+  en: "We're spilling too much blood on this land."

@@ -1,0 +1,25 @@
+# 7-3A · Wyvern Island, inland. Speakers: [18] GS; [10:0] whoever triggers the event.
+d000:
+  who: anyone
+  en: "Let's go a little further into the island."
+d001:
+  who: anyone
+  en: "A cave here…?"
+d002:
+  who: anyone
+  en: "Let's go in here."
+d003:
+  who: anyone
+  en: "Let's go back to the beach."
+d004:
+  who: anyone
+  en: "If wyverns are showing up, their nests can't be far."
+d005:
+  who: GS
+  en: "A little further inland, and I think we'll find them."
+d006:
+  who: anyone
+  en: "A wyvern…!"
+d007:
+  who: anyone
+  en: "To fall in a place like this…"

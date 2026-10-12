@@ -1,0 +1,46 @@
+# 3-3 · The cave between Bifrost and the Arctic (variant files are its rooms; see 4-3).
+obj:
+  who: objective
+  en: "Guide the Silver Arrow party out of the cave"
+d000:
+  who: GS
+  en: "This cave connects Bifrost with the Arctic."
+d001:
+  who: GS
+  en: "It's an easier way through than crossing the mountains."
+d002:
+  who: Duran
+  en: "Even so, I don't like the feel of this place."
+d003:
+  who: GS
+  en: "Well then, let's set out."
+d004:
+  who: GS
+  en: "Caves are dangerous, so please follow me."
+d005:
+  who: Locarno
+  en: "Heh. \"Danger\" is a word that doesn't suit the Holy Knights."
+d006:
+  who: Iolin
+  en: "For now, let's follow GS."
+d007:
+  who: GS
+  en: "I think this cave led to an exit in the east."
+d008:
+  who: anyone
+  en: "Come, everyone, let's take this passage."
+d009:
+  who: anyone
+  en: "Come, let's take this passage."
+d010:
+  who: anyone
+  en: "Come, let's take this passage."
+d011:
+  who: Iolin
+  en: "Oh no, GS!"
+d012:
+  who: GS
+  en: "Is this where it ends…?"
+d013:
+  who: GS
+  en: "No…! I made a mistake…!"

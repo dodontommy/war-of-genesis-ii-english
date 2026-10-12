@@ -1,0 +1,93 @@
+# 34-0 · Crow brings Iolin home and warns of Thunderdoom; Rashid knew. hazards.md: d008 "그렇다." is Iolin being curt.
+# Rashid: 누님 "Sister"; Crow 형님 by name, "brother" where it turns (d022 셋째형님). Speakers: [12] Siren, [2] Rashid,
+# [48] Crow, [1] Iolin. c000 is the narrator.
+d000:
+  who: Siren
+  en: "Your Highness!"
+d001:
+  who: Rashid
+  en: "What is it?"
+d002:
+  who: Siren
+  en: "Princess Iolin has returned."
+d003:
+  who: Rashid
+  en: "What? My sister!"
+d004:
+  who: Rashid
+  en: "Sister! You're safe!"
+d005:
+  who: Rashid
+  en: "Oh, and Crow too!"
+d006:
+  who: Crow
+  en: "Heh, it's been a while, little prince."
+d007:
+  who: Rashid
+  en: "Crow, was it you who rescued my sister?"
+d008:
+  who: Iolin
+  en: "Yes, he did."
+d009:
+  who: Rashid
+  en: "First me, and now my sister… Crow, thank you, truly."
+d010:
+  who: Crow
+  en: "The Empire's great army will be coming this way soon."
+d011:
+  who: Rashid
+  en: "I heard that Bifrost has fallen."
+d012:
+  who: Rashid
+  en: "Will he attack Curtis next?"
+d013:
+  who: Crow
+  en: "He will surely come to Thunderdoom."
+d014:
+  who: Crow
+  en: "And very soon."
+d015:
+  who: Crow
+  en: "If you wait to sight the enemy before calling up the alliance, it will already be too late."
+d016:
+  who: Crow
+  en: "Gather the allied armies now and ready yourselves for his attack."
+d017:
+  who: Rashid
+  en: "Right now?"
+d018:
+  who: Crow
+  en: "Yes. Right now."
+d019:
+  who: Crow
+  en: "Well then, I have business to see to. I must be going."
+d020:
+  who: Iolin
+  en: "You're leaving already?"
+d021:
+  who: Crow
+  en: "Iolin! Rashid! Farewell."
+d022:
+  who: Rashid
+  en: "He's just like the wind, isn't he? Our third brother……"
+d023:
+  who: Iolin
+  en: "Rashid… you knew?"
+d024:
+  who: Rashid
+  en: "Yes… Heh…"
+d025:
+  who: Iolin
+  en: "Then why did you pretend not to?"
+d026:
+  who: Rashid
+  en: "Because that's what he wanted…"
+d027:
+  who: Rashid
+  en: "I can wait until his heart is ready, however long it takes."
+d028:
+  who: Iolin
+  en: "I see……"
+c000:
+  who: caption
+  en: "But for Rashid,\nthis was the last time\nhe would ever see Crow."

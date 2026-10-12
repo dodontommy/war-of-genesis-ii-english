@@ -1,0 +1,120 @@
+# 17-2 · The Templar Shuri and his friend Maha save Kaja's party from goblins; Maha teases Shuri about his
+# "little-sister type". Speakers (global IDs): [81] Shuri (formal with Kaja), [64] Maha, [121] Kaja (stubborn,
+# touchy about her age), [122] Lloyd and [123] Maharaja (her retainers).
+d000:
+  who: Shuri
+  en: "Goblins attacking civilians again?"
+d001:
+  who: Maha
+  en: "I can't figure out why the goblins have been so wild lately."
+d002:
+  who: Maha
+  en: "It isn't normal for them to turn up this close to town."
+d003:
+  who: Shuri
+  en: "It's not just goblins. Lately, all of nature across Antaria seems to be going mad."
+d004:
+  who: Maha
+  en: "Are troubled times drawing near?"
+d005:
+  who: Maha
+  en: "Anyway, let's hurry and save those people."
+d006:
+  who: Kaja
+  en: "Hmm… Thank you."
+d007:
+  who: Shuri
+  en: "Monsters have been running wild around here lately."
+d008:
+  who: Shuri
+  en: "It would be best not to stray far from the villages."
+d009:
+  who: Kaja
+  en: "But I absolutely have to get to Baran Village."
+d010:
+  who: Lloyd
+  en: "As you can see, our young lady is quite stubborn."
+d011:
+  who: Maharaja
+  en: "By the way, may we ask our rescuers' names?"
+d012:
+  who: Shuri
+  en: "I'm Shuri of Astania, a Templar on a training journey."
+d013:
+  who: Kaja
+  en: "I'm Kaja, of the Amigo Trading Company."
+d014:
+  who: Kaja
+  en: "I'm searching for a new sea route, to save our company from the pirates."
+d015:
+  who: Shuri
+  en: "But Antaria is far too dangerous these days. It's no place for a young lady to travel…"
+d016:
+  who: Kaja
+  en: "Hmph! You look down on me because I'm young!"
+d017:
+  who: Shuri
+  en: "That isn't what I meant."
+d018:
+  who: Shuri
+  en: "Think not only of yourself, but of those around you…"
+d019:
+  who: Kaja
+  en: "So what happens to me doesn't matter, is that it?"
+d020:
+  who: Kaja
+  en: "Hmph, fine! We're strangers anyway."
+d021:
+  who: Kaja
+  en: "Whatever you say, you can't stop me!"
+d022:
+  who: Lloyd
+  en: "M… Miss Kaja!"
+d023:
+  who: Shuri
+  en: "What a stubborn young lady. Less grown-up than she looks."
+d024:
+  who: Maha
+  en: "Shuri, why don't we go along with them?"
+d025:
+  who: Maha
+  en: "We're out training anyway. Tagging along and helping them sounds like fun."
+d026:
+  who: Shuri
+  en: "Like you say, traveling with novice adventurers might be fun, but…"
+d027:
+  who: Shuri
+  en: "I don't want to deal with a stubborn girl like that!"
+d028:
+  who: Maha
+  en: "Huh? Really?"
+d029:
+  who: Shuri
+  en: "Really. The way she acts and looks, she's just like my bratty little sister…"
+d030:
+  who: Maha
+  en: "Shuri…"
+d031:
+  who: Shuri
+  en: "What?"
+d032:
+  who: Maha
+  en: "Your dream girl is the little-sister type!"
+d033:
+  who: Shuri
+  en: "Wh… what are you talking about?"
+d034:
+  who: Maha
+  en: "You're the handsomest young Templar, and the ladies adore you."
+d035:
+  who: Maha
+  en: "Yet you've never had a sweetheart. They say no girl measures up to your sister."
+d036:
+  who: Maha
+  en: "I know for a fact it's true. And you'd dodge it, with me of all people?"
+d037:
+  who: Shuri
+  en: "Enough with the bad jokes! Anyway, we'd better catch up before we lose them."
+d038:
+  who: Maha
+  en: "You rascal… changing the subject! You still get flustered whenever your sister comes up."

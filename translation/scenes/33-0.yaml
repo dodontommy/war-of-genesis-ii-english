@@ -1,0 +1,14 @@
+# 33-0 · Crow, disguised among Imperial guards, nears the Dark Castle. Speakers: [1:2] the guard commander, [1:5] a
+# guard, [1:1] Crow (thinking, in parentheses).
+d000:
+  who: Imperial
+  en: "We'll reach the Dark Castle shortly."
+d001:
+  who: Imperial
+  en: "Good work, all of you. You'll relieve your comrades inside and join the Dark Castle's garrison."
+d002:
+  who: Imperial
+  en: "Heh…… Then we can finally have some fun."
+d003:
+  who: Crow
+  en: "(Hm, I hope the report that Iolin is in the Dark Castle is right……)"

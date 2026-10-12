@@ -1,0 +1,81 @@
+# 13-4 · Pendragon Castle: Graham's last stand. Robel deserts; Graham dies with the Black Prince on his lips.
+# Speakers (global IDs): [112] Graham, [105] Robel, [4] Locarno, [3] Duran, [1] Iolin, [8] Cameo (weather and
+# terrain reports).
+obj:
+  who: objective
+  en: "Defeat the enemy commander, Graham"
+d000:
+  who: Graham
+  en: "Impressive. Granted, we're outnumbered… but is this the end?"
+d001:
+  who: Robel
+  en: "The encirclement doesn't seem complete yet."
+d002:
+  who: Robel
+  en: "While the men hold the enemy off, we could slip out of here…"
+d003:
+  who: Graham
+  en: "Heh… Do you think a defeated general keeps his head if he goes home?"
+d004:
+  who: Robel
+  en: "Meaning…?"
+d005:
+  who: Graham
+  en: "I'd sooner leave my bones on the battlefield."
+d006:
+  who: Robel
+  en: "B… but…"
+d007:
+  who: Locarno
+  en: "The Imperials are making their last stand."
+d008:
+  who: Duran
+  en: "But the outcome's already decided."
+d009:
+  who: Duran
+  en: "Retaking the castle looks like only a matter of time."
+d010:
+  who: Iolin
+  en: "Something's not right. We've pushed them this far, and still no response from the Empire…"
+d011:
+  who: Cameo
+  en: "An earthquake!!!"
+d012:
+  who: Cameo
+  en: "The ground seems a little unstable."
+d013:
+  who: Cameo
+  en: "It's raining. Our magic will be limited."
+d014:
+  who: Iolin
+  en: "But it doesn't look like the rain will last long."
+d015:
+  who: Robel
+  en: "Blast, no choice! I'll at least save my own skin."
+d016:
+  who: Duran
+  en: "Some of the enemy are running away."
+d017:
+  who: Locarno
+  en: "Cowards, just as I thought!"
+d018:
+  who: Graham
+  en: "Heh… That cur Robel! So now even my own officer betrays me?"
+d019:
+  who: Graham
+  en: "So this is the end…"
+d020:
+  who: Graham
+  en: "His Highness… the Black Prince…"
+d021:
+  who: Iolin
+  en: "We've defeated their commander."
+d022:
+  who: Duran
+  en: "The rest of the enemy are all fleeing."
+d023:
+  who: Locarno
+  en: "The Crown of the Overlord seems to be safe inside the palace."
+d024:
+  who: Iolin
+  en: "Knights, secure every part of the castle at once."

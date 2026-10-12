@@ -1,0 +1,41 @@
+# 9-7 · The fortress hangar: the Asura being serviced. Speakers (global IDs): [18] GS, [113] the guide;
+# [2:n] Imperial mechanics and pilots.
+obj:
+  who: objective
+  en: "Destroy the Asura under maintenance and defeat the archers on standby"
+d000:
+  who: mechanic
+  en: "Now, why don't you call the pilots?"
+d001:
+  who: mechanic
+  en: "All right."
+d002:
+  who: mechanic
+  en: "Mechanic here. The Asura's tuning is nearly finished."
+d003:
+  who: pilot
+  en: "So, when can we sortie?"
+d004:
+  who: mechanic
+  en: "Once you're aboard, just a few tests and you can move out."
+d005:
+  who: pilot
+  en: "Good!"
+d006:
+  who: GS
+  en: "The Imperial hangar!"
+d007:
+  who: guide
+  en: "Those Machina don't seem fully tuned yet."
+d008:
+  who: guide
+  en: "Attack now, and you can destroy them easily."
+d009:
+  who: guide
+  en: "The archers' quarters are north. Hit them in close combat before they deploy…"
+d010:
+  who: guide
+  en: "…and they'll be easy to overpower."
+d011:
+  who: GS
+  en: "Come, let's get outside and join the main force."

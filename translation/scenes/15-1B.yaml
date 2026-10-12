@@ -1,0 +1,60 @@
+# 15-1B · First clash with Trisis's assassin mercenaries; too easy. Speakers (global IDs): [91] Dykers,
+# [4] Locarno, [3] Duran, [1] Iolin, [80] Erich; [2:n] Trisis soldiers; [10:0] whoever lands the blow.
+# d011 is Iolin's line if Rashid falls.
+obj:
+  who: objective
+  en: "Wipe out the Trisis army"
+d000:
+  who: Dykers
+  en: "Well… they're more of a rabble than I expected."
+d001:
+  who: Locarno
+  en: "Isn't that the way of mercenaries? They're only strong by Imperial standards."
+d002:
+  who: Duran
+  en: "Still, something feels off…"
+d003:
+  who: Iolin
+  en: "At last, our first encounter with Trisis's assassin mercenaries."
+d004:
+  who: Duran
+  en: "Everyone, fight carefully. They're elite mercenaries, famous even in the Empire."
+d005:
+  who: Locarno
+  en: "Heh. How could mere mercenaries compare with Silver Arrow's Holy Knights!"
+d006:
+  who: Iolin
+  en: "Don't let your guard down. Let's advance carefully."
+d007:
+  who: Trisian
+  en: "Gaah!"
+d008:
+  who: anyone
+  en: "Weaker than I thought…!"
+d009:
+  who: Trisian
+  en: "L… let's get out of here…!"
+d010:
+  who: Locarno
+  en: "Pathetic…! Fleeing after so little!"
+d011:
+  who: Iolin
+  en: "Rashid…"
+d012:
+  who: Iolin
+  en: "We won the first battle without much trouble."
+d013:
+  who: Duran
+  en: "But I don't believe this is Trisis's true strength."
+d014:
+  who: Duran
+  en: "Their leader, Kasim, even has a first-class Machina."
+d015:
+  who: Erich
+  en: "But the Imperial elites we've fought so far weren't all that strong, either."
+d016:
+  who: Erich
+  en: "Perhaps the enemy only looks weak because we're so strong."
+d017:
+  who: Dykers
+  en: "Enough talk! Let's push on and crush them in one blow!"

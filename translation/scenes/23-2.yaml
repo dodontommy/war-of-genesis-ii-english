@@ -1,0 +1,78 @@
+# 23-2 · Astania Castle retaken from Irus; Landam and Alcion return; Rashid lets the fleeing enemy go, quoting GS.
+# Speakers (global IDs): [101] Irus (crude), [2] Rashid, [14] Sieg, [18] GS, [22] Landam, [29] Alcion (hearty).
+# Astania's ruler (공왕) is the Pope: "His Holiness".
+obj:
+  who: objective
+  en: "Retake Astania Castle"
+d000:
+  who: Irus
+  en: "Heh heh heh… Is this the last gasp of Silver Arrow's remnants?"
+d001:
+  who: Irus
+  en: "I'll finish you off for good this time!"
+d002:
+  who: Rashid
+  en: "They don't seem to have many troops."
+d003:
+  who: Sieg
+  en: "The Empire's troops are stationed all over now, so its strength is spread thin."
+d004:
+  who: GS
+  en: "That gives us a chance to beat them one by one."
+d005:
+  who: Rashid
+  en: "Let's concentrate on their commander, Irus, and retake the castle quickly."
+d006:
+  who: Landam
+  en: "Your Highness!"
+d007:
+  who: Rashid
+  en: "Landam! You're safe!"
+d008:
+  who: Landam
+  en: "I'm on my way back from getting His Holiness to safety."
+d009:
+  who: GS
+  en: "Thank goodness His Holiness is safe!"
+d010:
+  who: Landam
+  en: "If it came to it, I meant to fight on as a guerrilla, but now that you've come……"
+d011:
+  who: GS
+  en: "Come on, let's drive the Imperials out of here."
+d012:
+  who: Alcion
+  en: "Hey, friends!"
+d013:
+  who: Alcion
+  en: "Sorry I'm late!"
+d014:
+  who: GS
+  en: "Alcion!"
+d015:
+  who: Irus
+  en: "Ugh… You'll pay for this!"
+d016:
+  who: Sieg
+  en: "The enemy is retreating."
+d017:
+  who: Rashid
+  en: "Leave the fleeing enemy a way out."
+d018:
+  who: GS
+  en: "We're not going after them?"
+d019:
+  who: Rashid
+  en: "Didn't you say an operation is about reaching its goal, not shedding blood, GS?"
+d020:
+  who: GS
+  en: "Right. If both sides demand only revenge and shed too much blood, the war will never end."
+d021:
+  who: Alcion
+  en: "They dropped a weapon."
+d022:
+  who: Alcion
+  en: "There's something strangely familiar about this one."
+d023:
+  who: Alcion
+  en: "Could I use this, I wonder?"

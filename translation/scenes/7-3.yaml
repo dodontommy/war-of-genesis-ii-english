@@ -1,0 +1,44 @@
+# 7-3 · Wyvern Island, the beach. Speakers (global IDs): [18] GS, [2] Rashid, [3] Duran; [2:2] a golem
+# (roar); [10:0] whoever triggers the event. d012-d013 are death lines.
+d000:
+  who: golem
+  en: "Graaah…!"
+d001:
+  who: GS
+  en: "A golem and slimes…?"
+d002:
+  who: Duran
+  en: "This place is crawling with monsters, right from the beach."
+d003:
+  who: GS
+  en: "That's what's so strange. Slimes should hate seawater…"
+d004:
+  who: Rashid
+  en: "Are the monsters here being controlled by something, too?"
+d005:
+  who: GS
+  en: "The Empire…?"
+d006:
+  who: Duran
+  en: "As long as we can protect the people, does it matter?"
+d007:
+  who: Duran
+  en: "Come, let's find the wyverns' nest."
+d008:
+  who: anyone
+  en: "Let's try this way."
+d009:
+  who: GS
+  en: "There, that's all of them."
+d010:
+  who: anyone
+  en: "Let's find where the wyverns live."
+d011:
+  who: Rashid
+  en: "Let's head further into the island."
+d012:
+  who: anyone
+  en: "To fall in a place like this…"
+d013:
+  who: Rashid
+  en: "Sis, I'm sorry…"

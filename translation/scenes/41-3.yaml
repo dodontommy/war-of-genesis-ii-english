@@ -1,0 +1,25 @@
+# 41-3 · Heaven's Castle bars the way. [18] appears to Silver Arrow as GS, captain of the Gray Knights. [49] Robin, [2] Rashid, [1] Iolin.
+d000:
+  who: Robin
+  en: "A huge floating object has appeared ahead!"
+d001:
+  who: Rashid
+  en: "It's Heaven's Castle…!"
+d002:
+  who: Iolin
+  en: "Have the gods begun to take a hand themselves?"
+d003:
+  who: Rashid
+  en: "Probably… It seems they can't wait any longer."
+d004:
+  who: GS
+  en: "So now they're starting to take us seriously."
+d005:
+  who: Rashid
+  en: "Even so, I never imagined we'd end up fighting Heaven's Castle."
+d006:
+  who: Rashid
+  en: "We'll have to face it head-on, won't we?"
+d007:
+  who: GS
+  en: "We have no choice. We'll have to fly out in gunships and take it on ourselves!"

@@ -1,0 +1,71 @@
+# 2-1 · The Pendragon remnant in the forest near Clips, planning to raid the Imperial convoy.
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [5] Michael.
+c000:
+  who: caption
+  en: "E.C. 1207, day 30\nWestern Curtis\nThe forest near Clips"
+c001:
+  who: caption
+  en: "Iolin, princess of Pendragon,\na kingdom the Empire destroyed,"
+c002:
+  who: caption
+  en: "learns that the Scepter of Glory,\na treasure of her fallen kingdom,\nis being shipped to the Empire."
+c003:
+  who: caption
+  en: "She plans to raid the convoy\nand take the Scepter back."
+d000:
+  who: Duran
+  en: "Clips Village lies just ahead."
+d001:
+  who: Rashid
+  en: "Are we sure the Imperial convoy will come this way?"
+d002:
+  who: Duran
+  en: "The word came from the Kashmir lot, so I wouldn't put much faith in it…"
+d003:
+  who: Locarno
+  en: "It's an Imperial trap, I'm sure of it! Please, call it off, Your Highness!"
+d004:
+  who: Iolin
+  en: "But the Scepter of Glory is a national treasure of Pendragon."
+d005:
+  who: Iolin
+  en: "If it reaches the Empire, we may never get it back."
+d006:
+  who: Iolin
+  en: "We must take it back, whatever the risk."
+d007:
+  who: Duran
+  en: "But you and Prince Rashid are Pendragon's last hope."
+d008:
+  who: Duran
+  en: "The Scepter matters, yes, but it is not worth your lives."
+d009:
+  who: Duran
+  en: "If you have any doubts, it isn't too late to turn back…"
+d010:
+  who: Iolin
+  en: "Had I feared danger, no one would ever have called me the Goddess of Vengeance."
+d011:
+  who: Iolin
+  en: "We are the heirs of a fallen kingdom."
+d012:
+  who: Iolin
+  en: "If we start playing it safe, our hope of restoring the kingdom will end as nothing but a dream."
+d013:
+  who: Duran
+  en: "Yes… Very well. In any case, the convoy won't pass through here for a while yet."
+d014:
+  who: Duran
+  en: "We should stop at Clips Village nearby and make our final preparations for the raid."
+d015:
+  who: Rashid
+  en: "By the way, what exactly is the Scepter of Glory?"
+d016:
+  who: Michael
+  en: "Ah… The Scepter of Glory… is one of Pendragon's Three Divine Artifacts."
+d017:
+  who: Michael
+  en: "The others are the holy sword Stormbringer and the Crown of the Overlord. It can block magic."
+d018:
+  who: Duran
+  en: "Now then, let's all go to the village and rest."

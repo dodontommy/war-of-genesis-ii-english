@@ -1,0 +1,225 @@
+# Canonical English terms. Editors must use `en` exactly when the status is `locked`.
+# A `proposed` term may be challenged with a reason; Claude rules on the challenge.
+# Character names are in characters.yaml.
+
+titles:
+  - {ko: 왕녀(님), en: "Princess / Your Highness", status: locked}
+  - {ko: 왕자(님), en: "Prince / Your Highness", status: locked}
+  - {ko: 흑태자, en: "the Black Prince", status: locked}
+  - {ko: 황태자, en: "Crown Prince", status: locked}
+  - {ko: 전하, en: "Your Highness", status: locked}
+  - {ko: 폐하, en: "Your Majesty", status: locked}
+  - {ko: 선왕 / 선황, en: "the late king / the late Emperor", status: locked}
+  - {ko: 공왕, en: "Grand Duke (address: Your Grace)", status: locked}
+  - {ko: 재상(각하), en: "Chancellor (Your Excellency)", status: locked}
+  - {ko: 경, en: "Sir (Sir Graham)", status: locked}
+  - {ko: 주군, en: "my liege / my lord", status: locked}
+  - {ko: 대장(님), en: "Captain", status: locked}
+  - {ko: 성기사단장, en: "Captain of the Holy Knights", status: proposed}
+  - {ko: 맹주 / 연합맹주, en: "Leader of the Alliance", status: proposed}
+  - {ko: 성왕, en: "the Holy King", status: proposed}
+  - {ko: 신궁, en: "the Divine Archer", status: proposed}
+  - {ko: 복수의 여신, en: "the Goddess of Vengeance", status: locked, note: "Kashtar's 네메시스 → Nemesis"}
+  - {ko: 제국현자, en: "the Imperial Sage", status: proposed}
+  - {ko: 제노사이더, en: "Genocider", status: proposed, note: "Dykers's title; check the class list"}
+
+factions:
+  - {ko: 실버애로우, en: "Silver Arrow", status: locked}
+  - {ko: 성기사단 / 팬드래건 성기사단, en: "the Holy Knights (of Pendragon)", status: locked}
+  - {ko: 7용사 / 칠용사, en: "the Seven Champions", status: locked, note: "용사 = Champion throughout, keeping 영웅 = hero distinct"}
+  - {ko: 4천왕 / 사천왕, en: "the Four Heavenly Kings", status: locked}
+  - {ko: 흑영대 / 흑영, en: "the Black Shadow Corps / the Black Shadows", status: locked}
+  - {ko: 왕실암살대 신풍조, en: "the Royal Assassin Corps, Shinpung squad", status: locked, note: "never 'Divine Wind'"}
+  - {ko: 회색기사단, en: "the Gray Knights", status: proposed}
+  - {ko: 신비의 전대 / 신비전대, en: "the Phantom Corps", status: proposed}
+  - {ko: 다갈 용병대, en: "the Dagal Mercenaries", status: locked}
+  - {ko: 발키리, en: "the Valkyries", status: locked}
+  - {ko: 원로원 / 원로, en: "the Council of Elders / Elder", status: locked}
+  - {ko: 공왕파, en: "the Grand Duke's faction", status: proposed}
+  - {ko: 템플러(즈), en: "the Templars", status: locked}
+  - {ko: 가드 / 로열가드 / 어스퀘이커, en: "Guard / Royal Guard / Earthquaker", status: proposed, note: "the three Templar ranks (t0159)"}
+  - {ko: 발탄족, en: "the Valtans", status: locked, note: "remake: Valtan"}
+  - {ko: 아미고 상단 / 아미고상단, en: "the Amigo Trading Company", status: locked}
+  - {ko: 그라나다 상단, en: "the Granada Company", status: proposed}
+  - {ko: 도둑길드, en: "the Thieves' Guild", status: locked}
+  - {ko: 저항군 / 반란군, en: "the Resistance (allies' word) / rebels (the Empire's word)", status: locked, note: "keep the point of view; capitalize the Resistance"}
+  - {ko: 아르시아 해방군, en: "Arcia's Liberation Army", status: proposed}
+  - {ko: 블랙나이트 부대, en: "the Black Knights", status: proposed}
+  - {ko: 제국마법사단, en: "the Imperial Mage Corps", status: proposed}
+  - {ko: 왕실 레인져, en: "the Royal Rangers", status: proposed}
+  - {ko: 데블족, en: "the Devil race", status: proposed}
+  - {ko: 머맨족, en: "merfolk", status: proposed, note: "the scenes and unit tags say merfolk (Boltzmann: \"of the merfolk\")"}
+  - {ko: 캘리퍼 / 캘리퍼족, en: "Kelifer / the Kelifers", status: locked, note: "the original's world map says \"kelifer\"; remake key Kelifer"}
+  - {ko: 라이카 / 라이카족, en: "Laika / the Laika", status: locked, note: "the original's world map labels the village \"liker\", which sounds like Laika"}
+
+places:
+  - {ko: 안타리아, en: Antaria, status: locked}
+  - {ko: 팬드래건 / 펜드래건 / 팬드래곤, en: Pendragon, status: locked}
+  - {ko: 게이시르, en: Geysir, status: proposed}
+  - {ko: 비프로스트, en: Bifrost, status: locked}
+  - {ko: 다갈, en: Dagal, status: locked}
+  - {ko: 아스타니아, en: Astania, status: locked, note: "remake official; the original's map label \"astynia\" is a typo"}
+  - {ko: 그리크시티, en: "Greek City", status: locked, note: "the original's map label"}
+  - {ko: 다린 / 다린마을, en: "Darin", status: locked}
+  - {ko: 바스라 / 바스라항, en: "Basra / Port Basra", status: locked}
+  - {ko: 브리드 / 브리드마을, en: "Brid", status: locked, note: "remake: Port Brid"}
+  - {ko: 와이번섬, en: "Wyvern Island", status: locked}
+  - {ko: 비온디나 강 / 이린강, en: "the Biondina / the Irin", status: proposed}
+  - {ko: 커티스, en: Curtis, status: locked}
+  - {ko: 서부 커티스 / 커티스 서부, en: "western Curtis", status: locked}
+  - {ko: 트리시스, en: Trisis, status: proposed}
+  - {ko: 사이럽스, en: Cyrups, status: proposed}
+  - {ko: 가라드, en: Garad, status: proposed}
+  - {ko: 카슈미르, en: Kashmir, status: locked, note: "the mercenary guild with branches in every town; Duran's 카슈미르 녀석들 = \"the Kashmir lot\""}
+  - {ko: 머메니안 / 머매니안, en: Mermanian, status: proposed}
+  - {ko: 썬더둠, en: Thunderdoom, status: proposed}
+  - {ko: 그라테스, en: Gratias, status: proposed}
+  - {ko: 폭풍도, en: "Storm Island", status: proposed}
+  - {ko: 봉인지, en: "the Sealed Land", status: proposed}
+  - {ko: 암흑성, en: "the Dark Castle", status: locked}
+  - {ko: 천공의 아성, en: "Heaven's Castle", status: locked}
+  - {ko: 아르케, en: Arche, status: proposed}
+  - {ko: 아르케인 / 아르케력, en: "Archeans / the Arche calendar", status: proposed}
+  - {ko: 블루시드 해적, en: "the Blue Seed pirates", status: proposed}
+  - {ko: 비정규 기사단, en: "the Irregular Knights", status: proposed, note: "GS's mercenaries, knighted by Draupnir (t0995)"}
+  - {ko: 기간테스 산맥, en: "the Gigantes Mountains", status: proposed}
+  - {ko: 비욘디나강, en: "the Biondina River", status: proposed, note: "Pendragon's defensive line (t0746)"}
+  - {ko: 북극지방, en: "the Arctic", status: proposed}
+  - {ko: 프레스산맥, en: "the Press Mountains", status: proposed}
+  - {ko: 게이시르평원, en: "the Geysir Plain", status: proposed}
+  - {ko: 독수리요새, en: "Eagle Fortress", status: proposed}
+  - {ko: 바란마을, en: "Baran Village", status: proposed}
+  - {ko: 클립스 / 클립스 마을, en: "Clips / Clips Village", status: locked, note: "the original's own world-map label is \"clips town\"; the remake says Clips Village"}
+  - {ko: 서부 클립스 지방 / 동부 클립스 지방, en: "the western / eastern Clips region", status: proposed}
+  - {ko: 노호트, en: Nohot, status: proposed}
+  - {ko: 페리스, en: Peris, status: proposed}
+  - {ko: 리오스 / 리오스항, en: "Rios / Port Rios", status: proposed, note: "remake: Port Rios"}
+  - {ko: 오스킬산맥 / 오스킬, en: "the Osckill Mountains / Osckill", status: locked, note: "the original's world-map label (\"mt. osckill\", \"osckill river\")"}
+  - {ko: 다카마항, en: "Port Dakama", status: locked, note: "remake official"}
+  - {ko: 흑호, en: "the Black Lake", status: proposed, note: "the lake around Geysir's main castle"}
+  - {ko: 용자의 무덤 / 용자의 벽, en: "the Tomb of the Brave / the Wall of the Brave", status: locked, note: "same place as 영웅의 무덤"}
+  - {ko: 크리사오르 (가문), en: "Chrysaor (the Chrysaor family, swordsmiths of Brid)", status: proposed}
+  - {ko: 부로바 (가문), en: "Burova (axe-makers of Port Basra)", status: proposed}
+  - {ko: 헬파이어 (활 메이커), en: "Hellfire (bowmaker of Peris)", status: proposed}
+  - {ko: 그라나다 (양판점), en: "Granada (the Cyrups emporium)", status: proposed}
+  - {ko: 영웅의 무덤, en: "the Tomb of the Brave", status: locked, note: "remake official"}
+  - {ko: 영웅의 벽, en: "the Wall of the Brave", status: locked}
+  - {ko: 서스카스, en: "Suscas", status: locked, note: "the original's world-map label"}
+  - {ko: 태양의 신전, en: "the Temple of the Sun", status: locked}
+  - {ko: 지하궁전, en: "the Underground Palace", status: proposed}
+  - {ko: 황가의 비역, en: "the Imperial Sanctum", status: proposed}
+  - {ko: 동쪽대륙, en: "the Eastern Continent", status: proposed}
+  - {ko: 대해, en: "the Great Sea", status: proposed}
+  - {ko: 흑교, en: "the Dark Bridge", status: locked}
+  - {ko: 북빙원 / 북극, en: "the Lost Ice Field / the Arctic", status: proposed}
+  - {ko: 알케오니아 호수, en: "Lake Alcheonia", status: proposed}
+  - {ko: 흑진주의 바다, en: "the Black Pearl Sea", status: proposed}
+  - {ko: 망자의 산, en: "the Mountain of the Dead", status: proposed}
+  - {ko: 빙룡성 / 얼음의 성 / 얼음성, en: "the Ice Castle", status: locked, note: "remake official"}
+  - {ko: 마탑 / 마도, en: "the Tower of Magic / Mystic Island", status: proposed}
+  - {ko: 수중도시, en: "the Underwater City", status: proposed}
+  - {ko: 8대 불가사의 / 7대 불가사의, en: "the Eight Wonders", status: locked, note: "the town chatter says 8 (remake: the 8 Wonders)"}
+
+gods_and_lore:
+  - {ko: 12주신 / 주신들, en: "the Twelve Gods / the High Gods", status: proposed}
+  - {ko: 13암흑신 / 13악신 / 암흑신, en: "the Thirteen Dark Gods / Dark God", status: proposed}
+  - {ko: 파괴신, en: "the Destroyer Gods (God of Destruction)", status: proposed}
+  - {ko: 파괴신상, en: "Destroyer Statue", status: proposed}
+  - {ko: 창조주 / 피조물, en: "Creators / creations", status: proposed}
+  - {ko: 그리마 / 궁극 그리마, en: "Grima / the Ultimate Grima", status: proposed}
+  - {ko: 정령, en: "spirit", status: locked}
+  - {ko: 에스겔력, en: "the Esgel Calendar (E.C.)", status: locked}
+  - {ko: 파라트, en: parath, status: locked}
+  - {ko: 에스프리, en: Esprit, status: proposed}
+  - {ko: 에다, en: EDDA, status: proposed}
+  - {ko: 요마병단, en: "the Demonic Corps", status: proposed}
+  - {ko: 주신교 / 암흑신교, en: "the Church of the Gods / the Church of the Dark Gods", status: proposed}
+
+machines_and_ships:
+  - {ko: 마장기, en: "Machina", status: proposed, note: "rank: 1급 = First-Class, 2급 = Second-Class"}
+  - {ko: 아수라, en: Asura, status: locked}
+  - {ko: 아스카론, en: Ascalon, status: locked}
+  - {ko: 엘 제나로, en: "El Genaro", status: proposed}
+  - {ko: 아론다이트, en: Arondight, status: locked}
+  - {ko: 가리우스, en: Garius, status: proposed}
+  - {ko: 아스모데우스, en: Asmodeus, status: locked}
+  - {ko: 비공정, en: "airship", status: locked}
+  - {ko: 비행정 / 전투 비행정, en: "flying craft / gunship", status: proposed}
+  - {ko: 모함, en: "mothership", status: proposed}
+  - {ko: 리베리아호 / 로드 오브 리베리아II, en: "the Liberia / the Lord of Liberia II", status: proposed, note: "13-2: the Liberia, lost in the last war; its successor is under construction"}
+  - {ko: 린 아마디오(호), en: "the Rin Amadeo", status: proposed}
+  - {ko: 켈베로스, en: "the Kerberos", status: proposed}
+  - {ko: 오딧세이, en: "the Odyssey", status: locked}
+  - {ko: 철갑선, en: "ironclad", status: locked}
+  - {ko: 에딜륨, en: "Edilium", status: proposed}
+
+items:
+  - {ko: 삼신기, en: "the Three Divine Artifacts", status: locked, note: "remake official"}
+  - {ko: 성검 스탐블링거, en: "the holy sword Stormbringer", status: locked, note: "remake official"}
+  - {ko: 패자의 왕관, en: "the Crown of the Overlord", status: locked, note: "覇者 conqueror, NOT 敗者 loser"}
+  - {ko: 영광의 홀, en: "the Scepter of Glory", status: locked, note: "홀 = scepter, not hall. The item list shows \"Glory Scepter\" (15-byte field). It blocks magic."}
+  - {ko: 바리사다, en: Balisada, status: proposed}
+  - {ko: 성검, en: "the Holy Sword", status: locked}
+  - {ko: 엑스칼리버, en: Excalibur, status: locked}
+  - {ko: 궁그닐, en: Gungnir, status: locked}
+  - {ko: 게이볼그, en: "the Gae Bulg", status: proposed}
+  - {ko: 태양석, en: Sunstone, status: proposed}
+  - {ko: 양피지, en: "the parchment", status: locked}
+  - {ko: 화염폭탄, en: firebomb, status: proposed}
+  - {ko: 해독초 / 약초, en: "antidote herb / herb", status: proposed}
+  - {ko: 바시슬라임, en: "Basi slime", status: locked, note: "the world map labels its cave \"dg. basi\""}
+  - {ko: 등갑, en: "rattan armor", status: locked, note: "oil-cured wooden armour, weak to fire (Three Kingdoms nod)"}
+  - {ko: 엘드, en: Eld, status: locked}
+
+moves_and_spells:
+  - {ko: 필살기, en: "special technique", status: proposed}
+  - {ko: 교아참, en: "Shark Fang Rip", status: locked, note: "Landam's move, used with Gungnir (which holds the power of the shark, 샤크의 힘)"}
+  - {ko: 풍아열공참, en: "Storm Fury Fang", status: locked}
+  - {ko: 화염인, en: "Blazing Blade", status: locked}
+  - {ko: 광룡탄, en: "Radiant Dragon Shot", status: locked}
+  - {ko: 부동명왕검, en: "Immovable Death Sword", status: locked}
+  - {ko: 비연참, en: "Severing Swallow", status: locked}
+  - {ko: 진공수라참, en: "Hollow Violence", status: locked}
+  - {ko: 명왕검 / 유성검 / 실피드 / 카오스 소드, en: "Death Sword / Meteor Sword / Sylphid / Chaos Sword", status: locked}
+  - {ko: 초필살(기), en: "ultimate technique", status: proposed}
+  - {ko: 블리자드 스탐 / 블리저드 스탐, en: "Blizzard Storm", status: locked, note: "Iolin's ultimate; remake official"}
+  - {ko: 화이어 필드, en: "Fire Field", status: locked}
+  - {ko: 화이어 블레이드, en: "Fire Blade", status: locked}
+  - {ko: 트리플 엘레멘탈 블래스트, en: "Triple Elemental Blast", status: locked}
+  - {ko: 지옥불 / 궁극의 지옥불, en: "Hellfire / Ultimate Hellfire", status: proposed}
+  - {ko: 마법봉인진, en: "Spell-Sealing Circle", status: proposed}
+  - {ko: 비검 설화난영참, en: "Secret Art: Snow Blossom Shadowbrand", status: proposed}
+  - {ko: 무신멸뢰옥, en: "Lightning Purgatory", status: proposed}
+  - {ko: 천지파열무, en: "World Breaker", status: proposed}
+  - {ko: 멸살지옥검, en: "Giga Death", status: proposed}
+  - {ko: 아수라파천무, en: "Asura Heaven Divide", status: proposed}
+  - {ko: 다크 아마게돈, en: "Dark Armageddon", status: locked}
+  - {ko: 살 / 반 / 연 / 혼 / 제 / 파 / 비 / 초 (battle ring 殺反連魂制破飛超), en: "\"Slay\" / \"Counter\" / \"Combo\" / \"Rush\" / \"Check\" / \"Burst\" / \"Flying Slash\" / \"Ultimate\"", status: proposed, note: "the battle ring shows them as hanja pictures; town tips t1737, t1739, t1745, t1755; 破 hits all around, 飛 throws a sword strike ahead, 超 = 초필살기 (remake: Ultimate Skill)"}
+  - {ko: 멸살성천무, en: "Celestial Eradicator", status: proposed}
+  - {ko: 흑영살진 / 월영살진 / 살진, en: "Black Shadow Death Array / Moonshadow Death Array / killing array", status: proposed}
+  - {ko: 턴언데드, en: "Turn Undead", status: locked}
+  - {ko: 배리어, en: "Barrier", status: locked}
+  - {ko: 연속마법, en: "chain magic", status: proposed}
+  - {ko: 극한의 무, en: "the ultimate mastery of arms", status: proposed}
+
+military:
+  - {ko: 본대, en: "main force", status: locked}
+  - {ko: 유격대 / 유격병, en: "raiders / Raider", status: locked}
+  - {ko: 별동대, en: "flying column", status: proposed}
+  - {ko: 매복, en: ambush, status: locked}
+  - {ko: 퇴로, en: "line of retreat / a way out", status: locked}
+  - {ko: 선봉, en: vanguard, status: locked}
+  - {ko: 수송대, en: convoy, status: locked}
+  - {ko: 기병 / 보병 / 창병 / 궁병 / 포병, en: "cavalry / infantry / spearmen / archers / artillery", status: locked}
+  - {ko: 비룡 / 비룡기사, en: "wyvern / wyvern knight", status: locked}
+  - {ko: 와이번 / 다크 와이번, en: "wyvern / Dark Wyvern", status: locked, note: "비룡 (mount) and 와이번 (monster) both become wyvern; context separates them"}
+  - {ko: 어쌔신 / 워리어 / 레인져 / 소서러 / 가드, en: "Assassin / Warrior / Ranger / Sorcerer / Guard", status: proposed, note: "unit classes; match the in-game class list"}
+  - {ko: 제국병 / 제국장교 / 암흑기사 / 암흑살수, en: "Soldier / Officer / DarkKnight / Assassin", status: locked, note: "unit name tags (10 characters), chapter 1"}
+  - {ko: 돌격기사 / 구축기사 / 중장보병 / 제국궁수 / 스나이퍼, en: "Cavalier / Enforcer / Infantry / Archer / Sniper", status: proposed, note: "unit name tags (10 characters), chapter 2"}
+  - {ko: 제국이글 / 제국헌터 / 암흑마법사 / 친위대, en: "Eagle / Hunter / DarkWizard / Guardsman", status: proposed, note: "unit name tags (10 characters), chapter 2; remake class Dark Wizard"}
+  - {ko: 퀵세이브 / AI공회전 / PLAYER PHASE, en: "quick save / AI idling / PLAYER PHASE", status: locked, note: "fourth-wall tutorials in 1-7 and 2-3"}
+
+recurring_phrases:
+  # The locked recurring lines are listed in style.md ("Recurring lines").
+  - {ko: "달은 져서 칼에 드리우고 / 암흑속 흑영은 천하를 멸한다", en: "The setting moon rests upon the blade; / from darkness, the Black Shadows bring the world to ruin.", status: locked}
+  - {ko: "성신의 이름을 이어받은 자들이여 / 세상을 비추는 무리가 되어 / 어둠을 꿰뚫는 화살이 될지어니 / 이는 악을 멸하는 은화살이라 불리우리라 (Silver Arrow creed, 15-3)", en: "Ye heirs of the holy name, be a light unto the world, an arrow to pierce the dark, / and ye shall be called the Silver Arrow, bane of evil!", status: locked}

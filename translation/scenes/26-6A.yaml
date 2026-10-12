@@ -1,0 +1,38 @@
+# 26-6A · New recruits. [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos). [106] Kashtar, [44] Boltzmann, [46] Urd, [47] Urdana, [63] Abigail, [108] Kiki, [112] Graham
+# Jr. (son of Graham).
+d000:
+  who: Kashtar
+  en: "Welcome back."
+d001:
+  who: Steiner
+  en: "How do our forces stand?"
+d002:
+  who: Kashtar
+  en: "On hearing of your return, many generals have already joined us or pledged to do so."
+d003:
+  who: Kashtar
+  en: "I hear Beradin's generals are already gathering at the Dark Castle."
+d004:
+  who: Steiner
+  en: "Many new faces."
+d005:
+  who: Boltzmann
+  en: "I'm Boltzmann, of the merfolk."
+d006:
+  who: Urd
+  en: "I'm Urd, a summoner."
+d007:
+  who: Urdana
+  en: "I'm Urdana, an assassin."
+d008:
+  who: Abigail
+  en: "I'm Abigail, a berserker from Curtis."
+d009:
+  who: Kiki
+  en: "I'm Kiki, formerly a dark mage."
+d010:
+  who: Graham Jr.
+  en: "I'm Graham Jr., son of Commander Graham. Beradin left my father to die in Pendragon."
+d011:
+  who: Graham Jr.
+  en: "I'll kill Beradin and avenge my father, no matter what."

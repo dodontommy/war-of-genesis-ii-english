@@ -1,0 +1,58 @@
+# 26-2 · Eagle Fortress: Agassi. [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos). [111] Hanzo, [109] Agassi (blunt, soldierly); [2:35] an Imperial soldier.
+obj:
+  who: objective
+  en: "Defeat Agassi"
+d000:
+  who: Steiner
+  en: "So this is Eagle Fortress."
+d001:
+  who: Hanzo
+  en: "Agassi is stationed here."
+d002:
+  who: Steiner
+  en: "Will he still want to follow me?"
+d003:
+  who: Hanzo
+  en: "Just show him your skill, and he'll follow without a word."
+d004:
+  who: Hanzo
+  en: "Save Kals, the Seven Champions all yearn for the glory they knew under Your Highness."
+d005:
+  who: Hanzo
+  en: "Beradin has brought them nothing but humiliation."
+d006:
+  who: Hanzo
+  en: "Agassi, too, has been stuck at this frontier fortress for three years now."
+d007:
+  who: Steiner
+  en: "Shall we go in, then?"
+d008:
+  who: Imperial
+  en: "A strange wyvern knight is attacking our troops!"
+d009:
+  who: Agassi
+  en: "What?"
+d010:
+  who: Agassi
+  en: "Whoever he is, he's as cocky as the Black Prince!"
+d011:
+  who: Agassi
+  en: "Teach him a lesson!"
+d012:
+  who: Agassi
+  en: "Ugh……"
+d013:
+  who: Steiner
+  en: "It's been a long time… Agassi!"
+d014:
+  who: Agassi
+  en: "Impossible! Your Highness?!"
+d015:
+  who: Steiner
+  en: "It is."
+d016:
+  who: Steiner
+  en: "Will you follow me once more?"
+d017:
+  who: Agassi
+  en: "I've been waiting… all this time at this frontier fortress, for the day you'd return…!"

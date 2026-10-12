@@ -1,0 +1,47 @@
+# 18-1 · Holding a fortress; the guilt-ridden knight Sieg; Draupnir recalls Rashid and GS. Speakers (global IDs):
+# [14] Sieg, [2] Rashid, [18] GS.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Sieg
+  en: "Use the fortress to our advantage. Lure the enemy in and destroy them!"
+d001:
+  who: Rashid
+  en: "Thank you so much for coming, Sieg."
+d002:
+  who: Sieg
+  en: "Not at all, Your Highness. Since our defeat in the last war, I've drifted as a Kashmir mercenary."
+d003:
+  who: Sieg
+  en: "To be taken in like this is an honor in itself."
+d004:
+  who: Rashid
+  en: "That wasn't your fault, Sieg."
+d005:
+  who: Sieg
+  en: "But we knights bear much of the blame for failing to serve the late king as we should have."
+d006:
+  who: Sieg
+  en: "And this time, too, I came too late, and even Princess Iolin……"
+d007:
+  who: GS
+  en: "Here it comes. The enemy's attack has begun."
+d008:
+  who: GS
+  en: "We'll talk later. Everyone, prepare for battle."
+d009:
+  who: Sieg
+  en: "A messenger has arrived from Lord Draupnir of Dagal."
+d010:
+  who: Sieg
+  en: "He asks that the fortress be left to Siren, and that Prince Rashid and GS return to Dagal at once."
+d011:
+  who: Rashid
+  en: "What could it be?"
+d012:
+  who: GS
+  en: "The mage who defected from the Empire seems to have brought some kind of information."
+d013:
+  who: GS
+  en: "After this victory, the Empire shouldn't attack again for a while. Let's hurry to Dagal."

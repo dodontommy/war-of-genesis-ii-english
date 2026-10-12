@@ -1,0 +1,124 @@
+# 1-8 · Deeper in the cave: the legend of Ascalon, then an abandoned Imperial camp.
+obj:
+  who: objective
+  en: "Search the cave using GS"
+d000:
+  who: GS
+  en: "So what kind of Machina is this Ascalon, exactly?"
+d001:
+  who: Sara
+  en: "Ascalon was the Machina of Lord Eisen Willow, the first Grand Duke of Bifrost."
+d002:
+  who: Sara
+  en: "He led Bifrost's people, long wanderers in exile, to this land and settled them here."
+d003:
+  who: Sara
+  en: "But the neighboring Empire never stopped invading, and each time, Lord Willow took up Ascalon"
+d004:
+  who: Sara
+  en: "and drove them back."
+d005:
+  who: Sara
+  en: "Beaten by him time after time, the Imperial army decided he could never be defeated"
+d006:
+  who: Sara
+  en: "by honest means. So they laid a vile trap."
+d007:
+  who: Sara
+  en: "They took his only daughter hostage and lured him into a valley packed with powder…"
+d008:
+  who: Sara
+  en: "…then blew the whole valley apart."
+d009:
+  who: Strider
+  en: "I'll tell the rest."
+d010:
+  who: Strider
+  en: "The blast buried Lord Willow in the valley, and the Empire had what it wanted."
+d011:
+  who: Strider
+  en: "But the Empire's treachery turned all of Bifrost against it,"
+d012:
+  who: Strider
+  en: "and united the whole nation as one."
+d013:
+  who: Strider
+  en: "Since then, whenever the Empire or others invade, a Machina thought to be Ascalon appears"
+d014:
+  who: Strider
+  en: "to come to Bifrost's aid. Or so the legend goes."
+d015:
+  who: GS
+  en: "Hard to believe."
+d016:
+  who: Sara
+  en: "Still, to the people of Bifrost, Ascalon is something close to a god."
+d017:
+  who: GS
+  en: "I'll search deeper into the cave."
+d018:
+  who: Strider
+  en: "Do that. If anyone can turn something up, it's you."
+d019:
+  who: anyone
+  en: "Let's get out the way we came in."
+d020:
+  who: Sara
+  en: "This place…"
+d021:
+  who: Strider
+  en: "Looks like a lot of people were here until recently."
+d022:
+  who: GS
+  en: "And there are Machina tracks all over the place."
+d023:
+  who: Sara
+  en: "Wait… These tracks look familiar. They're certainly not Ascalon's."
+d024:
+  who: GS
+  en: "…The Imperial army."
+d025:
+  who: Strider
+  en: "What?"
+d026:
+  who: GS
+  en: "Imperial troops were camped here."
+d027:
+  who: GS
+  en: "Look. These are military tent marks, and several have the exact same pattern."
+d028:
+  who: GS
+  en: "This firewood, too, was soaked in oil for a long time. As you know, in Bifrost"
+d029:
+  who: GS
+  en: "we don't use oil-soaked wood. Only Geysir and Trisis do that."
+d030:
+  who: GS
+  en: "In other words, the Empire."
+d031:
+  who: Strider
+  en: "Then these Machina tracks… Surely not?"
+d032:
+  who: Sara
+  en: "That's right. An Asura, Geysir's Second-Class Machina. I'm certain of it."
+d033:
+  who: Strider
+  en: "Good grief. Imperial troops, and a Second-Class Machina besides…"
+d034:
+  who: Strider
+  en: "This has gotten complicated."
+d035:
+  who: Strider
+  en: "This is a matter of state. Let's gather the evidence and report to the Grand Duke."
+d036:
+  who: anyone
+  en: "Let's get out of here."
+d037:
+  who: anyone
+  en: "No need to go any deeper."
+d038:
+  who: anyone
+  en: "Weapons scattered all over."
+d039:
+  who: anyone
+  en: "Looks like they left in a hurry…"

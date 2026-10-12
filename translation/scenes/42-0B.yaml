@@ -1,0 +1,116 @@
+# 42-0B · Kashtar duels Kals, his old teacher; Diablo; the Odyssey rises. Speakers (global IDs): [100] Kals, [106] Kashtar,
+# [102] Diablo, [18] Steiner, [2] Rashid, [1] Iolin. d017/d018 are World Breaker; d026 is Dark Armageddon (shouted).
+obj:
+  who: objective
+  en: "Destroy Beradin's Imperial army"
+d000:
+  who: Kals
+  en: "Your Highness……"
+d001:
+  who: Kashtar
+  en: "Silence, Kals!"
+d002:
+  who: Kashtar
+  en: "You're not fit even to speak His Highness's name!"
+d003:
+  who: Kals
+  en: "…So that's what you think, after all."
+d004:
+  who: Kals
+  en: "Treat me however you like. It doesn't change the fact that you shall not pass."
+d005:
+  who: Kals
+  en: "Forgive me, but even Your Highness must defeat me before reaching Lord Beradin."
+d006:
+  who: Kashtar
+  en: "I said silence! His Highness need not draw his sword for the likes of you."
+d007:
+  who: Kashtar
+  en: "I'm enough for you. I'll take you on!"
+d008:
+  who: Kals
+  en: "Very well. I accept."
+d009:
+  who: Kashtar
+  en: "Filthy wretch…! I'm ashamed you were ever my teacher."
+d010:
+  who: Kashtar
+  en: "Why do you serve that devil?"
+d011:
+  who: Kashtar
+  en: "Were you promised salvation?"
+d012:
+  who: Kals
+  en: "This has nothing to do with salvation."
+d013:
+  who: Kals
+  en: "Heh… You will never understand me."
+d014:
+  who: Kals
+  en: "And…"
+d015:
+  who: Kals
+  en: "You talk too much in a fight!"
+d016:
+  who: Kashtar
+  en: "Ah, it can't be…!"
+d017:
+  who: Kals
+  en: "WORLD……!"
+d018:
+  who: Kashtar
+  en: "World Breaker…! I won't let you!"
+d019:
+  who: Kals
+  en: "Ngh!!"
+d020:
+  who: Kals
+  en: "You've grown strong… Kashtar…"
+d021:
+  who: Kashtar
+  en: "Hardly… I simply can't lose to you, of all people, so I'm fighting with all I have…!"
+d022:
+  who: Diablo
+  en: "Kals, what are you doing, playing with a boy!"
+d023:
+  who: Diablo
+  en: "You can't even beat your own pupil, and he's no Black Prince!"
+d024:
+  who: Diablo
+  en: "Kals, you're pathetic!"
+d025:
+  who: Diablo
+  en: "If that's the best you can do, I'll have to show you my power!"
+d026:
+  who: Diablo
+  en: "DARK… ARMAGEDDON!"
+d027:
+  who: Steiner
+  en: "There's no time! We've beaten them all, but it's taken far too long!"
+d028:
+  who: Rashid
+  en: "Ah, is that the Odyssey?!"
+d029:
+  who: Iolin
+  en: "Are we too late?"
+d030:
+  who: Steiner
+  en: "No, there's still a chance. Pendragon's Liberia can follow them to that height!"
+d031:
+  who: Rashid
+  en: "But the Liberia's arms are no match for Heaven's Castle."
+d032:
+  who: Steiner
+  en: "What are you saying? Do you think we have a choice?"
+d033:
+  who: Steiner
+  en: "All our fates hang on this battle."
+d034:
+  who: Steiner
+  en: "The gods no longer guard our fate."
+d035:
+  who: Steiner
+  en: "The time has come to defend our own fate, with our lives."
+d036:
+  who: Steiner
+  en: "Now, everyone, to the Liberia!"

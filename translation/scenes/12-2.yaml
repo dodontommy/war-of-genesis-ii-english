@@ -1,0 +1,38 @@
+# 12-2 · Lawless Curtis: bandits waylay two hunters; a black-clad swordsman (Crow) steps in.
+# Speakers: [1:1], [1:2] hunters; [3:24] the bandit boss; [48] Crow (unnamed here).
+d000:
+  who: hunter
+  en: "Came up empty again today."
+d001:
+  who: hunter
+  en: "Hunting isn't what it used to be."
+d002:
+  who: hunter
+  en: "Can't be helped. Let's head home before it gets any later."
+d003:
+  who: bandit boss
+  en: "Bwahaha! Everybody, hand over your valuables!"
+d004:
+  who: hunter
+  en: "We're in trouble! Bandits!"
+d005:
+  who: hunter
+  en: "Quick, let's get out of here!"
+d006:
+  who: bandit boss
+  en: "Hahaha! Running won't help you!"
+d007:
+  who: Crow
+  en: "Hmm……"
+d008:
+  who: hunter
+  en: "Ah! Over here too?"
+d009:
+  who: Crow
+  en: "People being chased by bandits?"
+d010:
+  who: bandit boss
+  en: "Who the hell are you!"
+d011:
+  who: Crow
+  en: "You're no better than the Imperials!"

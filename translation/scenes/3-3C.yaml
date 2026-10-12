@@ -1,0 +1,55 @@
+# 3-3C · Locarno drives GS off (see 4-3C).
+d000:
+  who: Locarno
+  en: "Heh, mere slimes… We can just stomp them flat on the way through…"
+d001:
+  who: GS
+  en: "No, be careful. The slimes here are nothing to laugh at."
+d002:
+  who: GS
+  en: "Most are ordinary slimes, but one kind lives only in certain caves."
+d003:
+  who: GS
+  en: "They're called Basi slimes, and they're extremely dangerous."
+d004:
+  who: Locarno
+  en: "Heh heh heh… A grown man calling slimes dangerous? That's a first."
+d005:
+  who: Duran
+  en: "Basi slimes… I've never heard of such a kind."
+d006:
+  who: Duran
+  en: "Even if those slimes are dangerous, what can creatures that slow do?"
+d007:
+  who: Duran
+  en: "We'll be fine if we hurry through."
+d008:
+  who: GS
+  en: "But Basi slimes…"
+d009:
+  who: Locarno
+  en: "Shaking and going \"slimes, slimes\"… Rangers really are hopeless."
+d010:
+  who: Locarno
+  en: "Get lost, you cowardly rangers! You're as useless as I thought."
+d011:
+  who: GS
+  en: "Locarno!"
+d012:
+  who: Locarno
+  en: "What, first you were going \"slimes, slimes\" out of fright. Now I frighten you too?"
+d013:
+  who: Locarno
+  en: "Is that why you're calling my name?"
+d014:
+  who: GS
+  en: "If that's what you think…"
+d015:
+  who: anyone
+  en: "Let's go back to the last cave."
+d016:
+  who: anyone
+  en: "Let's go in here."
+d017:
+  who: anyone
+  en: "Let's go in this way."

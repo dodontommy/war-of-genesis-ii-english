@@ -1,0 +1,211 @@
+# 3-7C · Rashid and the ice dragon (the dragon speaks in captions; see 4-7B).
+c000:
+  who: ice dragon
+  en: "Grrrooooh……"
+d000:
+  who: Rashid
+  en: "Ah! The ice dragon!"
+d001:
+  who: Rashid
+  en: "It's not dead, is it? It can't be…"
+c001:
+  who: ice dragon
+  en: "Hrr… Krrh…"
+d002:
+  who: Rashid
+  en: "Its breathing is ragged. Where is it hurt?"
+c002:
+  who: ice dragon
+  en: "Who are you…?\nChild of man……"
+d003:
+  who: Rashid
+  en: "Whoa! You scared me!"
+d004:
+  who: Rashid
+  en: "You can speak our language!"
+c003:
+  who: ice dragon
+  en: "Hrrr……"
+d005:
+  who: Rashid
+  en: "Where does it hurt?"
+c004:
+  who: ice dragon
+  en: "Heh heh……\nAre you not afraid of me,\nchild of man……?"
+d006:
+  who: Rashid
+  en: "No… I came here because I wanted to see you, Mister Ice Dragon!"
+c005:
+  who: ice dragon
+  en: "\"Mister Ice Dragon\"?\nHeh heh heh……"
+d007:
+  who: Rashid
+  en: "Ah! Your wounds…"
+c006:
+  who: ice dragon
+  en: "So……\nmust I, an immortal,\ndie at last?"
+d008:
+  who: Rashid
+  en: "No! We only just became friends! You can't die!"
+c007:
+  who: ice dragon
+  en: "Hrr… A friend……?"
+c008:
+  who: ice dragon
+  en: "Then shall this child become\nthe first and last friend\nof Xaviere, who has lived\nfor thousands of years?"
+c009:
+  who: ice dragon
+  en: "Hrr… This light……"
+d009:
+  who: Rashid
+  en: "Wh-what is this?"
+c010:
+  who: ice dragon
+  en: "Hrrr… Slowly, but surely,\nmy wounds are healing."
+d010:
+  who: Rashid
+  en: "I can use… magic like this?"
+c011:
+  who: ice dragon
+  en: "Grrooh……\nDo you care for me so much?"
+d011:
+  who: Rashid
+  en: "But just worrying about you doesn't make magic happen…"
+c012:
+  who: ice dragon
+  en: "A pure heart,\nand a sincere prayer……"
+c013:
+  who: ice dragon
+  en: "That is the source\nof healing magic."
+d012:
+  who: Rashid
+  en: "So are your wounds all healed now?"
+c014:
+  who: ice dragon
+  en: "Not yet.\nBut the worst has passed."
+d013:
+  who: Rashid
+  en: "Thank goodness!"
+c015:
+  who: ice dragon
+  en: "I have never received such help\nfrom anyone but the gods\nwho made me……"
+c016:
+  who: ice dragon
+  en: "I would repay you somehow……"
+d014:
+  who: Rashid
+  en: "No, no. I didn't do it to get something back…"
+d015:
+  who: Rashid
+  en: "Besides, we just became friends!"
+c017:
+  who: ice dragon
+  en: "Heh……\nAnd what is your name?"
+d016:
+  who: Rashid
+  en: "I'm Rashid."
+c018:
+  who: ice dragon
+  en: "Rashid……"
+c019:
+  who: ice dragon
+  en: "A good name……"
+c020:
+  who: ice dragon
+  en: "Very well. From now on,\nyour spirit and mine\nshall be linked."
+d017:
+  who: Rashid
+  en: "Huh? Our spirits… linked?"
+c021:
+  who: ice dragon
+  en: "Not yet. But one day,\nwhen you go beyond\nyour own limits……"
+c022:
+  who: ice dragon
+  en: "you and I will share one mind,\nacross time and space."
+d018:
+  who: Rashid
+  en: "And then what happens?"
+c023:
+  who: ice dragon
+  en: "Heh……\nYou will know when the time comes."
+d019:
+  who: Rashid
+  en: "But how did you get hurt so badly, Mister Ice Dragon?"
+c024:
+  who: ice dragon
+  en: "It was a man called Beradin!"
+d020:
+  who: Rashid
+  en: "Beradin? The Empire's Chancellor!"
+c025:
+  who: ice dragon
+  en: "You know him?"
+c026:
+  who: ice dragon
+  en: "He wounded me and stole\nthe Destroyer Statue I had guarded\nfor thousands of years."
+c027:
+  who: ice dragon
+  en: "Now, it seems the time has come."
+c028:
+  who: ice dragon
+  en: "The ones who came looking for you\nare close by."
+d021:
+  who: Rashid
+  en: "Will we meet again?"
+c029:
+  who: ice dragon
+  en: "If fate guides us……"
+d022:
+  who: Rashid
+  en: "Ah! Sis! GS!"
+d023:
+  who: Iolin
+  en: "Rashid! You're safe…"
+d024:
+  who: GS
+  en: "Ah…! You're safe!"
+d025:
+  who: GS
+  en: "Thank goodness."
+d026:
+  who: Rashid
+  en: "Sorry I worried you…"
+d027:
+  who: Iolin
+  en: "Rashid! If you mean to keep acting like this, then stay here for good!"
+d028:
+  who: Rashid
+  en: "Sis…"
+d029:
+  who: Iolin
+  en: "Your fate is not yours alone. Countless people have placed their hopes in you."
+d030:
+  who: Iolin
+  en: "If you do as you please, countless people will suffer because of you."
+d031:
+  who: Iolin
+  en: "If it comes to that, you'd do better to stay here and live an ordinary life!"
+d032:
+  who: GS
+  en: "Your Highness, forgive me for interrupting, but I see it a little differently."
+d033:
+  who: GS
+  en: "Maybe it's the ranger in me, but I'd rather not see a prince raised like a doll."
+d034:
+  who: GS
+  en: "A prince with grit and a frontier spirit is the one who'll grow into a king for his people."
+d035:
+  who: GS
+  en: "That's what I believe."
+d036:
+  who: Iolin
+  en: "Sigh… Very well. For GS's sake, I'll forgive you this time."
+d037:
+  who: Rashid
+  en: "Sis!"
+d038:
+  who: Iolin
+  en: "By the way, what became of Locarno?"
+d039:
+  who: GS
+  en: "If we haven't found him all the way down here…"

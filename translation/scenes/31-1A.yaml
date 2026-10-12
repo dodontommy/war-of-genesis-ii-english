@@ -1,0 +1,56 @@
+# 31-1A · Sara's last stand; she thinks she knows him. Dramatic irony (hazards.md): deadpan ("This GS must look like
+# me."). [18] is Steiner, the Black Prince. [119] Sara, [111] Hanzo.
+obj:
+  who: objective
+  en: "Defeat Sara's Valkyries"
+d000:
+  who: Sara
+  en: "Thank you for following an unworthy captain all this time… my Valkyries!"
+d001:
+  who: Sara
+  en: "Everyone, follow me, and let us defend our nation's honor!"
+d002:
+  who: Hanzo
+  en: "Those are Valkyries."
+d003:
+  who: Steiner
+  en: "That swordswoman?"
+d004:
+  who: Hanzo
+  en: "That is Sara, Bifrost's famous swordswoman."
+d005:
+  who: Steiner
+  en: "Then shall I face her myself?"
+d006:
+  who: Sara
+  en: "What? Are you GS?"
+d007:
+  who: Steiner
+  en: "Heh. A strange woman, claiming to know me."
+d008:
+  who: Steiner
+  en: "I am Steiner of the Empire."
+d009:
+  who: Sara
+  en: "That can't be… Now that I look, you do resemble him, but……"
+d010:
+  who: Steiner
+  en: "This GS must look like me."
+d011:
+  who: Steiner
+  en: "How amusing. Shall we cross swords?"
+d012:
+  who: Steiner
+  en: "Quite skilled, for women."
+d013:
+  who: Sara
+  en: "You must be……"
+d014:
+  who: Steiner
+  en: "You keep saying strange things."
+d015:
+  who: Hanzo
+  en: "What shall we do with this woman?"
+d016:
+  who: Steiner
+  en: "Lock her in Bifrost's prison for now!"

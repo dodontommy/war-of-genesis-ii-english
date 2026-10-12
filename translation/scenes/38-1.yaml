@@ -1,0 +1,143 @@
+# 38-1 · Steiner alone at sea; Crow challenges him. d035 and d036 are alternate outcomes; d045 is Crow's last word
+# (bible: "Ra… shid…"). Speakers (global IDs): [111] Hanzo, [18] Steiner, [48] Crow.
+c000:
+  who: caption
+  en: "\n\n\n<< The Mermanian Ocean >>"
+d000:
+  who: Hanzo
+  en: "What are you thinking about?"
+d001:
+  who: Steiner
+  en: "Did you know eight years passed between the airship's fall and my coming to my senses?"
+d002:
+  who: Hanzo
+  en: "I see."
+d003:
+  who: Steiner
+  en: "Whenever I have time, I try to remember, but I simply cannot recall those missing years."
+d004:
+  who: Steiner
+  en: "I have a life now, so I tell myself to forget it……"
+d005:
+  who: Steiner
+  en: "Yet the afterimage of those lost memories won't fade."
+d006:
+  who: Hanzo
+  en: "Do you think your lost past is connected to a man named GS?"
+d007:
+  who: Steiner
+  en: "One thing is certain: when my memory returned, I was dressed as a ranger."
+d008:
+  who: Steiner
+  en: "I also wiped out men I took for assassins sent by Beradin……"
+d009:
+  who: Steiner
+  en: "So…… I'll put my thoughts in order before I come back."
+d010:
+  who: Steiner
+  en: "You go on to the main camp ahead of me."
+d011:
+  who: Hanzo
+  en: "Will you be all right?"
+d012:
+  who: Steiner
+  en: "Heh. Are you worried about me?"
+d013:
+  who: Hanzo
+  en: "Hardly."
+d014:
+  who: Hanzo
+  en: "Then I'll go back first and prepare the assault on Thunderdoom Fortress."
+d015:
+  who: Steiner
+  en: "Hmm……"
+d016:
+  who: Crow
+  en: "It's been a long time, Black Prince."
+d017:
+  who: Steiner
+  en: "Who are you?"
+d018:
+  who: Crow
+  en: "A man you once defeated."
+d019:
+  who: Steiner
+  en: "How did you recognize me?"
+d020:
+  who: Crow
+  en: "Whatever guise you wear, I could never forget the swordsmanship that robbed me of my life."
+d021:
+  who: Steiner
+  en: "You were at the tournament."
+d022:
+  who: Crow
+  en: "I was."
+d023:
+  who: Steiner
+  en: "I know who you are, too."
+d024:
+  who: Steiner
+  en: "Aren't you the prince of Pendragon I faced at Gratias?"
+d025:
+  who: Crow
+  en: "Heh… Surprising that you remember."
+d026:
+  who: Steiner
+  en: "It was one of the three hardest fights of my life."
+d027:
+  who: Crow
+  en: "Since that day, I've honed my blade for this day alone."
+d028:
+  who: Steiner
+  en: "Unbelievable. Another nation's affairs are no concern of mine."
+d029:
+  who: Steiner
+  en: "But your country must have been left in ruins because of you……"
+d030:
+  who: Steiner
+  en: "You left your country to your sister and a child, and did nothing but train with the sword?"
+d031:
+  who: Crow
+  en: "My past, present and future no longer exist."
+d032:
+  who: Crow
+  en: "All that remains is the sword! And my fight with you!"
+d033:
+  who: Steiner
+  en: "Foolish prince… No, merely a swordsman now?"
+d034:
+  who: Steiner
+  en: "Very well. I'll face you. Come!"
+d035:
+  who: Crow
+  en: "Now… is my revenge complete? And yet……"
+d036:
+  who: Crow
+  en: "Heh… Have I lost again…?"
+d037:
+  who: Crow
+  en: "Formidable… as I thought… You've truly grasped the ultimate mastery of arms…"
+d038:
+  who: Crow
+  en: "But you won't leave here alive either."
+d039:
+  who: Steiner
+  en: "What do you mean?"
+d040:
+  who: Crow
+  en: "My true special technique… the last sword, paid for with my life!"
+d041:
+  who: Crow
+  en: "Nnnngh…"
+d042:
+  who: Crow
+  en: "Ooooh!!!!"
+d043:
+  who: Crow
+  en: "Raaaaaaaah!!!"
+d044:
+  who: Crow
+  en: "Now… it's truly… over…"
+d045:
+  who: Crow
+  en: "Ra… shid……"

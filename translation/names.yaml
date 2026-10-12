@@ -1,0 +1,362 @@
+# Korean name (spaces removed) -> English. Used for scene unit names and party portrait tags (max 10
+# characters, centred), the character roster, town NPC labels, and town speaker rows (max 19).
+# Unit-type names follow the 2023 remake's English where it fits the 10-character tag.
+
+# Party and named characters
+G.스케빈져: GS
+G/스케빈져: GS
+스트라이더: Strider
+스트라이터: Strider        # typo in the original's town data
+사라: Sara
+마크: Mark
+하밀: Hamill
+라그넘: Ragnum
+모젤공왕: Grand Duke Mozel   # town speaker row only (19-char field)
+
+# Unit types and walk-ons (chapter 1)
+레인져: Ranger
+제국병: Soldier
+제국장교: Officer
+제국군: Imperials
+암흑기사: DarkKnight
+암흑살수: Assassin
+마을청년: Youth
+마을처녀: Maiden
+박쥐: Bat
+발키리: Valkyrie
+리젤: Liesel
+고블린: Goblin
+고블린로드: GoblinLord
+경비병: Guard
+
+# Chapter 2: Iolin's band (Pendragon Holy Knights), the Seven Champions, Imperial unit types
+이올린: Iolin
+라시드: Rashid
+듀란: Duran
+로카르노: Locarno
+미카엘: Michael
+캐빈: Kevin
+죠엘: Joel
+신디: Cindy
+뮐러: Muller              # Müller; the font is ASCII
+번스타인: Bernstein
+카슈타르: Kashtar
+돌격기사: Cavalier
+구축기사: Enforcer
+중장보병: Infantry
+제국궁수: Archer
+스나이퍼: Sniper
+제국이글: Eagle
+제국헌터: Hunter
+암흑마법사: DarkWizard
+친위대: Guardsman
+마을아낙: Matron           # Clips Village NPC label
+사냥꾼: Hunter
+
+# Chapters 3-4 (Northern Lights): Raymond, the Arctic tribes, monsters (remake names where they exist)
+레이몬드: Raymond
+캘리퍼: Kelifer
+등갑병: Rattanclad         # Kelifer warrior in rattan armor
+라이카족: Laika             # Laika village NPC label
+마을노인: Elder             # village NPC label
+오크: Orc
+슬라임: Slime
+바시슬라임: Basi Slime
+킹슬라임: King Slime
+스켈톤: Skeleton
+용아병: Spartoi
+냉혈박쥐: Ice Bat
+흡혈박쥐: Blood Bat
+마리드: Marid
+아이스골렘: Ice Golem
+
+# Chapter 5 (Dragon Slayer): the Imperial side, the pyramid's guardians
+칼스: Kals
+카심: Kasim
+베라딘: Beradin
+한조: Hanzo
+마에트로: Maetro
+아즈님: Aznim
+그라미: Grami
+어쌔신: Assassin
+지니: Jinn
+썬더골렘: Bolt Golem        # remake "Thunder Golem" is over the 10-character tag
+전갈: Scorpion
+사라만다: Salamander
+
+# Chapter 6 (Temple of the Sun): Dagal, Astania, the temple
+랜담: Landam
+하이젠버그: Heisenberg
+에리히: Erich
+D.푸니르: Draupnir          # how the town event files and roster write Draupnir
+유격병: Raider
+워락: Warlock
+제국머맨: Merfolk
+민간인: Civilian
+고렘: Golem
+안내인: Guide
+네크로맨서: Necro           # remake's name; "Necromancer" is over the 10-character tag
+화이어골렘: Fire Golem
+리치: Lich
+# Town NPC labels (Dagal, Greek City, Darin)
+마을주민: Villager
+마을꼬마: Child
+꼬마: Child
+용병기사: Merc Knight
+용병: Mercenary
+다갈병사: Dagal Soldier
+수녀: Nun
+상인: Merchant
+랜서: Lancer
+선장: Captain
+마을사내: Townsman
+파수병: Sentry
+마을노파: Old Woman
+
+# Chapter 7 (Champions of Curtis)
+아르시아: Arcia
+알시아: Arcia          # 278.EVE spells it this way
+아리아나: Ariana
+아리아나jr: Ariana Jr.
+그레이프: Grape            # Ariana's pupil
+릭: Rick                   # Ariana's pupil
+저항군: Resistance
+제국워리어: Warrior
+성문: Gate
+
+# Town NPC labels (CSTLDATA/*.TWN), all towns
+마을사람: Villager
+주민: Villager
+노인: Old Man
+마을소년: Boy
+기사: Knight
+노기사: Old Knight
+방랑기사: Wandering Knight
+제국기사: Imperial Knight
+병사: Soldier
+가드: Guard
+호위병: Escort
+제국호위병: Imperial Guard
+창기병: Lancer
+검사: Swordsman
+여검사: Swordswoman
+워리어: Warrior
+전사: Fighter
+궁수: Archer
+마법사: Mage
+성직자: Cleric
+기도사: Preacher
+수도승: Monk
+교주: Cult Leader
+상점주인: Shopkeeper
+여관주인: Innkeeper
+대장장이: Blacksmith
+마스터: Master
+급사: Server
+집사: Butler
+청소부: Cleaner
+모험가: Adventurer
+탐험가: Explorer
+여행가: Traveler
+뱃사람: Sailor
+세일러: Sailor
+거지: Beggar
+전술가: Tactician
+제네럴: General
+페넬로부인: Mrs. Penelo
+마리: Mari
+데니아: Denia
+마니: Mani
+미니: Mini
+라미온: Ramion
+
+# Chapter 8 (The Lady Thief of Cyrups)
+로빈: Robin
+크로우: Crow
+기쉬네: Gishne
+지휘관: Commander
+
+# Chapters 9-10 (One-Eyed Mercenary / Silver Arrow)
+에리카: Erika
+마르샤: Marsha
+루델: Ludel
+가파니: Gapani
+베놈: Venom
+주다스: Judas
+카메오: Cameo
+그리엄: Graham
+로벨: Robel
+반다이크: Van Dyke
+사이브리드: Cybrid
+사이렌: Siren
+사드: Sad
+샘프라스: Sampras
+로열가드: RoyalGuard
+졸병: Footman
+솔져: Soldier
+마법사단: Mage Corps
+감옥벽: Cell Wall
+성벽: Wall
+다크위자드: DarkWizard
+다이커스: Dykers
+
+# Chapter 12 (From Curtis to Bifrost). 둥가/파이크/하오 are ally slots the game fills from the roster.
+사냥꾼A: Hunter A
+사냥꾼B: Hunter B
+산적: Bandit
+산적두목: BanditBoss
+낭천: Nangcheon
+메이: May
+닌: Nin
+디아블로: Diablo
+생기르: Sengir
+굴: Ghoul
+좀비: Zombie
+다크골렘: Dark Golem
+둥가: Dunga
+파이크: Pike
+하오: Hao
+
+# Chapter 13 (The Crown of the Overlord). Army-battle troop types follow Duran's tutorial (13-1A).
+제국기병: Cavalry
+제국경보병: Infantry
+제국포병: Artillery
+제국궁병: Archers
+제국창병: Spearmen
+제국수병: Marine
+일지매: Iljimae
+이루스: Irus
+쿤: Kun
+어스퀘이크: Earthquake
+어스퀘이커: Earthquake
+위자드: Wizard
+대포: Cannon
+패러딘: Paladin
+시스터: Sister
+군중: Crowd
+
+# Chapter 15 (Desert Wind)
+사막병: Trisian
+에크만: Eckman
+알카마: Alkama
+엔데: Ende
+엔닐: Ennil
+사막전갈: Scorpion
+
+# Chapter 17 (Charting a Sea Route)
+슈리: Shuri
+마하: Maha
+카자: Kaja
+로이드: Lloyd
+마하라자: Maharaja
+바자: Baja
+알시온: Alcion
+라르고: Largo
+모리타: Morita
+페넬로: Penelo
+
+# Chapter 18 (The Search for the Holy Sword)
+지크: Sieg
+클라리스: Clarice
+D.블레이드: D. Blade
+
+# Chapters 19-20 (the sea voyage)
+듀란트: Durant
+테름: Therm
+해적두목: PirateBoss
+해적: Pirate
+폴라크라켄: Kraken
+클로토: Clotho
+아슈람: Ashram
+화룡: FireDragon
+철산고: Cheolsango
+백옥당: B. Okdang          # tag limit 10; dialogue says "Baek Okdang"
+하피: Harpy
+무당: Shaman
+머맨: Merfolk
+
+# Chapter 23 (Heroes' War)
+로얄어쌔신: R.Assassin
+제노사이더: Genocider
+오거: Ogre
+블랙나이트: B.Knight
+소환사: Summoner
+팔타밀라: Paltamila
+데니스: Dennis
+
+# Chapter 24
+스타이너: Steiner
+
+# Chapter 25
+블러드오크: Blood Orc
+수퍼고블린: Hobgoblin
+오거로드: OgreLord
+오크로드: OrcLord
+
+# Chapter 26
+라이트: Light
+비쉬누: Vishnu
+아가시: Agassi
+잭슨: Jackson
+울드: Urd
+볼츠만: Boltzmann
+아비게일: Abigail
+우르다나: Urdana
+키키: Kiki
+제국비병: Flyer
+그리엄jr: Graham Jr.
+요새입구: Fort Gate
+흑태자: Steiner             # unit tag in 39-3, 39-3A, 41-0 (max 10) and EVE speaker; "Black Prince" is too wide
+
+# Chapter 29
+원로: Elder
+원로원: Council
+
+# Chapter 30
+그리마: Grima
+화리스: Faris
+세실: Cecil
+바하무트: Bahamut
+
+# EVE speaker names (late chapters and the ball)
+귀족부인: Noblewoman
+프라이오스: Prios
+비스바덴: Wiesbaden
+라에비우스: Raevius
+오브스쿠라: Obscura
+샤크바리: Shakbari
+아비도스: Abydos
+D/푸니르: Draupnir
+감옥문: Cell Door
+포병: Artillery
+
+# Chapter 37
+심판: Referee
+카르미: Karmi
+가리드비: Garidbi
+최치호: Choi Chiho
+주화니: Juhwani
+제로나인: Zero Nine
+썬더스탐: Thunderstorm
+회색기사단: GrayKnight
+비룡기사: Dragoon
+포대: Battery
+발탄: Valtan
+연합군: Allied
+
+# Chapter 42
+카라트: Karat
+디에네: Diene
+아트레우스: Atreus
+비드고슈제: Bydgoshze
+에르지아스: Erzias
+엘가메데스: Elgamedes
+
+# Chapter 43
+베라모드: Beramode
+파괴신A: DestroyerA
+파괴신B: DestroyerB
+데이모스: Deimos
+파괴신: Destroyer
+엘가메네스: Elgamedes
+세일러: Sailor

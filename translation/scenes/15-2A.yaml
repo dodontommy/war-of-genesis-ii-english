@@ -1,0 +1,90 @@
+# 15-2A · Dykers never returns. Supplies and Edilium run low; the desert's monsters wear the army down.
+# Speakers (global IDs): [1] Iolin, [3] Duran, [80] Erich, [2] Rashid, [4] Locarno. d021-d023 and d024-d026
+# are the same beat in two branches; d027 is Iolin's defeat line.
+obj:
+  who: objective
+  en: "Advance east"
+d000:
+  who: Iolin
+  en: "In the end, Lord Dykers never came back."
+d001:
+  who: Duran
+  en: "He must have fallen into their trap after all."
+d002:
+  who: Erich
+  en: "Then we must comb the desert, find Lord Dykers, and crush the Trisis army."
+d003:
+  who: Duran
+  en: "But the supplies we brought won't last us long."
+d004:
+  who: Duran
+  en: "Food and water are already running low. As for the airship's Edilium…"
+d005:
+  who: Duran
+  en: "Only enough remains to fly if we dump all cargo but the Machina."
+d006:
+  who: Rashid
+  en: "Then Silver Arrow's troops have to go on foot?"
+d007:
+  who: Duran
+  en: "If the enemy wages a war of attrition, there's nothing we can do."
+d008:
+  who: Duran
+  en: "If they just wait for us to wear ourselves out, we'll be caught with no way forward or back."
+d009:
+  who: Rashid
+  en: "So… it was a mistake to chase the enemy deep into the middle of the desert."
+d010:
+  who: Erich
+  en: "Please refrain from talk that hurts the army's morale!"
+d011:
+  who: Erich
+  en: "All we need is to find their leader and finish him in one stroke!"
+d012:
+  who: Erich
+  en: "We have Machina."
+d013:
+  who: Erich
+  en: "The Trisis army has only the one Machina that Kasim is said to own."
+d014:
+  who: Duran
+  en: "Of course, we have more Machina, but that advantage may also be our weakness."
+d015:
+  who: Rashid
+  en: "I see…! If they drag it out, moving the Machina will eat up huge amounts of supplies…!"
+d016:
+  who: Duran
+  en: "Yes. The enemy seems to be using the terrain to drain our supplies before they make their move."
+d017:
+  who: Iolin
+  en: "If that's truly what Kasim is after, we haven't much time left."
+d018:
+  who: Iolin
+  en: "We must waste no more time. Everyone, advance!"
+d019:
+  who: Locarno
+  en: "As if the Trisis army weren't enough, now we have to fight these pests too…!"
+d020:
+  who: Rashid
+  en: "Don't let it get to you, Locarno. That's probably just what the enemy wants."
+d021:
+  who: Iolin
+  en: "There's no trace of the Trisis army."
+d022:
+  who: Duran
+  en: "They seem to be using the desert's monsters to wear down our strength."
+d023:
+  who: Erich
+  en: "It can't be helped. We'll have to give up the search for Lord Dykers and press on."
+d024:
+  who: Iolin
+  en: "There's no trace of the Trisis army."
+d025:
+  who: Duran
+  en: "The enemy seems to be using the desert's monsters to wear down our strength."
+d026:
+  who: Erich
+  en: "It can't be helped. We'll have to give up the search for Lord Dykers and press on."
+d027:
+  who: Iolin
+  en: "GS… look after Rashid…"

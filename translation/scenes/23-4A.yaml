@@ -1,0 +1,35 @@
+# 23-4A · Kals orders the garrison out and stays behind alone. Speakers (global IDs): [100] Kals (an honourable swordsman);
+# [2:9], [2:4] Imperial officers.
+d000:
+  who: Imperial
+  en: "It's Silver Arrow!"
+d001:
+  who: Kals
+  en: "Heh… So they've pushed us back this far?"
+d002:
+  who: Kals
+  en: "Their advance is formidable. Prepare to withdraw."
+d003:
+  who: Imperial
+  en: "Withdraw?"
+d004:
+  who: Kals
+  en: "We can't win with this force anyway."
+d005:
+  who: Kals
+  en: "Wearing out our troops in a desperate defense here gains us nothing at all."
+d006:
+  who: Kals
+  en: "A wise commander knows exactly when to fall back and when to fight."
+d007:
+  who: Kals
+  en: "As the Black Prince once did……"
+d008:
+  who: Kals
+  en: "Now, all of you, withdraw!"
+d009:
+  who: Kals
+  en: "While I buy time alone, get out of here and join the cavalry in Cyrups!"
+d010:
+  who: Imperial
+  en: "Understood."

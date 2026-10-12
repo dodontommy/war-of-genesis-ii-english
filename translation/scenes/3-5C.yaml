@@ -1,0 +1,76 @@
+# 3-5C · see the matching 4-x scene.
+d000:
+  who: Locarno
+  en: "More of them?"
+d001:
+  who: Rashid
+  en: "I can't stand it anymore! Please, stop!"
+d002:
+  who: Rashid
+  en: "Just go away!"
+d003:
+  who: Iolin
+  en: "Rashid, no!"
+d004:
+  who: Duran
+  en: "Your Highness!"
+d005:
+  who: GS
+  en: "The rest of you, hold the defensive line!"
+d006:
+  who: GS
+  en: "Take this! Firebomb!"
+d007:
+  who: GS
+  en: "Here, my last firebomb!"
+d008:
+  who: GS
+  en: "Your Highness, it's dangerous! Get back into the fortress!"
+d009:
+  who: Rashid
+  en: "Ah, GS!"
+d010:
+  who: Iolin
+  en: "Rashid…"
+d011:
+  who: Rashid
+  en: "Sis… I'm sorry…"
+d012:
+  who: Iolin
+  en: "Rashid! Never do that again!"
+d013:
+  who: Iolin
+  en: "When you ran out just now, I relived the nightmare of that day…"
+d014:
+  who: Iolin
+  en: "I can't lose family again…"
+d015:
+  who: Iolin
+  en: "Listen to your sister, Rashid!"
+d016:
+  who: Rashid
+  en: "Sis…"
+d017:
+  who: GS
+  en: "That must have cost the Kelifers dearly too. They'll have trouble attacking again for a while."
+d018:
+  who: Duran
+  en: "Then now is our chance to escape?"
+d019:
+  who: GS
+  en: "Yes. First we slip out of here and head east…"
+d020:
+  who: GS
+  en: "…to the village of the Laika, a peaceful tribe. That's our best course."
+d021:
+  who: Locarno
+  en: "Can we trust barbarians?"
+d022:
+  who: GS
+  en: "Four years ago, when I traveled through here, the Laika chief was in danger."
+d023:
+  who: GS
+  en: "I helped him, so we trust each other well enough."
+d024:
+  who: Iolin
+  en: "Then let's head there for now."

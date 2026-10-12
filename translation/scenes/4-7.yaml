@@ -1,0 +1,65 @@
+# 4-7 · The Ice Castle. Iolin and Locarno search for Rashid; Locarno's scheme (his thoughts are in
+# parentheses) ends with him falling through the floor. Speakers: [1] Iolin, [4] Locarno.
+d000:
+  who: Iolin
+  en: "Rashid! Rashid! If you're here, answer me!"
+d001:
+  who: Locarno
+  en: "Calm yourself, Your Highness. I'm sure the prince is safe."
+d002:
+  who: Iolin
+  en: "I'm much calmer than before. Don't worry."
+d003:
+  who: Iolin
+  en: "More importantly, shouldn't we split up and search?"
+d004:
+  who: Iolin
+  en: "We'd be less likely to miss anything."
+d005:
+  who: Locarno
+  en: "W-well… that's a bit…"
+d006:
+  who: Iolin
+  en: "You don't like the idea?"
+d007:
+  who: Locarno
+  en: "(No… wait. Say we split up, and I shadow Lady Iolin, and when she's in danger…"
+d008:
+  who: Locarno
+  en: "…I swoop in and save her. Much more dramatic… Heh heh heh… She'll be so moved…)"
+d009:
+  who: Iolin
+  en: "Shall we forget it, then?"
+d010:
+  who: Locarno
+  en: "Ah, no, that's fine! That's a more efficient way to find the prince."
+d011:
+  who: Iolin
+  en: "I thought so. Then, Locarno, you take the left, and I'll take the right."
+d012:
+  who: Iolin
+  en: "If you find Rashid, wait for me by the stairs on that floor."
+d013:
+  who: Iolin
+  en: "Then I'll go this way."
+d014:
+  who: Locarno
+  en: "Hmm…"
+d015:
+  who: Locarno
+  en: "Now then, shall I start following her?"
+d016:
+  who: Locarno
+  en: "Huh?"
+d017:
+  who: Locarno
+  en: "The floor!"
+d018:
+  who: Locarno
+  en: "Waaaaaagh!"
+d019:
+  who: Iolin
+  en: "Hm?"
+d020:
+  who: Iolin
+  en: "I thought I just heard Locarno's voice… Did I imagine it?"

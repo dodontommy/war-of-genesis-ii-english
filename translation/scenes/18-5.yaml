@@ -1,0 +1,35 @@
+# 18-5 · The Tower of Magic, first floor: Beradin leaves Irus behind. Speakers (global IDs): [99] Beradin, [101] Irus
+# (crude), [102] Diablo; [10:0] whoever. d008/d009: Irus's move, 무신멸뢰옥 (glossary: Lightning Purgatory).
+obj:
+  who: objective
+  en: "Defeat the enemy leader, Irus"
+d000:
+  who: Beradin
+  en: "Irus, stay here and hold off Silver Arrow!"
+d001:
+  who: Irus
+  en: "Heh. Silver Arrow's rats are nothing…"
+d002:
+  who: Beradin
+  en: "Diablo, follow me up."
+d003:
+  who: Diablo
+  en: "Heh heh heh…"
+d004:
+  who: anyone
+  en: "Come on, let's hurry upstairs!"
+d005:
+  who: Irus
+  en: "Ugh… Not bad."
+d006:
+  who: Irus
+  en: "You'll pay for this!"
+d007:
+  who: anyone
+  en: "Come on, let's get up these stairs!"
+d008:
+  who: Irus
+  en: "Take this! My Lightning Purgatory!!!"
+d009:
+  who: Irus
+  en: "Take this! Lightning Purgatory!!!"

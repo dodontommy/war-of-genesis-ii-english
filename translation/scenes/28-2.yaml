@@ -1,0 +1,13 @@
+# 28-2 · The Imperial cavalry. [18] is Steiner, the Black Prince. [106] Kashtar.
+obj:
+  who: objective
+  en: "Drive back the Imperial cavalry"
+d000:
+  who: Kashtar
+  en: "Irus is running away."
+d001:
+  who: Steiner
+  en: "For a man his size, he's quick to turn tail."
+d002:
+  who: Steiner
+  en: "Now, shall we storm the Dark Castle?"

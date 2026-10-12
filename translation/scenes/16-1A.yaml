@@ -1,0 +1,83 @@
+# 16-1A · Ten days on: dodge rather than block; the "big brother?" pause (hazards.md: keep the kin word in d013/d015);
+# the final test is set for the western pyramid. Speakers (global IDs): [48] Crow, [2] Rashid.
+c000:
+  who: caption
+  en: "After some ten days of training,\nRashid's skill had grown\nby leaps and bounds,"
+c001:
+  who: caption
+  en: "and his training with Crow\nwas drawing to a close."
+d000:
+  who: Crow
+  en: "No! Your movements are too broad!"
+d001:
+  who: Crow
+  en: "Don't launch a strong attack until your opponent shows a clear opening."
+d002:
+  who: Crow
+  en: "And…"
+d003:
+  who: Rashid
+  en: "Whoa!"
+d004:
+  who: Crow
+  en: "Block as little as you can! Your opponent may be dozens of times stronger than you!"
+d005:
+  who: Crow
+  en: "The best course is simply to dodge their attacks."
+d006:
+  who: Rashid
+  en: "I know. And… as you've always said, the next best is this, right?"
+d007:
+  who: Crow
+  en: "Ngh!"
+d008:
+  who: Crow
+  en: "Gah!"
+d009:
+  who: Rashid
+  en: "The next best… is to press on without giving your opponent a chance to strike back."
+d010:
+  who: Rashid
+  en: "Isn't that right?"
+d011:
+  who: Crow
+  en: "Phew…! Right. The next best is a relentless chain of attacks…!"
+d012:
+  who: Crow
+  en: "That aside, that attack just now was very good."
+d013:
+  who: Rashid
+  en: "Ha ha, praise in the middle of training… That's not like you, big brother."
+d014:
+  who: Crow
+  en: "Hm…"
+d015:
+  who: Rashid
+  en: "…Big brother?"
+d016:
+  who: Crow
+  en: "Your training with me ends tomorrow."
+d017:
+  who: Rashid
+  en: "Ah… Has it come to that already…"
+d018:
+  who: Rashid
+  en: "I suppose there are people worried about me since I disappeared…"
+d019:
+  who: Rashid
+  en: "But I haven't trained enough yet. I want to grow even a little stronger before I go back."
+d020:
+  who: Crow
+  en: "There's no point training any further in a place like this."
+d021:
+  who: Crow
+  en: "What you need now isn't training, but real battle. And learning to lead men."
+d022:
+  who: Crow
+  en: "Tomorrow, I'll test what you've learned at the western pyramid. Then your training ends."
+d023:
+  who: Rashid
+  en: "I understand, Crow."
+d024:
+  who: Crow
+  en: "Right… We've a lot to do from first light, so let's stop here for today."

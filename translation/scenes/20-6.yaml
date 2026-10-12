@@ -1,0 +1,14 @@
+# 20-6 · The volcano where the island offers a sorceress to the Fire Dragon. Speakers (global IDs): [18] GS,
+# [2] Rashid; [10:0] whoever.
+obj:
+  who: objective
+  en: "Defeat the Fire Dragon and save the sorceress"
+d000:
+  who: GS
+  en: "This place is like the sulfur caves of Bifrost."
+d001:
+  who: Rashid
+  en: "Can we save the sorceress who was offered up as a sacrifice here?"
+d002:
+  who: anyone
+  en: "There's a passage here leading inside."

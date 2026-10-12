@@ -1,0 +1,104 @@
+# 12-8 · Bifrost: GS, framed for the Grand Duke's murder, is surrounded by Sara's Valkyries. Speakers (global IDs):
+# [18] GS, [7] Joel, [118] Strider, [119] Sara, [120] May (Sara's Valkyrie). d032 is GS's death line.
+obj:
+  who: objective
+  en: "Let Strider and Sara talk, or wipe out the Valkyries"
+d000:
+  who: May
+  en: "At last, we have the assassins surrounded."
+d001:
+  who: Sara
+  en: "I can't believe it. His Grace, assassinated……"
+d002:
+  who: GS
+  en: "We're surrounded."
+d003:
+  who: Joel
+  en: "They have wyverns, too!"
+d004:
+  who: Strider
+  en: "Damn, they've brought wyverns. Against Bifrost's elite Valkyries, we've no chance."
+d005:
+  who: Joel
+  en: "But the Bifrost soldiers are all women."
+d006:
+  who: Strider
+  en: "Most Bifrost men roam the land as rangers. So the army, which has to stay organized at all times…"
+d007:
+  who: Strider
+  en: "…is made up mostly of women."
+d008:
+  who: GS
+  en: "This is no time for that. Let's find a way out of here."
+d009:
+  who: Sara
+  en: "May! Don't those people look awfully familiar?"
+d010:
+  who: May
+  en: "The snow must be fooling your eyes. Those are the villains who killed His Grace."
+d011:
+  who: Sara
+  en: "Let's get closer, just in case."
+d012:
+  who: Strider
+  en: "Could these Valkyries be Sara's unit?"
+d013:
+  who: Strider
+  en: "If so, I could talk Sara round……"
+d014:
+  who: Strider
+  en: "Ah, Sara!"
+d015:
+  who: Sara
+  en: "Strider? What's going on? Don't tell me you were in on His Grace's assassination too?"
+d016:
+  who: Strider
+  en: "Oh, come on, does that make any sense? Look who they're chasing as the assassin!"
+d017:
+  who: Sara
+  en: "GS! Good heavens!"
+d018:
+  who: GS
+  en: "It's a trap. We were set up. I never thought I'd be hunted as an assassin."
+d019:
+  who: Sara
+  en: "Don't tell me the Council of Elders pinned it on GS?"
+d020:
+  who: Strider
+  en: "Need I explain? That rotten Council plotted to be rid of His Grace and GS in one stroke…"
+d021:
+  who: Strider
+  en: "…that's what this is."
+d022:
+  who: GS
+  en: "I suspect the Empire is behind it, like the case we looked into together."
+d023:
+  who: Strider
+  en: "You've got it! I kept digging after that, and I've found hard proof of dealings…"
+d024:
+  who: Strider
+  en: "…between the Council of Elders and the Empire."
+d025:
+  who: Sara
+  en: "In any case, for now I'll clear a path for you to escape."
+d026:
+  who: Sara
+  en: "The girls here are all Valkyries under my direct command, so you needn't worry."
+d027:
+  who: GS
+  en: "I'm sorry we hurt your Valkyries."
+d028:
+  who: May
+  en: "With things as they are, it couldn't be helped. We don't blame you."
+d029:
+  who: Strider
+  en: "Take care of yourself too, Sara!"
+d030:
+  who: Strider
+  en: "Something about this still doesn't sit right…"
+d031:
+  who: GS
+  en: "No time to think about that. We have to get clear of here before more pursuers come."
+d032:
+  who: GS
+  en: "To die under a false accusation…"

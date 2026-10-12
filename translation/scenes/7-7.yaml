@@ -1,0 +1,120 @@
+# 7-7 · The rebels storm the occupation fortress held by Kashtar. Speakers (global IDs): [72] Arcia,
+# [18] GS, [2] Rashid, [3] Duran, [106] Kashtar; [2:30] an Imperial soldier. d031-d032 are death lines.
+# Kashtar's "No more mercy!" is a locked recurring line.
+obj:
+  who: objective
+  en: "Take the Imperial fortress!"
+d000:
+  who: Arcia
+  en: "This fortress houses the occupation army's headquarters."
+d001:
+  who: Arcia
+  en: "They don't have many troops right now, so I believe we have a chance."
+d002:
+  who: Duran
+  en: "But even if you take it, can you hold out against the Imperial main force that will follow?"
+d003:
+  who: Arcia
+  en: "Of course I've considered that."
+d004:
+  who: Arcia
+  en: "But if we take this fortress, the people of Curtis will take heart, and more young people…"
+d005:
+  who: Arcia
+  en: "…will volunteer for the Resistance."
+d006:
+  who: GS
+  en: "You're not wrong, of course, but our losses will be terrible."
+d007:
+  who: Duran
+  en: "And if the Empire brings out its Machina, a fortress like this won't hold for long."
+d008:
+  who: Arcia
+  en: "There is no freedom without sacrifice."
+d009:
+  who: Arcia
+  en: "If the alliance drives out the Empire for us one day, with no victory of our own…"
+d010:
+  who: Arcia
+  en: "…who will recognize our independence?"
+d011:
+  who: Arcia
+  en: "Today's battle for the fortress will be a landmark in the fight for Curtis's independence."
+d012:
+  who: Duran
+  en: "It can't be helped. If you're so determined, we will help you, Arcia."
+d013:
+  who: Arcia
+  en: "Thank you for understanding."
+d014:
+  who: Arcia
+  en: "Rain…"
+d015:
+  who: Imperial soldier
+  en: "Lord Kashtar! The enemy is advancing straight toward the fortress!"
+d016:
+  who: Kashtar
+  en: "Oh? Arcia's rebels?"
+d017:
+  who: Imperial soldier
+  en: "It seems so. Their force is mostly archers and rangers."
+d018:
+  who: Kashtar
+  en: "Just as I thought. Don't worry, they're weak."
+d019:
+  who: Kashtar
+  en: "Our strength may not be overwhelming, but behind these walls, we cannot lose."
+d020:
+  who: Kashtar
+  en: "Now, put archers on the walls!"
+d021:
+  who: Kashtar
+  en: "Not bad……"
+d022:
+  who: Kashtar
+  en: "But now, no more mercy!"
+d023:
+  who: Duran
+  en: "The enemy is retreating."
+d024:
+  who: GS
+  en: "But they'll surely be back, and with Machina this time."
+d025:
+  who: Rashid
+  en: "Shouldn't we let the stragglers go, for now?"
+d026:
+  who: Arcia
+  en: "Let's do that. Most of them were conscripted against their will anyway."
+d027:
+  who: Duran
+  en: "Now comes the hard part. We must re-form our lines and prepare for their counterattack."
+d028:
+  who: Arcia
+  en: "Understood. For now, we'll do everything we can to hold the fortress."
+d029:
+  who: Rashid
+  en: "What should we do?"
+d030:
+  who: Duran
+  en: "Let's wait in a village nearby and see how things unfold."
+d031:
+  who: GS
+  en: "Is this the end…?"
+d032:
+  who: Arcia
+  en: "Am I not worthy to win back Curtis's independence…?"
+d033:
+  who: Duran
+  en: "They'll surely attack again, and with Machina."
+d034:
+  who: Rashid
+  en: "The real trouble starts now. We'd better get ready…"
+d035:
+  who: Arcia
+  en: "Come, we must deal with the remaining enemy troops and re-form our lines."
+d036:
+  who: Rashid
+  en: "What should we do?"
+d037:
+  who: Duran
+  en: "For now, I think we'd best wait in a village nearby and see how things unfold."

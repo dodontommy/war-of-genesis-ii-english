@@ -1,0 +1,28 @@
+# 36-1 · Alcion's galleys strike the Imperial fleet. [18] is Steiner, the Black Prince. [29] Alcion, [111] Hanzo, [106] Kashtar.
+obj:
+  who: objective
+  en: "Defeat the enemy's flying column!"
+d000:
+  who: Alcion
+  en: "Heh. Let's see how well the Black Prince can swim!"
+d001:
+  who: Hanzo
+  en: "An enemy ambush!"
+d002:
+  who: Hanzo
+  en: "A flotilla of galleys has appeared on our right flank."
+d003:
+  who: Kashtar
+  en: "Sailing ships are lined up ahead of our fleet."
+d004:
+  who: Steiner
+  en: "Everyone, stay calm!"
+d005:
+  who: Steiner
+  en: "They're only galleys looking to surprise us. Keep calm and deal with them!"
+d006:
+  who: Steiner
+  en: "Good, they've pulled back."
+d007:
+  who: Steiner
+  en: "All ships, hold your course!"

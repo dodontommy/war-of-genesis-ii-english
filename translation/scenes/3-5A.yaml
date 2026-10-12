@@ -1,0 +1,46 @@
+# 3-5A · see the matching 4-x scene.
+d000:
+  who: Michael
+  en: "Kelifers. As I feared, they mean to kill us."
+d001:
+  who: Iolin
+  en: "We should lure them into the fortress and finish them there."
+d002:
+  who: GS
+  en: "Kelifers are weak against magic. Better to fight them with magic than head-on, but…"
+d003:
+  who: GS
+  en: "Magic power has its limits, so use it wisely."
+d004:
+  who: Iolin
+  en: "Come, let's hold them off!"
+d005:
+  who: Locarno
+  en: "Ah… This is my fault… Even Her Highness…"
+d006:
+  who: Locarno
+  en: "These brutes hit like hammers, but their defense is pathetic!"
+d007:
+  who: GS
+  en: "Do you really think so?"
+d008:
+  who: Locarno
+  en: "Anyway, we've beaten them all. Let's get out of here, fast."
+d009:
+  who: GS
+  en: "Please wait. We can't be sure the Kelifers' assault is over."
+d010:
+  who: GS
+  en: "Better to wait a little longer before we move."
+d011:
+  who: Iolin
+  en: "You mean they'll attack in waves?"
+d012:
+  who: Iolin
+  en: "Barbarians, using such tactics?"
+d013:
+  who: GS
+  en: "In close combat, few tactics are as battle-tested as the Kelifers'."
+d014:
+  who: Duran
+  en: "Either way, we can't let our guard down."

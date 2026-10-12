@@ -1,0 +1,10 @@
+# 20-5 · Spirits fighting among themselves. Speakers (global IDs): [2] Rashid, [18] GS; [10:0] whoever.
+d000:
+  who: Rashid
+  en: "The spirits are fighting each other."
+d001:
+  who: GS
+  en: "Let's not get dragged into this. We'll take the southern path out."
+d002:
+  who: anyone
+  en: "Everyone, this way!"

@@ -1,0 +1,29 @@
+# 35-1 · The air battle; the Lord of Liberia II. [18] is Steiner, the Black Prince. [2] Rashid, [14] Sieg, [109] Agassi. d006/d007 are alternate
+# takes.
+obj:
+  who: objective
+  en: "Destroy Pendragon's air force"
+d000:
+  who: Rashid
+  en: "Imperial airships."
+d001:
+  who: Sieg
+  en: "But our new warship, the Liberia II, is with us. They'll find us no easy prey."
+d002:
+  who: Steiner
+  en: "Their air power is considerable too."
+d003:
+  who: Steiner
+  en: "Their mothership is the largest airship I've ever seen. It could carry a great many gunships."
+d004:
+  who: Agassi
+  en: "Don't worry. I'll show you what the Imperial Air Force can do."
+d005:
+  who: Steiner
+  en: "Good! All but a few escorts, charge!"
+d006:
+  who: Rashid
+  en: "No choice. All units, fall back to the mothership and withdraw."
+d007:
+  who: Rashid
+  en: "There's no choice. All units, fall back to the mothership and withdraw from here."

@@ -1,0 +1,26 @@
+# 7-3_A · Wyvern Island, back at the landing beach. Speakers: [18] GS, [2] Rashid; [10:0] whoever
+# triggers the event.
+d000:
+  who: anyone
+  en: "This is the beach where we first landed on the island…"
+d001:
+  who: GS
+  en: "We won't find the wyverns' nest back this way."
+d002:
+  who: anyone
+  en: "Let's head back inland."
+d003:
+  who: GS
+  en: "There, that's all of them."
+d004:
+  who: anyone
+  en: "Let's find where the wyverns live."
+d005:
+  who: Rashid
+  en: "We'd better head back into the island."
+d006:
+  who: anyone
+  en: "To fall in a place like this…"
+d007:
+  who: Rashid
+  en: "Sis, I'm sorry…"

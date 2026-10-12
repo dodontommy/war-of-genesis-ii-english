@@ -1,0 +1,124 @@
+# 18-4A · Two Imperial knights corner Clarice, a wandering knight of Curtis; D. Blade kills one of them to stop them
+# and leaves her with Silver Arrow. Threatened sexual violence (hazards.md): menacing, never explicit. Speakers
+# (global IDs): [71] Clarice, [107] D. Blade (chivalrous, dry), [2] Rashid, [18] GS; [2:5], [2:7] the two knights;
+# [10:0] whoever reaches her.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Imperial
+  en: "Heh heh heh… So you're the only one left?"
+d001:
+  who: Clarice
+  en: "Cowards!"
+d002:
+  who: Imperial
+  en: "Don't insult us!"
+d003:
+  who: Imperial
+  en: "We're just on different sides, that's all…"
+d004:
+  who: Imperial
+  en: "Why be so serious about it?"
+d005:
+  who: Imperial
+  en: "Hey, lady! Don't scowl so. Why not have a little fun with us?"
+d006:
+  who: Imperial
+  en: "Hmm… Come to think of it, it'd be a waste to just kill her."
+d007:
+  who: Clarice
+  en: "You vile…"
+d008:
+  who: Imperial
+  en: "Heh heh… Go on, struggle some more!"
+d009:
+  who: Imperial
+  en: "Heh heh heh…"
+d010:
+  who: Imperial
+  en: "Heh heh… This should be fun."
+d011:
+  who: Clarice
+  en: "Get… away from me!"
+d012:
+  who: D. Blade
+  en: "Hey. Just what do you two think you're doing?"
+d013:
+  who: D. Blade
+  en: "And you call yourselves knights the Black Prince can be proud of?"
+d014:
+  who: Imperial
+  en: "What are you on about, D. Blade? Chances like this don't come along often!"
+d015:
+  who: D. Blade
+  en: "The very sight of this disgusts me. I can't stand by any longer."
+d016:
+  who: Imperial
+  en: "Why, you…!"
+d017:
+  who: D. Blade
+  en: "Wait…"
+d018:
+  who: Imperial
+  en: "Huh?"
+d019:
+  who: Imperial
+  en: "Gaaah!"
+d020:
+  who: Imperial
+  en: "What…! Y… you dare… cut down your own comrade…!"
+d021:
+  who: D. Blade
+  en: "A band this vile is no order of knights. Anyone who objects can face me!"
+d022:
+  who: Clarice
+  en: "Thank you for helping me, but I think you may have made the wrong choice."
+d023:
+  who: D. Blade
+  en: "Well, I wouldn't say that. If I've acted on my convictions, I'd die with no regrets."
+d024:
+  who: D. Blade
+  en: "Besides, what man wouldn't risk death for a woman he fancies?"
+d025:
+  who: Rashid
+  en: "Imperial troops have someone surrounded!"
+d026:
+  who: GS
+  en: "Let's hurry and save them!"
+d027:
+  who: D. Blade
+  en: "Hang on a little longer!"
+d028:
+  who: Clarice
+  en: "Thank you!"
+d029:
+  who: Clarice
+  en: "Who are you?"
+d030:
+  who: anyone
+  en: "We're Silver Arrow, from Dagal."
+d031:
+  who: Clarice
+  en: "Thank goodness…!"
+d032:
+  who: Clarice
+  en: "I'm a wandering knight from Curtis."
+d033:
+  who: Clarice
+  en: "My comrades and I were tracking the Imperial army, but we ended up surrounded ourselves……"
+d034:
+  who: anyone
+  en: "For now, come along with us."
+d035:
+  who: D. Blade
+  en: "Silver Arrow, eh?"
+d036:
+  who: D. Blade
+  en: "Then I can leave the lady with you."
+d037:
+  who: D. Blade
+  en: "I'll take my leave."
+d038:
+  who: Clarice
+  en: "D. Blade…"

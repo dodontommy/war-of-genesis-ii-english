@@ -1,0 +1,52 @@
+# 33-2 · The cell. Iolin: 오라버니 is "Brother" (formal), 오빠 later "Ice" (style.md). Speakers: [48] Crow, [1] Iolin.
+obj:
+  who: objective
+  en: "Rescue Iolin"
+d000:
+  who: Crow
+  en: "Now, I must find the cell where Iolin is…"
+d001:
+  who: Crow
+  en: "Is this it?"
+d002:
+  who: Iolin
+  en: "Who's there?"
+d003:
+  who: Crow
+  en: "Hmm……"
+d004:
+  who: Iolin
+  en: "What do you want with me?"
+d005:
+  who: Crow
+  en: "You've grown so thin."
+d006:
+  who: Iolin
+  en: "Who… are you?"
+d007:
+  who: Iolin
+  en: "It can't be……"
+d008:
+  who: Crow
+  en: "Let's get out of here."
+d009:
+  who: Iolin
+  en: "Ice… brother?"
+d010:
+  who: Crow
+  en: "Now there's a name I've missed."
+d011:
+  who: Iolin
+  en: "Brother… you're alive."
+d012:
+  who: Crow
+  en: "The guards will be here soon. Let's get out of here."
+d013:
+  who: Iolin
+  en: "But why… why didn't you show yourself all this time?"
+d014:
+  who: Crow
+  en: "Sigh… I'll tell you what happened once we're out of here."
+d015:
+  who: Crow
+  en: "Here, take this sword!"

@@ -1,0 +1,23 @@
+# 15-1A · The Trisis border garrison. Speakers (global IDs): [1] Iolin, [91] Dykers; [10:0] whoever wins.
+# d003 is Iolin's defeat line.
+obj:
+  who: objective
+  en: "Wipe out the Trisis army"
+d000:
+  who: Iolin
+  en: "The Trisis army is lopsided, nothing but swordsmen and mages."
+d001:
+  who: Iolin
+  en: "If we use our full range of tactics, we can win this battle with only light losses!"
+d002:
+  who: Iolin
+  en: "Now, let's win the first battle of the Trisis campaign!"
+d003:
+  who: Iolin
+  en: "Ah… was I too hasty…?"
+d004:
+  who: anyone
+  en: "The enemy's border garrison is wiped out!"
+d005:
+  who: Dykers
+  en: "Just as I thought, they're no match for us! Come, let's advance!"

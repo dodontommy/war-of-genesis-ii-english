@@ -1,0 +1,95 @@
+# 16-2 · The western pyramid, first floor: spirits guard it. Speakers (global IDs): [48] Crow, [2] Rashid; [13:0] a
+# monster. Lines shared with 16-2_A carry identical English.
+obj:
+  who: objective
+  en: "Take the eastern stairs up to the second floor"
+d000:
+  who: Crow
+  en: "Now, this is the final trial of your training with me."
+d001:
+  who: Crow
+  en: "The monsters here are spirits. They guard this hidden place, and they're powerful."
+d002:
+  who: Crow
+  en: "Use everything you've learned, or they will never let you pass."
+d003:
+  who: Rashid
+  en: "But… I'm still not good enough. I don't know if I can do it."
+d004:
+  who: Crow
+  en: "You've grown far stronger than you think."
+d005:
+  who: Crow
+  en: "Don't lose faith in yourself. Fight boldly and break through."
+d006:
+  who: Crow
+  en: "Just in case, I'll stay by your side."
+d007:
+  who: Rashid
+  en: "Understood, Crow!"
+d008:
+  who: Crow
+  en: "Good. Let's go!"
+d009:
+  who: Crow
+  en: "Are you still not ready?"
+d010:
+  who: Rashid
+  en: "Not yet… I'll train some more and try again."
+d011:
+  who: Rashid
+  en: "We've reached the stairs up."
+d012:
+  who: Crow
+  en: "Good, we've reached the stairs to the next floor."
+d013:
+  who: Crow
+  en: "Let's go up."
+d014:
+  who: monster
+  en: "Graah!!"
+d015:
+  who: Rashid
+  en: "You think I'm not worthy to enter this pyramid?!"
+d016:
+  who: Rashid
+  en: "Out of my way… Whatever happens, I'll make it through this gate!"
+d017:
+  who: Crow
+  en: "…Good concentration."
+d018:
+  who: Crow
+  en: "No…! Was this still too much for Rashid…?"
+d019:
+  who: Crow
+  en: "I'll have to rethink this…"
+d020:
+  who: Crow
+  en: "Good. Looks like we've cleared out all the monsters here."
+d021:
+  who: Rashid
+  en: "Shall we go up?"
+d022:
+  who: Crow
+  en: "Yes, you may go up now."
+d023:
+  who: Crow
+  en: "Ngh… I let my guard down… Wounded by mere monsters…"
+d024:
+  who: Rashid
+  en: "Crow!"
+d025:
+  who: Crow
+  en: "This wound is worse than I thought… I'll go on ahead and wait for you."
+d026:
+  who: Crow
+  en: "Will you be all right alone, Rashid?"
+d027:
+  who: Rashid
+  en: "Ah… Don't worry about me. I can do it on my own."
+d028:
+  who: Crow
+  en: "Right… Then I'll trust you."
+d029:
+  who: Rashid
+  en: "So this is where it really begins…"

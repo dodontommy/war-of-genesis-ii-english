@@ -1,0 +1,43 @@
+# 41-4 · Off Storm Island: towing troops ashore with flying Machina. [18] appears to Silver Arrow as GS, captain of the Gray Knights. [2] Rashid, [1] Iolin, [106] Kashtar.
+c000:
+  who: caption
+  en: "\n<< Off Storm Island >>"
+d000:
+  who: Rashid
+  en: "At last, we're off Storm Island."
+d001:
+  who: GS
+  en: "Now here's the next problem."
+d002:
+  who: Rashid
+  en: "You mean how to land?"
+d003:
+  who: GS
+  en: "That's right. Endless winds and reefs make this island's coast treacherous."
+d004:
+  who: GS
+  en: "It's hard to land even at the best of times, and now the enemy is holding the shore against us."
+d005:
+  who: GS
+  en: "If we try to land without a plan, we'll take terrible losses."
+d006:
+  who: Iolin
+  en: "Then are you saying there's another way?"
+d007:
+  who: GS
+  en: "We'll use the Machina."
+d008:
+  who: Kashtar
+  en: "The Machina…?"
+d009:
+  who: Rashid
+  en: "Ah, I see! If we use the Machina, then…!"
+d010:
+  who: GS
+  en: "A Machina can easily tow a dozen men or so. All the more so over water."
+d011:
+  who: Rashid
+  en: "Using flying Machina to carry our troops… Of course!"
+d012:
+  who: GS
+  en: "Now that we've settled how, let's begin the landing."

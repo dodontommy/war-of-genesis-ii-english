@@ -1,0 +1,27 @@
+# 20-3 · The Polar Kraken attacks the party's ship; Clotho sends it away. Speakers (global IDs): [49] Robin,
+# [29] Alcion, [18] GS, [69] Clotho (a word-mage who speaks with beasts; gentle, deferential), [2] Rashid;
+# [10:0] whoever.
+obj:
+  who: objective
+  en: "Defeat the kraken"
+d000:
+  who: Robin
+  en: "It's the kraken!"
+d001:
+  who: Alcion
+  en: "So it's finally shown itself."
+d002:
+  who: GS
+  en: "Everyone, stay calm and face the kraken."
+d003:
+  who: Clotho
+  en: "O Kraken, sovereign of the sea!"
+d004:
+  who: Clotho
+  en: "Return to your rightful place!"
+d005:
+  who: Rashid
+  en: "The kraken is disappearing!"
+d006:
+  who: anyone
+  en: "We've beaten the kraken!"

@@ -1,0 +1,23 @@
+# 37-3 · The tournament. hazards.md: [3:1] is the referee-announcer, [2:1] each scene's challenger; keep each challenger
+# distinct and the "awesome name" gag identical (37-3D, 37-3E). Captions are the crowd. [18] is Steiner, entering as "Reinhart".
+d000:
+  who: Referee
+  en: "Our next challenger……"
+d001:
+  who: Referee
+  en: "Mr. Reinhart, from Cyrups!!!"
+d002:
+  who: Karmi
+  en: "Hmph… He doesn't look like much!"
+d003:
+  who: Karmi
+  en: "I'll finish you in five turns!"
+d004:
+  who: Referee
+  en: "The winner of this bout is… Mr. Reinhart!!!"
+c000:
+  who: caption
+  en: "\nHurrah!\n\nHurrah!\n\nHurrah!"
+c001:
+  who: caption
+  en: "\nHurrah!\n\nHurrah!\nWaaah!\nWaaah!"

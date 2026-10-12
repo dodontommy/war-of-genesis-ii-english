@@ -1,0 +1,46 @@
+# 1-1A · Night. A fleeing elder, the Asura; two villagers see "Ascalon".
+d000:
+  who: Ragnum
+  en: "Huff… huff… Imperial dogs…\nThey mean to silence me for good…"
+d001:
+  who: Imperial Soldier
+  en: "Should've died quietly. Why make it hard? Count it an honor to fall to the Asura!"
+d002:
+  who: Ragnum
+  en: "N… no…!"
+d003:
+  who: Ragnum
+  en: "Gr… Grand Duke Mozel…\nYou were right…"
+d004:
+  who: Dark Knight
+  en: "That concludes the mission."
+d005:
+  who: Imperial Soldier
+  en: "Yes, sir. With the obstacle removed, we proceed as planned."
+d006:
+  who: Village maiden
+  en: "Wh… what is that?"
+d007:
+  who: Village youth
+  en: "I… I know! That's Ascalon, it has to be!"
+d008:
+  who: Village maiden
+  en: "Ascalon? You mean Bifrost's guardian god?"
+d009:
+  who: Village youth
+  en: "No doubt about it. It's just like Grandpa told me. A giant in the shape of a man…"
+d010:
+  who: Village youth
+  en: "It must be the legendary guardian, the one said to appear whenever Bifrost is in peril!"
+d011:
+  who: Village maiden
+  en: "That's right! They say Ascalon only shows itself when disaster comes to Bifrost!"
+d012:
+  who: Village maiden
+  en: "We can't just let this pass. Let's hurry back to the village!"
+d013:
+  who: Village maiden
+  en: "We have to tell the elders what we saw!"
+d014:
+  who: Village youth
+  en: "I suppose we should…"

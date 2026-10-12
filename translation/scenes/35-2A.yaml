@@ -1,0 +1,49 @@
+# 35-2A · The duel. [18] is Steiner, the Black Prince. [2] Rashid. d002, d005 and d014 are quoted in the bible.
+d000:
+  who: Steiner
+  en: "Are you Rashid, leader of Silver Arrow?"
+d001:
+  who: Rashid
+  en: "I am. And you must be the Black Prince, Karl Steiner."
+d002:
+  who: Steiner
+  en: "You know your father and brothers died by my hand?"
+d003:
+  who: Rashid
+  en: "Of course."
+d004:
+  who: Steiner
+  en: "You must bear me a great grudge."
+d005:
+  who: Rashid
+  en: "It happened in war. I hold no grudge."
+d006:
+  who: Steiner
+  en: "I like your spirit."
+d007:
+  who: Steiner
+  en: "Then shall we see what you can do?"
+d008:
+  who: Rashid
+  en: "Ugh……"
+d009:
+  who: Rashid
+  en: "You're formidable."
+d010:
+  who: Rashid
+  en: "Today, I've lost."
+d011:
+  who: Rashid
+  en: "All forces, fall back to the fortress!"
+d012:
+  who: Steiner
+  en: "A splendid fellow."
+d013:
+  who: Steiner
+  en: "Excellent swordsmanship, and extraordinary gifts."
+d014:
+  who: Steiner
+  en: "Born ten years earlier, he might have changed history."
+d015:
+  who: Steiner
+  en: "No, perhaps he's changing it already……"

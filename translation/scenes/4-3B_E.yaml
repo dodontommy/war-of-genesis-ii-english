@@ -1,0 +1,16 @@
+# 4-3B_E · cave room: prompts and death lines.
+d000:
+  who: Iolin
+  en: "Let's go back to the last cave."
+d001:
+  who: Iolin
+  en: "Let's go back to the first cave."
+d002:
+  who: Iolin
+  en: "Ah… I can't go on…"
+d003:
+  who: Rashid
+  en: "GS!"
+d004:
+  who: GS
+  en: "Is this how it ends…?"

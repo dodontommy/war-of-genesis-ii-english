@@ -1,0 +1,66 @@
+# 12-6 · The bandits' last stand, interrupted by the wandering martial artist Nangcheon, who fights them for
+# practice. Speakers (global IDs): [18] GS, [7] Joel, [22] Landam, [68] Nangcheon; [3:n] bandits; [10:0]
+# whoever triggers the event. Nangcheon speaks in old-fashioned martial-hero style (하오체).
+obj:
+  who: objective
+  en: "Wipe out the bandits"
+d000:
+  who: GS
+  en: "Persistent fellows."
+d001:
+  who: Joel
+  en: "Well, once we're past here, it's goodbye Curtis!"
+d002:
+  who: Landam
+  en: "We can't lose to bandits. Come, everyone, give it all you've got!"
+d003:
+  who: bandit
+  en: "No matter how I look at it, these guys aren't ordinary."
+d004:
+  who: bandit boss
+  en: "Even so, we've got our pride!"
+d005:
+  who: bandit boss
+  en: "For everything they did to us, this time we'll teach them a lesson!"
+d006:
+  who: bandit boss
+  en: "Huh, what's that now?"
+d007:
+  who: bandit boss
+  en: "Is he with them?"
+d008:
+  who: anyone
+  en: "Come, let's get out of here!"
+d009:
+  who: Nangcheon
+  en: "Not bad."
+d010:
+  who: Nangcheon
+  en: "With this, my Celestial Eradicator is nearly perfect."
+d011:
+  who: anyone
+  en: "Hm…? Who are you?"
+d012:
+  who: Nangcheon
+  en: "Hm. I am but a traveler on the path of training, come here from afar."
+d013:
+  who: Nangcheon
+  en: "Do you fight them for training as well?"
+d014:
+  who: anyone
+  en: "Ah, no, not exactly."
+d015:
+  who: Nangcheon
+  en: "A man must never neglect his training."
+d016:
+  who: bandit boss
+  en: "Hahaha!! Revenge!! We got our revenge!!!"
+d017:
+  who: Joel
+  en: "Farewell, you pests!"
+d018:
+  who: Landam
+  en: "I doubt we'll be seeing these fellows again."
+d019:
+  who: GS
+  en: "Come, let's head for Bifrost."

@@ -1,0 +1,25 @@
+# 19-2 · The Polar Kraken sinks Alcion's ship. Speakers (global IDs): [30] Durant, [29] Alcion, [31] Therm.
+obj:
+  who: objective
+  en: "Defeat the kraken"
+d000:
+  who: Durant
+  en: "Captain! Look over there!"
+d001:
+  who: Alcion
+  en: "What's that?"
+d002:
+  who: Therm
+  en: "That's a Polar Kraken!"
+d003:
+  who: Therm
+  en: "The greatest monster of the Ice Age!"
+d004:
+  who: Alcion
+  en: "What's a thing like that doing in these waters?"
+d005:
+  who: Alcion
+  en: "No choice! All hands, battle stations!"
+d006:
+  who: Alcion
+  en: "Ugh… The ship's going down!!!"

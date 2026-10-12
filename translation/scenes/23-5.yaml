@@ -1,0 +1,22 @@
+# 23-5 · Kasim's desert army fields Machina. Speakers (global IDs): [2] Rashid, [29] Alcion, [14] Sieg, [18] GS.
+obj:
+  who: objective
+  en: "Defeat Kasim's desert army!"
+d000:
+  who: Rashid
+  en: "Kasim's forces have brought out Machina too."
+d001:
+  who: Alcion
+  en: "But our Machina beat theirs in both number and strength!"
+d002:
+  who: Sieg
+  en: "The enemy has taken a crushing blow and is retreating."
+d003:
+  who: Rashid
+  en: "They're surely falling back to join up with their reinforcements."
+d004:
+  who: Rashid
+  en: "If we leave them be, they may hit back at us in waves."
+d005:
+  who: GS
+  en: "Then we mustn't ease off the pursuit now."

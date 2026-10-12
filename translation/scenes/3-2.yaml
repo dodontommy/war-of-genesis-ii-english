@@ -1,0 +1,76 @@
+# 3-2 · The Gigantes Mountains (GS's side of the arc; see 4-2). Raymond and the orcs.
+obj:
+  who: objective
+  en: "Guide the Silver Arrow party to the northwest edge of the map"
+d000:
+  who: GS
+  en: "These are the Gigantes Mountains. They lead to the Arctic."
+d001:
+  who: GS
+  en: "Head northwest from here and you'll reach the cave that leads to the Arctic."
+d002:
+  who: GS
+  en: "Oh, and there should be a monks' hermitage somewhere around here…"
+d003:
+  who: Rashid
+  en: "Monks? Up in mountains like these?"
+d004:
+  who: GS
+  en: "If anything, the monks out here are the real thing."
+d005:
+  who: GS
+  en: "They struggle against nature, yet never stop trying to become one with it…"
+d006:
+  who: Iolin
+  en: "Monks might be able to help us."
+d007:
+  who: GS
+  en: "But their hermitage is very hard to find…"
+d008:
+  who: GS
+  en: "Now, follow me this way."
+d009:
+  who: GS
+  en: "Hm…? Someone's being threatened by orcs."
+d010:
+  who: Raymond
+  en: "Ugh, you orcs! I've got nothing, and I'm not even worth eating!"
+d011:
+  who: Rashid
+  en: "Whoa! That voice…? It can't be… Raymond!"
+d012:
+  who: GS
+  en: "You know him?"
+d013:
+  who: Rashid
+  en: "He's a hunter who lives near us in Dagal."
+d014:
+  who: Rashid
+  en: "We have to save him, quick!"
+d015:
+  who: GS
+  en: "There's a side path here."
+d016:
+  who: Rashid
+  en: "You're safe!"
+d017:
+  who: Raymond
+  en: "Ah… Prince Rashid!"
+d018:
+  who: Rashid
+  en: "What are you doing all the way out here?"
+d019:
+  who: Raymond
+  en: "I happened to be nearby, and heard that you and the princess had come to Bifrost."
+d020:
+  who: Raymond
+  en: "I was on my way to the castle to offer my help… I'm so glad we met here."
+d021:
+  who: Rashid
+  en: "I see! You're always welcome, Raymond!"
+d022:
+  who: Raymond
+  en: "Thank you, Your Highness!"
+d023:
+  who: Duran
+  en: "Now the way is clear. Lead on, lad."

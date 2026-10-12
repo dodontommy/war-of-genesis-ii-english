@@ -1,0 +1,77 @@
+# 4-2 · The Gigantes Mountains, the road north. The party saves Raymond from orcs.
+# Speakers (global IDs): [18] GS, [1] Iolin, [2] Rashid, [6] Raymond.
+obj:
+  who: objective
+  en: "Follow GS's lead along the northwest route"
+d000:
+  who: GS
+  en: "Head northwest from here and you'll reach the cave that leads to the Arctic."
+d001:
+  who: GS
+  en: "Oh, and there should be a monks' hermitage somewhere around here…"
+d002:
+  who: Rashid
+  en: "Monks? Up in mountains like these?"
+d003:
+  who: GS
+  en: "If anything, the monks out here are the real thing."
+d004:
+  who: GS
+  en: "They struggle against nature, yet never stop trying to become one with it…"
+d005:
+  who: Iolin
+  en: "Monks might be able to help us."
+d006:
+  who: GS
+  en: "But their hermitage is very hard to find…"
+d007:
+  who: GS
+  en: "Now, follow me this way."
+d008:
+  who: GS
+  en: "Hm…? Someone's being threatened by orcs."
+d009:
+  who: Raymond
+  en: "Ugh, you orcs! I've got nothing, and I'm not even worth eating!"
+d010:
+  who: Rashid
+  en: "Whoa! That voice…? It can't be… Raymond!"
+d011:
+  who: GS
+  en: "You know him?"
+d012:
+  who: Rashid
+  en: "He's our neighbor back in Dagal, an archer. We have to save him!"
+d013:
+  who: anyone
+  en: "There's a side path here."
+d014:
+  who: anyone
+  en: "Come, let's follow our guide out of here."
+d015:
+  who: Rashid
+  en: "You're safe!"
+d016:
+  who: Raymond
+  en: "Ah… Prince Rashid!"
+d017:
+  who: Rashid
+  en: "What are you doing all the way out here?"
+d018:
+  who: Raymond
+  en: "I happened to be nearby and heard you and the princess had come. I hoped to be of some small help…"
+d019:
+  who: Rashid
+  en: "Thank you, Raymond!"
+d020:
+  who: Raymond
+  en: "Your Highness!"
+d021:
+  who: Rashid
+  en: "Don't worry, Raymond! We'll beat these orcs and save you!"
+d022:
+  who: Rashid
+  en: "Ah…"
+d023:
+  who: Rashid
+  en: "All right, we beat all the orcs!"

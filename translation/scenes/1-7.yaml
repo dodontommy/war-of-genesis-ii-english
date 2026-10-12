@@ -1,0 +1,110 @@
+# 1-7 · GS, Strider and Sara enter the Sulfur Cavern. GS gives the quick save / AI tutorial (shared
+# wording with 2-3), then Strider and Sara reminisce. [10:0] lines are said by whoever triggers them.
+obj:
+  who: objective
+  en: "Search the cave for traces of the Machina and the advance search party."
+d000:
+  who: Strider
+  en: "Quiet in here."
+d001:
+  who: Sara
+  en: "I've been through here plenty of times, but there was never anything unusual…"
+d002:
+  who: Sara
+  en: "Still, shall we go a little deeper?"
+d003:
+  who: GS
+  en: "As you know, a quick save made in battle is reset at the start of each new battle."
+d004:
+  who: GS
+  en: "So it can only be used within the same battle."
+d005:
+  who: GS
+  en: "Once the battle map changes, the last battle's quick save is gone. Keep that in mind."
+d006:
+  who: GS
+  en: "In caves, temples and the like, wiping out the enemy won't always clear the scenario."
+d007:
+  who: GS
+  en: "Sometimes you must reach a certain spot or carry out some other goal instead."
+d008:
+  who: GS
+  en: "Then, if all your units are set to AI, the turns keep passing and the screen shakes."
+d009:
+  who: GS
+  en: "That's the AI idling with no goal to pursue. When it happens, press the space bar."
+d010:
+  who: GS
+  en: "That brings back the PLAYER PHASE. Then switch off your units' AI."
+d011:
+  who: anyone
+  en: "This way. Let's head in along this passage."
+d012:
+  who: GS
+  en: "Hm? What's this?"
+d013:
+  who: Strider
+  en: "What is it?"
+d014:
+  who: GS
+  en: "Looks like footprints. They lead off to the right."
+d015:
+  who: Sara
+  en: "Really? Then let's follow them to the right."
+d016:
+  who: anyone
+  en: "This is…"
+d017:
+  who: Strider
+  en: "Gear of Bifrost's Royal Rangers. Could it be from the search party that went missing?"
+d018:
+  who: Sara
+  en: "Do you think something happened to them?"
+d019:
+  who: Strider
+  en: "Sara!"
+d020:
+  who: Sara
+  en: "Yes, Strider?"
+d021:
+  who: Strider
+  en: "It's been a while since we went on a mission together, hasn't it?"
+d022:
+  who: Sara
+  en: "Since I became captain of the Valkyries, it's been nothing but combat duty…"
+d023:
+  who: Strider
+  en: "Same here. Since I became the Grand Duke's aide, I've hardly done work like this."
+d024:
+  who: Strider
+  en: "Come to think of it, those were good times too."
+d025:
+  who: Strider
+  en: "The avalanche affair four years back, Duke Astral's rebellion six years back…"
+d026:
+  who: Sara
+  en: "And the way you cracked those cases is what caught the Grand Duke's eye."
+d027:
+  who: Sara
+  en: "Well, enough chatter. Let's help GS search the cave."
+d028:
+  who: Sara
+  en: "Oh, that reminds me… It's been ages since you were last in Bifrost, GS."
+d029:
+  who: GS
+  en: "I went rather far this time."
+d030:
+  who: GS
+  en: "All the way south to Mermanian. I've crossed nearly the whole of Antaria."
+d031:
+  who: Sara
+  en: "And? Did you find what you were looking for?"
+d032:
+  who: GS
+  en: "No. Still no one who recognizes me."
+d033:
+  who: GS
+  en: "We're not here to hunt bats."
+d034:
+  who: GS
+  en: "Let's keep looking for clues."

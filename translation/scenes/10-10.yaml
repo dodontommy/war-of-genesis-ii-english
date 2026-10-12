@@ -1,0 +1,13 @@
+# 10-10 · see the matching 9- scene (shared lines carry identical English).
+obj:
+  who: objective
+  en: "Destroy all enemy gunships"
+d000:
+  who: Locarno
+  en: "The enemy airship is closing in."
+d001:
+  who: Duran
+  en: "It can't be helped. We must launch our airship to meet it."
+d002:
+  who: Duran
+  en: "Our airship, the Rin Amadeo, is a small vessel, so it can only launch six flying craft."

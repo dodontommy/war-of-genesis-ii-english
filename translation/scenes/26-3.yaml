@@ -1,0 +1,110 @@
+# 26-3 · Kashtar ("little Curty"). Hanzo's report on GS and Rashid is dramatic irony (hazards.md): deadpan. [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos).
+# [111] Hanzo, [106] Kashtar (earnest loyalty to the Black Prince).
+obj:
+  who: objective
+  en: "Defeat Kashtar"
+d000:
+  who: Steiner
+  en: "Kashtar… A talent who may surpass Kals, posted to a place like this…"
+d001:
+  who: Hanzo
+  en: "Since Silver Arrow took Thunderdoom from him, he's been sent out here to suffer."
+d002:
+  who: Steiner
+  en: "Is Silver Arrow really that formidable?"
+d003:
+  who: Hanzo
+  en: "Unlike before, they're well organized now, and they've forged a strong alliance."
+d004:
+  who: Hanzo
+  en: "A man called GS was especially formidable."
+d005:
+  who: Hanzo
+  en: "After we defeated their regular army, this former ranger took command."
+d006:
+  who: Hanzo
+  en: "He dealt us heavy losses and turned around a war that should have ended in our victory."
+d007:
+  who: Hanzo
+  en: "A remarkable man."
+d008:
+  who: Steiner
+  en: "Hah, a man that formidable? I must meet him."
+d009:
+  who: Hanzo
+  en: "Unfortunately, he's missing at present."
+d010:
+  who: Steiner
+  en: "Why is that?"
+d011:
+  who: Hanzo
+  en: "Beradin lured him into a trap, but he broke through a triple Imperial cordon,"
+d012:
+  who: Hanzo
+  en: "and nothing has been heard of him since."
+d013:
+  who: Steiner
+  en: "A remarkable man indeed."
+d014:
+  who: Hanzo
+  en: "They also say Pendragon's heir, Prince Rashid, is no pushover."
+d015:
+  who: Hanzo
+  en: "Despite his youth, he has a gift for winning people's loyalty."
+d016:
+  who: Steiner
+  en: "A great deal has happened while I was gone."
+d017:
+  who: Hanzo
+  en: "Kashtar will know you the moment he crosses swords with you."
+d018:
+  who: Hanzo
+  en: "Do go easy on him."
+d019:
+  who: Steiner
+  en: "True. He learned the sword from me."
+d020:
+  who: Steiner
+  en: "Very well. Shall we see what my old pupil can do?"
+d021:
+  who: Kashtar
+  en: "Ugh… You are…"
+d022:
+  who: Kashtar
+  en: "It can't be……"
+d023:
+  who: Steiner
+  en: "Do you know me?"
+d024:
+  who: Kashtar
+  en: "This swordsmanship… Could it be…?"
+d025:
+  who: Steiner
+  en: "It's me. Little Curty!"
+d026:
+  who: Kashtar
+  en: "Curty…… my old name… It really is you, Your Highness."
+d027:
+  who: Kashtar
+  en: "At last… you've come back…!"
+d028:
+  who: Steiner
+  en: "Yes, I've come back."
+d029:
+  who: Steiner
+  en: "I know it's too late."
+d030:
+  who: Steiner
+  en: "But I mean to begin again. Will you follow me?"
+d031:
+  who: Kashtar
+  en: "I've been waiting."
+d032:
+  who: Kashtar
+  en: "I've dreamed of this day…… through all seven years since you vanished."
+d033:
+  who: Kashtar
+  en: "Who dares make trouble here?"
+d034:
+  who: Steiner
+  en: "Heh… First, see how you fare against my blade!"

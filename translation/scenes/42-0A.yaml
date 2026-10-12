@@ -1,0 +1,110 @@
+# 42-0A · The landing: Kun wavers and flees; Rashid takes on Irus. Speakers (global IDs): [103] Kun, [101] Irus (crude),
+# [1] Iolin, [2] Rashid, [18] Steiner (allied with Silver Arrow now; Rashid calls him "Crown Prince Steiner").
+obj:
+  who: objective
+  en: "Land on Storm Island"
+d000:
+  who: Kun
+  en: "Can we really hold them off with so few troops?"
+d001:
+  who: Irus
+  en: "Our job isn't to stop them landing. It's to buy time."
+d002:
+  who: Irus
+  en: "If we buy time for Lord Beradin to start that ship, we can all reach a new world."
+d003:
+  who: Kun
+  en: "But… what he said, that our world has to be destroyed… it bothers me."
+d004:
+  who: Irus
+  en: "What, still attached to this world?"
+d005:
+  who: Irus
+  en: "In the world Lord Beradin will lead us to, you'll know a joy this one never gave you."
+d006:
+  who: Irus
+  en: "You mustn't have the slightest doubt about Lord Beradin's word."
+d007:
+  who: Kun
+  en: "I know… His word is absolute…"
+d008:
+  who: Iolin
+  en: "Kun! You're still alive!"
+d009:
+  who: Kun
+  en: "Princess Iolin…"
+d010:
+  who: Iolin
+  en: "Why are you still on their side?"
+d011:
+  who: Iolin
+  en: "They aren't gods. They're devils trying to destroy the world!"
+d012:
+  who: Iolin
+  en: "It's not too late! Have you forgotten Cameo's teachings?"
+d013:
+  who: Kun
+  en: "You're right, Princess Iolin… But…"
+d014:
+  who: Kun
+  en: "…But… I'm not worthy of forgiveness, from my master or from you…"
+d015:
+  who: Kun
+  en: "I'm sorry… I'm so sorry… I've already…"
+d016:
+  who: Iolin
+  en: "Kun!"
+d017:
+  who: Rashid
+  en: "She's suffering…"
+d018:
+  who: Irus
+  en: "Damned wench! Running off alone the moment things get hard…!"
+d019:
+  who: Irus
+  en: "I'll wipe you all out myself!"
+d020:
+  who: Irus
+  en: "Come on!"
+d021:
+  who: Steiner
+  en: "A fine battle cry. I'll take you on, Irus!"
+d022:
+  who: Rashid
+  en: "No, Crown Prince Steiner. I'll face him."
+d023:
+  who: Rashid
+  en: "Our real opponents are our creators. Even you can't win unless you're at your best."
+d024:
+  who: Rashid
+  en: "Until you stop them, this is all I can do."
+d025:
+  who: Irus
+  en: "What! \"All I can do\"?"
+d026:
+  who: Irus
+  en: "You little brat, not even the Black Prince, and you make light of me?"
+d027:
+  who: Irus
+  en: "I won't lose to the likes of you, at least!"
+d028:
+  who: Rashid
+  en: "We'll see. Now, then!"
+d029:
+  who: Irus
+  en: "Heh heh… You're strong. Strong indeed."
+d030:
+  who: Irus
+  en: "If I keep this up, I'll get myself killed."
+d031:
+  who: Irus
+  en: "Lord Beradin, have I bought you enough time?"
+d032:
+  who: Steiner
+  en: "So it was to buy time, after all."
+d033:
+  who: Rashid
+  en: "Quickly, to the Sealed Land!!"
+d034:
+  who: Irus
+  en: "Vermin! Meet your end along with this world!"

@@ -1,0 +1,174 @@
+# 16-2A · The pyramid's summit: "the ultimate mastery of arms"; Balisada chooses Rashid; Crow won't join ("I will not walk
+# ahead of you"). Speakers (global IDs): [48] Crow, [2] Rashid. Rashid calls him 형님 throughout; English uses the
+# name (style.md).
+obj:
+  who: objective
+  en: "Go to where Crow is waiting"
+d000:
+  who: Crow
+  en: "Now, this is the final stage of your training."
+d001:
+  who: Crow
+  en: "I'll be waiting at the end."
+d002:
+  who: Crow
+  en: "Come, Rashid!"
+d003:
+  who: Rashid
+  en: "Is this finally the last trial…?"
+d004:
+  who: Crow
+  en: "Yes… Well done."
+d005:
+  who: Crow
+  en: "I've taught you all I can, and I believe you've learned it well."
+d006:
+  who: Crow
+  en: "But don't think this alone will let you achieve everything you want."
+d007:
+  who: Crow
+  en: "Neither you nor I have yet attained the ultimate mastery of arms."
+d008:
+  who: Crow
+  en: "But someday you will meet one who has."
+d009:
+  who: Crow
+  en: "And before that day comes, you must surpass him."
+d010:
+  who: Crow
+  en: "If you meet him and can defeat him, then you will conquer the continent."
+d011:
+  who: Crow
+  en: "You… You can do it, Rashid Pendragon."
+d012:
+  who: Rashid
+  en: "The ultimate mastery of arms… I will not forget."
+d013:
+  who: Crow
+  en: "And one last thing… Don't grow proud for having beaten him."
+d014:
+  who: Crow
+  en: "After that, the true battle…"
+d015:
+  who: Crow
+  en: "…an endless struggle with yourself, to carry on Antaria's history and legend, will begin."
+d016:
+  who: Rashid
+  en: "If it's a fight for everyone's sake, I'll overcome any hardship."
+d017:
+  who: Crow
+  en: "That's all I can tell you."
+d018:
+  who: Crow
+  en: "And… take this sword."
+d019:
+  who: Rashid
+  en: "But that's your…"
+d020:
+  who: Crow
+  en: "It's only a test. Take hold of it; don't worry."
+d021:
+  who: Rashid
+  en: "Th… this is…!"
+d022:
+  who: Crow
+  en: "The sword has answered your heart. It has chosen you."
+d023:
+  who: Crow
+  en: "In other words, it has accepted you as its new master."
+d024:
+  who: Crow
+  en: "Now, call the sword by its name."
+d025:
+  who: Rashid
+  en: "Ba… li… sa… da… Balisada!! So you're Balisada!"
+d026:
+  who: Crow
+  en: "Yes. The sword is Balisada. It revealed its own name to you."
+d027:
+  who: Crow
+  en: "A sacred treasure of the royal house of Pendragon, handed down for thousands of years."
+d028:
+  who: Crow
+  en: "It has only come back to you, its rightful master. Nothing surprising about that."
+d029:
+  who: Rashid
+  en: "Crow, how did you come to have this sword…?"
+d030:
+  who: Crow
+  en: "The sword wanted me when I needed it… so I wielded it."
+d031:
+  who: Crow
+  en: "That is all…"
+d032:
+  who: Crow
+  en: "I no longer need the sword, and it seems to sense that too."
+d033:
+  who: Crow
+  en: "That's why it could choose you as its new master."
+d034:
+  who: Crow
+  en: "And now, it seems you need that sword more than ever."
+d035:
+  who: Rashid
+  en: "Crow…"
+d036:
+  who: Crow
+  en: "You won't need my help anymore."
+d037:
+  who: Crow
+  en: "I'll go my way, and you go yours."
+d038:
+  who: Rashid
+  en: "Wait!"
+d039:
+  who: Crow
+  en: "Hm…?"
+d040:
+  who: Rashid
+  en: "Please help me… no, help Silver Arrow, if only for a while."
+d041:
+  who: Rashid
+  en: "Someone like you… could be a great help to us."
+d042:
+  who: Crow
+  en: "I do not wish to speak of fate… But that is your task."
+d043:
+  who: Crow
+  en: "I will not walk ahead of you."
+d044:
+  who: Crow
+  en: "I taught you only so you'd gain a little sooner the strength you'd have found someday."
+d045:
+  who: Crow
+  en: "Nothing more."
+d046:
+  who: Crow
+  en: "Believe in yourself. Your strength is more than swords or magic…"
+d047:
+  who: Crow
+  en: "It is a strength neither your brothers nor the kings of other nations possess."
+d048:
+  who: Crow
+  en: "…the strength to save Antaria as it heads toward ruin…"
+d049:
+  who: Crow
+  en: "Now, this is truly farewell. I hope we meet again someday."
+d050:
+  who: Rashid
+  en: "Crow…"
+d051:
+  who: Crow
+  en: "You're making me angry…!"
+d052:
+  who: Crow
+  en: "Rashid… Still too much for you…?"
+d053:
+  who: Crow
+  en: "After coming all this way…"
+d054:
+  who: Rashid
+  en: "Are the enemies wiped out?"
+d055:
+  who: Crow
+  en: "Come over here, Rashid."

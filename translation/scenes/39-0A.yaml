@@ -1,0 +1,59 @@
+# 39-0A · Bernstein leaves Thunderdoom ("a bond of friendship"). Speakers (global IDs): [2] Rashid, [113] Bernstein,
+# [49] Robin, [1] Iolin (해라체 to Rashid).
+d000:
+  who: Rashid
+  en: "Do you really mean to leave?"
+d001:
+  who: Bernstein
+  en: "At a time like this… I'm truly sorry."
+d002:
+  who: Bernstein
+  en: "But there's a bond of friendship I must honor. I have no choice."
+d003:
+  who: Robin
+  en: "Hmph! First Alcion leaves, and now you… Is the war already lost, then?"
+d004:
+  who: Rashid
+  en: "Robin! Watch your tongue!"
+d005:
+  who: Iolin
+  en: "He was never one of Silver Arrow. We should be grateful he fought for us this long."
+d006:
+  who: Iolin
+  en: "Rashid! In the end, our country is ours to defend."
+d007:
+  who: Iolin
+  en: "It's shameful to lean on others."
+d008:
+  who: Rashid
+  en: "That's true. I won't hold you back, Lord Bernstein, but the fortress is surrounded,"
+d009:
+  who: Rashid
+  en: "so getting out won't be easy."
+d010:
+  who: Bernstein
+  en: "Don't worry about that. I have my own ways."
+d011:
+  who: Bernstein
+  en: "And don't worry too much."
+d012:
+  who: Bernstein
+  en: "And what of the Phantom Corps the rumors speak of?"
+d013:
+  who: Rashid
+  en: "You mean GS?"
+d014:
+  who: Bernstein
+  en: "Exactly."
+d015:
+  who: Robin
+  en: "I looked into that rumor closely, and there was nothing to it."
+d016:
+  who: Robin
+  en: "GS is probably……"
+d017:
+  who: Rashid
+  en: "Don't say that, Robin! GS is alive somewhere, I know it."
+d018:
+  who: Bernstein
+  en: "Well then, I'll take my leave…… I look forward to seeing you all again before long."

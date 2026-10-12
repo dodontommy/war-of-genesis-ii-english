@@ -1,0 +1,62 @@
+# 13-8 · Kashtar catches up with Robel, then holds off Silver Arrow alone and challenges Iolin; Robel slips away.
+# Speakers (global IDs): [105] Robel, [106] Kashtar, [1] Iolin; [2:6] an Imperial soldier.
+d000:
+  who: Robel
+  en: "Phew, my head's still on my shoulders."
+d001:
+  who: Imperial
+  en: "What on earth happened? We ran without even putting up a proper fight!"
+d002:
+  who: Robel
+  en: "It wasn't running away! It was a tactical retreat!"
+d003:
+  who: Kashtar
+  en: "Robel! Why didn't you strike Silver Arrow's rear?"
+d004:
+  who: Robel
+  en: "Gah, you're alive!"
+d005:
+  who: Kashtar
+  en: "Thanks to you ignoring the plan, I've been miserably beaten and sent running!"
+d006:
+  who: Kashtar
+  en: "Your cowardice cut off our retreat, and countless men were lost!"
+d007:
+  who: Kashtar
+  en: "That's how you got by in Pendragon too, isn't it?"
+d008:
+  who: Kashtar
+  en: "Well? Are you ready to face what's coming?"
+d009:
+  who: Iolin
+  en: "There are still enemies left. Let's go after them, quickly."
+d010:
+  who: Kashtar
+  en: "What, hunting down stragglers already?"
+d011:
+  who: Kashtar
+  en: "Just like the Goddess of Vengeance."
+d012:
+  who: Kashtar
+  en: "I'll hold them off and buy you time. You lot, take this traitor and fall back for now!"
+d013:
+  who: Imperial
+  en: "Yes, sir!"
+d014:
+  who: Kashtar
+  en: "Very well! Princess Iolin!"
+d015:
+  who: Kashtar
+  en: "Will you cross swords with me?"
+d016:
+  who: Robel
+  en: "Heh heh… Now's my chance!"
+d017:
+  who: Imperial
+  en: "Don't move! That's an order!"
+d018:
+  who: Robel
+  en: "Hyah!"
+d019:
+  who: Robel
+  en: "Well, I'll be off, then!"

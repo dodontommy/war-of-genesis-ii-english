@@ -1,0 +1,23 @@
+# 6-7A · Hanzo leaves men to harry the pursuers; Landam thinks of Gungnir. Speakers (global IDs):
+# [111] Hanzo, [22] Landam; [2:24] an Imperial soldier; [10:0] whoever triggers the event.
+d000:
+  who: Hanzo
+  en: "You men, stay here and throw the pursuers into confusion!"
+d001:
+  who: Imperial soldier
+  en: "Yes, sir."
+d002:
+  who: Hanzo
+  en: "Now then, shall I go find the Destroyer Statue?"
+d003:
+  who: Landam
+  en: "I've heard that somewhere in this dungeon lies Gungnir, which holds the power of the shark…"
+d004:
+  who: Landam
+  en: "If Gungnir were mine, I could gain a new power."
+d005:
+  who: anyone
+  en: "Look out, an Imperial assassin!"
+d006:
+  who: anyone
+  en: "Hurry, on to the next level!"

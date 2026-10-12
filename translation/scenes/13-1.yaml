@@ -1,0 +1,19 @@
+# 13-1 · The river crossing into Pendragon. Speakers (global IDs): [1] Iolin, [3] Duran.
+obj:
+  who: objective
+  en: "Defeat the enemy commander, the Lich"
+d000:
+  who: Iolin
+  en: "Once we cross this river, we're in Pendragon."
+d001:
+  who: Duran
+  en: "We must break through the defenses here to clear the way into Pendragon."
+d002:
+  who: Iolin
+  en: "We've beaten their commander. Let's get the army across, quickly!"
+d003:
+  who: Duran
+  en: "The enemy's defense force has been wiped out."
+d004:
+  who: Iolin
+  en: "All forces, advance on Pendragon!"

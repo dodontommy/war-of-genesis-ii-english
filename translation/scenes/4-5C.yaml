@@ -1,0 +1,68 @@
+# 4-5C · The last wave. Rashid runs out; GS covers him; Iolin's nightmare.
+# Speakers (global IDs): [18] GS, [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno.
+d000:
+  who: Locarno
+  en: "More of them?"
+d001:
+  who: Rashid
+  en: "I can't stand it anymore! Please, stop!"
+d002:
+  who: Rashid
+  en: "Just go away!"
+d003:
+  who: Iolin
+  en: "Rashid, no!"
+d004:
+  who: Duran
+  en: "Your Highness!"
+d005:
+  who: GS
+  en: "The rest of you, hold formation!"
+d006:
+  who: GS
+  en: "Your Highness! Get back into the fortress!"
+d007:
+  who: Iolin
+  en: "Rashid…"
+d008:
+  who: Rashid
+  en: "Sis… I'm sorry…"
+d009:
+  who: Iolin
+  en: "Rashid! Never do that again!"
+d010:
+  who: Iolin
+  en: "When you ran out just now, I relived the nightmare of that day…"
+d011:
+  who: Iolin
+  en: "I can't lose family again…"
+d012:
+  who: Iolin
+  en: "Listen to your sister, Rashid!"
+d013:
+  who: Rashid
+  en: "Sis…"
+d014:
+  who: GS
+  en: "That must have cost the Kelifers dearly too. They'll have trouble attacking again for a while."
+d015:
+  who: Duran
+  en: "Then now is our chance to escape?"
+d016:
+  who: GS
+  en: "Yes. Let's slip out of here and head east, to the village of the Laika."
+d017:
+  who: GS
+  en: "They're a peaceful tribe. That's where we should go."
+d018:
+  who: Locarno
+  en: "Can we trust barbarians?"
+d019:
+  who: GS
+  en: "Four years ago, passing through here, I saved the Laika chief from danger."
+d020:
+  who: GS
+  en: "So we trust each other well enough."
+d021:
+  who: Iolin
+  en: "Then let's head there for now."

@@ -1,0 +1,62 @@
+# 23-3 · The Imperial fortress in Curtis; Arcia, rescued from execution by Ariana, joins the attack. Speakers (global
+# IDs): [2] Rashid, [18] GS, [102] Diablo, [75] Ariana, [72] Arcia.
+obj:
+  who: objective
+  en: "Destroy the Imperial fortress in Curtis!"
+d000:
+  who: Rashid
+  en: "They've set up an Imperial fortress here again."
+d001:
+  who: GS
+  en: "War after war is turning Curtis into scorched earth."
+d002:
+  who: GS
+  en: "This war has to end soon…"
+d003:
+  who: Diablo
+  en: "Heh heh heh… Pendragon's remnants? What on earth is Kun doing?"
+d004:
+  who: Ariana
+  en: "It's Silver Arrow, just as I thought."
+d005:
+  who: Arcia
+  en: "We can't fall behind either. Let's hit them from both sides."
+d006:
+  who: Ariana
+  en: "Right. We can't leave our country's independence in someone else's hands!"
+d007:
+  who: Rashid
+  en: "Ah, Arcia!"
+d008:
+  who: Arcia
+  en: "It's been a long time, Your Highness!"
+d009:
+  who: Rashid
+  en: "How did you get here…!"
+d010:
+  who: Rashid
+  en: "Do you have any news of the others?"
+d011:
+  who: Arcia
+  en: "I was taken prisoner with the others, and as they took me to Curtis for a public execution,"
+d012:
+  who: Arcia
+  en: "Ariana rescued me."
+d013:
+  who: GS
+  en: "Iolin… Do you know what became of Her Majesty Iolin?"
+d014:
+  who: Arcia
+  en: "I'm not sure… but I think I heard she was taken to the Empire."
+d015:
+  who: Diablo
+  en: "Heh heh heh. I'll send you all to hell!"
+d016:
+  who: Diablo
+  en: "Ugh…… But the curse of the Dark Gods will fall on you too."
+d017:
+  who: GS
+  en: "He got away."
+d018:
+  who: Rashid
+  en: "Let all the fleeing stragglers go, and concentrate on taking the fortress."

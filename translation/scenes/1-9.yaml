@@ -1,0 +1,40 @@
+# 1-9 · Leaving the cave, the three are ambushed by Imperial assassins.
+obj:
+  who: objective
+  en: "Escape the cave"
+d000:
+  who: GS
+  en: "I've got a bad feeling about this…"
+d001:
+  who: Strider
+  en: "Don't tell me these are…!"
+d002:
+  who: Sara
+  en: "The Empire's dark assassins!"
+d003:
+  who: Sara
+  en: "They're extremely fast. Be careful."
+d004:
+  who: Strider
+  en: "Damn. They mean to silence us."
+d005:
+  who: GS
+  en: "Let's get out of here."
+d006:
+  who: anyone
+  en: "Ambush!"
+d007:
+  who: GS
+  en: "Those Imperials…"
+d008:
+  who: Strider
+  en: "Whew. That makes it even clearer this is the Empire's work."
+d009:
+  who: Strider
+  en: "The elders and the other rangers must have died at their hands."
+d010:
+  who: GS
+  en: "Let's hurry back to Bifrost Palace. It's too dangerous to linger here."
+d011:
+  who: Sara
+  en: "First we have to get out of this cave."

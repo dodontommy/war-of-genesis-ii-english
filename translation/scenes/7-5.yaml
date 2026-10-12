@@ -1,0 +1,69 @@
+# 7-5 · Curtis: resistance fighters surrounded by Imperial troops. GS and Landam's second introduction
+# (see 6-4; it must survive either order). Speakers (global IDs): [18] GS, [2] Rashid, [3] Duran, [22] Landam;
+# [1:1], [1:2] resistance fighters; [2:8] the Imperial officer; [11:0] whichever resistance fighter is reached.
+obj:
+  who: objective
+  en: "Rescue the resistance fighters surrounded by Imperial troops"
+d000:
+  who: Imperial officer
+  en: "Heh. Still won't surrender, even now? You rebel scum!"
+d001:
+  who: resistance fighter
+  en: "Even if you wipe out every last one of us, the Resistance will fight to the end!"
+d002:
+  who: Imperial officer
+  en: "Is that so? Then die, as you wish!"
+d003:
+  who: Rashid
+  en: "Imperial troops!"
+d004:
+  who: GS
+  en: "Hurry! We must help the Resistance!"
+d005:
+  who: GS
+  en: "By the way, we never got a proper introduction."
+d006:
+  who: Landam
+  en: "Heh. I heard you helped the princess out last time."
+d007:
+  who: Duran
+  en: "Landam is captain of the Dagal Mercenaries. You'd do well to get to know him."
+d008:
+  who: GS
+  en: "I look forward to working with you."
+d009:
+  who: Rashid
+  en: "We'll help you!"
+d010:
+  who: resistance fighter
+  en: "Ah, yes…! Thank you."
+d011:
+  who: GS
+  en: "We've beaten all the Imperials. Are you all right over there?"
+d012:
+  who: resistance fighter
+  en: "Yes, thanks to you we're alive. Thank you so much."
+d013:
+  who: resistance fighter
+  en: "But are you, by any chance… from Dagal…?"
+d014:
+  who: Rashid
+  en: "Yes. We're the Pendragon knights from Dagal."
+d015:
+  who: resistance fighter
+  en: "Thank goodness."
+d016:
+  who: resistance fighter
+  en: "General Arcia sent us out to meet you."
+d017:
+  who: Duran
+  en: "Is that so? Just as I thought… Then where is General Arcia now?"
+d018:
+  who: resistance fighter
+  en: "We'll take you to him."
+d019:
+  who: GS
+  en: "No…! I didn't even have time to act…!"
+d020:
+  who: GS
+  en: "I can't fall in a place like this…"

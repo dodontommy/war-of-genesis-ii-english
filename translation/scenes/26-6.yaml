@@ -1,0 +1,86 @@
+# 26-6 · Irus uses Vishnu as bait. Irus's "I've seen your face somewhere" is dramatic irony (hazards.md): deadpan. [18] is Steiner, the Black Prince (imperious; 자네/하게체 to his officers, 하오체 to Deimos).
+# [101] Irus (crude), [1:1] Vishnu (retired sage, sharp-tongued), [111] Hanzo.
+obj:
+  who: objective
+  en: "Defeat Irus and persuade Vishnu"
+d000:
+  who: Irus
+  en: "Heh heh heh, conspiring with a traitor who dares pass himself off as the Black Prince!"
+d001:
+  who: Vishnu
+  en: "An ambush, with me as the bait?"
+d002:
+  who: Vishnu
+  en: "But are these forces enough to face the Black Prince?"
+d003:
+  who: Irus
+  en: "If he's the real thing, maybe. But if he's a fake, I'm enough on my own."
+d004:
+  who: Vishnu
+  en: "Fool. If the Black Prince were a fake, do you think Beradin would have sent you?"
+d005:
+  who: Vishnu
+  en: "And if he's real, do you think you could stand against him?"
+d006:
+  who: Irus
+  en: "Haha, even if he is the Black Prince, can he withstand my Lightning Purgatory?"
+d007:
+  who: Hanzo
+  en: "It looks like we've found Vishnu."
+d008:
+  who: Steiner
+  en: "Good. Let's see what Irus can do."
+d009:
+  who: Irus
+  en: "D… damn…! Beating me… You'll pay for this, you fake Black Prince!"
+d010:
+  who: Steiner
+  en: "Not bad!"
+d011:
+  who: Steiner
+  en: "Quite strong…"
+d012:
+  who: Steiner
+  en: "A witless bear who knows only how to attack."
+d013:
+  who: Irus
+  en: "So you're the fake Black Prince! Real or not, you'll die by my hand,"
+d014:
+  who: Irus
+  en: "so at least I'll know how it feels to cut down the Black Prince."
+d015:
+  who: Irus
+  en: "Say… I've seen your face somewhere before…?"
+d016:
+  who: Irus
+  en: "Are you some wandering swindler who makes a living off this scam?"
+d017:
+  who: Steiner
+  en: "Enough of your nonsense. Keep your mind on the fight."
+d018:
+  who: Irus
+  en: "What? You dare look down on me!"
+d019:
+  who: Irus
+  en: "I'll kill you right here! Taste my Lightning Purgatory!"
+d020:
+  who: Steiner
+  en: "I'll take whatever you've got!"
+d021:
+  who: Vishnu
+  en: "Hmm… Your Highness…"
+d022:
+  who: Vishnu
+  en: "All this, too… must be karma……"
+d023:
+  who: Steiner
+  en: "Of course. But that is past. What matters is that your life in seclusion is over."
+d024:
+  who: Vishnu
+  en: "That much is true."
+d025:
+  who: Steiner
+  en: "Very well. You needn't help me right now."
+d026:
+  who: Steiner
+  en: "But if you ever change your mind, fight for me. Until then, I'll protect you."

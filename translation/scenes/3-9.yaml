@@ -1,0 +1,37 @@
+# 3-9 · The blizzard before the cave to Dagal (see 4-9).
+d000:
+  who: GS
+  en: "The cave to Dagal is just ahead."
+d001:
+  who: Iolin
+  en: "What a blizzard."
+d002:
+  who: GS
+  en: "The blizzard is bitter, but it'll be bearable once we're inside the cave."
+d003:
+  who: Locarno
+  en: "Now what?!"
+d004:
+  who: GS
+  en: "So it's come at last. The Kelifers here will keep coming until every last one is dead."
+d005:
+  who: Locarno
+  en: "Damn it! If that's what they want, I'll wipe them out!"
+d006:
+  who: GS
+  en: "It's too late now, but you show no sign of remorse."
+d007:
+  who: Locarno
+  en: "I did nothing wrong! Their ways are strange, and you blame it all on me!"
+d008:
+  who: Iolin
+  en: "Pull yourselves together! What good will fighting among ourselves do?"
+d009:
+  who: Iolin
+  en: "Everyone, focus! Let's break through their encirclement!"
+d010:
+  who: GS
+  en: "Come, let's press on."
+d011:
+  who: Rashid
+  en: "We're spilling too much blood on this land."

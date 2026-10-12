@@ -1,0 +1,32 @@
+# 43-4 · Inside the Odyssey: Grimas of the Destroyer Gods. d006 is the locked "After coming all this way…". Speaker:
+# [18] Steiner.
+obj:
+  who: objective
+  en: "Defeat the Grimas"
+d000:
+  who: Steiner
+  en: "So this is inside the Odyssey… It feels different from Heaven's Castle."
+d001:
+  who: Steiner
+  en: "Beradin, where are you?"
+d002:
+  who: Steiner
+  en: "I've no time to waste. If I don't find Beradin soon…"
+d003:
+  who: Steiner
+  en: "A passage…?"
+d004:
+  who: Steiner
+  en: "What are these…?"
+d005:
+  who: Steiner
+  en: "Have the Destroyer Gods come back to life?"
+d006:
+  who: Steiner
+  en: "After coming all this way…"
+d007:
+  who: Steiner
+  en: "Have I beaten all the Destroyer Gods?"
+d008:
+  who: Steiner
+  en: "I must find the passage quickly."

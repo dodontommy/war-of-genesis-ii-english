@@ -1,0 +1,7 @@
+# 22-2B · The second sealed temple. Speaker: [10:0] whoever.
+obj:
+  who: objective
+  en: "Find the Temple of the Seal"
+d000:
+  who: anyone
+  en: "Let's go down this way."

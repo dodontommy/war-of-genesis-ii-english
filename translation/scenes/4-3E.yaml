@@ -1,0 +1,16 @@
+# 4-3E · cave room: the slimes' nest.
+d000:
+  who: GS
+  en: "This seems to be the slimes' main breeding ground."
+d001:
+  who: GS
+  en: "This isn't the way. Let's get out of here quickly."
+d002:
+  who: Iolin
+  en: "Let's do as GS says and get out of here."
+d003:
+  who: GS
+  en: "Ah… My mistake has doomed everyone…"
+d004:
+  who: Locarno
+  en: "Hey! If you go down in a place like this, what are we supposed to do?!"

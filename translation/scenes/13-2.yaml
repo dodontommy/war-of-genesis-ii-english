@@ -1,0 +1,29 @@
+# 13-2 · The Empire's new airship, the Kerberos, and its gunships. Speakers (global IDs): [1] Iolin, [3] Duran,
+# [2] Rashid.
+obj:
+  who: objective
+  en: "Destroy all enemy gunships"
+d000:
+  who: Iolin
+  en: "A new Imperial airship."
+d001:
+  who: Duran
+  en: "If our spy's report is right, that will be the Kerberos, the Empire's newest airship."
+d002:
+  who: Duran
+  en: "From the airship's size, it must be carrying a good many gunships."
+d003:
+  who: Iolin
+  en: "With only our Rin Amadeo, it won't be easy to gain the upper hand in a large air battle."
+d004:
+  who: Iolin
+  en: "We need a successor of our own, and soon…"
+d005:
+  who: Duran
+  en: "The Lord of Liberia II, now under construction, won't be finished until next year."
+d006:
+  who: Rashid
+  en: "A second Liberia?"
+d007:
+  who: Duran
+  en: "Yes. The successor to the Liberia, the kingdom's finest airship, lost in the last war."

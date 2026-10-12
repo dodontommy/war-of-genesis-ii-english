@@ -1,0 +1,68 @@
+# 16-1 · First training: desert scorpions measure Rashid's swordsmanship. Speakers (global IDs): [48] Crow, [2] Rashid.
+# d019-d021 are the failure branch.
+d000:
+  who: Crow
+  en: "Good. This place will do."
+d001:
+  who: Crow
+  en: "Shall we begin your first lesson, then?"
+d002:
+  who: Rashid
+  en: "All right. What do I have to do?"
+d003:
+  who: Crow
+  en: "First, let's see what you've got as a swordsman."
+d004:
+  who: Rashid
+  en: "I don't have any special talent… not beside swordsmen like you or Duran…"
+d005:
+  who: Crow
+  en: "Heh. Duran Rembrandt? A fine knight, certainly, but no great swordsman."
+d006:
+  who: Crow
+  en: "A prince of Pendragon shouldn't measure himself against that. His swordsmanship is poor."
+d007:
+  who: Rashid
+  en: "Please don't insult Duran! He's been a true benefactor to the house of Pendragon!"
+d008:
+  who: Crow
+  en: "Hm… Very well. I take back \"poor swordsman.\""
+d009:
+  who: Crow
+  en: "But you'll soon see that his skill with a sword falls short of his experience."
+d010:
+  who: Crow
+  en: "You could reach his level within a month. Now, let's begin!"
+d011:
+  who: Crow
+  en: "Those desert scorpions will be the measure of your skill."
+d012:
+  who: Crow
+  en: "Here, take this sword and fight the scorpions with it."
+d013:
+  who: Crow
+  en: "Now, begin!"
+d014:
+  who: Crow
+  en: "Here, take this sword."
+d015:
+  who: Crow
+  en: "Good. You haven't picked up any bad habits with the sword, so you'll improve quickly."
+d016:
+  who: Crow
+  en: "But the training from here on won't be a simple test like today's. It'll be hard."
+d017:
+  who: Rashid
+  en: "That's fine. I'll endure any training, however hard!"
+d018:
+  who: Crow
+  en: "Now, from tomorrow, the real training begins."
+d019:
+  who: Crow
+  en: "Hm… It won't do if you can't overcome even this…"
+d020:
+  who: Crow
+  en: "Rashid… I hope you'll surpass me one day."
+d021:
+  who: Crow
+  en: "First, let's see to those wounds…"

@@ -1,0 +1,7 @@
+# 9-5 · The passage under the fortress. Speakers: [113] the guide; [10:0] whoever triggers the event.
+d000:
+  who: guide
+  en: "The northeastern exit leads beneath the Imperial fortress."
+d001:
+  who: anyone
+  en: "Come, let's get out of here!"

@@ -1,0 +1,43 @@
+# 3-3_GS · GS alone after leaving the party; he looks for roach weed.
+d000:
+  who: GS
+  en: "Just as I expected… knights full of self-importance and bluster…"
+d001:
+  who: GS
+  en: "I was wrong to accept the contract in the first place…"
+d002:
+  who: GS
+  en: "But… the princess and the prince were sincere, at least."
+d003:
+  who: GS
+  en: "What am I doing?"
+d004:
+  who: GS
+  en: "They know nothing of Basi slimes. Left alone, they'll surely end up as slime fodder…"
+d005:
+  who: GS
+  en: "I can't leave them like this."
+d006:
+  who: GS
+  en: "There must be roach weed somewhere in this cave."
+d007:
+  who: GS
+  en: "Roach weed should undo what the Basi slimes do to them."
+d008:
+  who: GS
+  en: "Roach weed grows in damp, dark places…"
+d009:
+  who: GS
+  en: "Roach weed and slimes can't abide each other, so there are no slimes near it."
+d010:
+  who: GS
+  en: "So I need to find a place with no slimes."
+d011:
+  who: GS
+  en: "Now, let's hurry back and help them."
+d012:
+  who: GS
+  en: "Found it! This is roach weed."
+d013:
+  who: GS
+  en: "Without roach weed, I can't help them."

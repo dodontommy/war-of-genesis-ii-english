@@ -1,0 +1,41 @@
+# 6-7 · The Temple of the Sun, lower floors. Hanzo has gone ahead. Speakers (global IDs): [1] Iolin,
+# [2] Rashid, [3] Duran; [2:5] and [2:17] are Imperial soldiers.
+obj:
+  who: objective
+  en: "Stop the Imperial troops from seizing the Destroyer Statue in the Temple of the Sun"
+d000:
+  who: Imperial soldier
+  en: "Where's Lord Hanzo?"
+d001:
+  who: Imperial soldier
+  en: "He seems to have gone up already."
+d002:
+  who: Imperial soldier
+  en: "Then we just wait here for the Silver Arrow lot."
+d003:
+  who: Imperial soldier
+  en: "Even so, the spirits here are no pushovers."
+d004:
+  who: Imperial soldier
+  en: "It can't be helped. We'll destroy the spirits first, then set the ambush."
+d005:
+  who: Rashid
+  en: "Imperial troops."
+d006:
+  who: Iolin
+  en: "So the Temple of the Sun was their target after all."
+d007:
+  who: Duran
+  en: "The skeletons here can be beaten with the healing spell Turn Undead, or with silver weapons."
+d008:
+  who: Rashid
+  en: "Silver weapons? You mean like a Silver Sword?"
+d009:
+  who: Duran
+  en: "Her Highness's Excalibur counts as well."
+d010:
+  who: anyone
+  en: "Come, this way! After the Imperials!"
+d011:
+  who: Iolin
+  en: "We seem to have wiped out the Imperials here. On to the next level, quickly."

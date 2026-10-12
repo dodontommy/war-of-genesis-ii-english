@@ -1,0 +1,50 @@
+# 4-5A · The first wave. Speakers (global IDs): [18] GS, [1] Iolin, [3] Duran, [4] Locarno,
+# [5] Michael.
+obj:
+  who: objective
+  en: "Hold off the Kelifers' waves of attack"
+d000:
+  who: Duran
+  en: "Just as I expected, they're converging here."
+d001:
+  who: Michael
+  en: "The fortress gate will be our key point of defense."
+d002:
+  who: Michael
+  en: "They seem to outnumber us. The standard tactic is to fight where the ground is narrow."
+d003:
+  who: Iolin
+  en: "Michael, support Duran, Locarno and me. We'll hold them off."
+d004:
+  who: Iolin
+  en: "If we fall in a place like this… the restoration of Pendragon will come to nothing…"
+d005:
+  who: Locarno
+  en: "These brutes hit hard enough, but their defense is pathetic!"
+d006:
+  who: GS
+  en: "Do you really think so?"
+d007:
+  who: Locarno
+  en: "Anyway, we've beaten them all. Let's get out of here."
+d008:
+  who: GS
+  en: "Please wait. We can't be sure the Kelifers' assault is over."
+d009:
+  who: GS
+  en: "Better to wait a while before we move."
+d010:
+  who: Iolin
+  en: "You mean they'll attack in waves?"
+d011:
+  who: Iolin
+  en: "Barbarians, using such tactics?"
+d012:
+  who: GS
+  en: "In close combat, few tactics are as battle-tested as the Kelifers'."
+d013:
+  who: Duran
+  en: "Either way, we can't let our guard down."
+d014:
+  who: Duran
+  en: "I think we'd best do as he says and wait a while."

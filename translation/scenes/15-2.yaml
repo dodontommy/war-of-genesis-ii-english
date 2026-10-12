@@ -1,0 +1,87 @@
+# 15-2 · Kasim fakes a retreat to lure Prince Dykers away from the army. Speakers (global IDs): [115] Kasim
+# (mock-courteous, paternal to his men), [116] Maetro, [117] Aznim, [91] Dykers (hot-blooded; 하오체 to
+# Iolin), [1] Iolin, [3] Duran, [2] Rashid.
+obj:
+  who: objective
+  en: "Defeat the enemy commander, Kasim"
+d000:
+  who: Kasim
+  en: "So Silver Arrow's lot have marched right into our land…"
+d001:
+  who: Kasim
+  en: "What on earth are those famous Four Heavenly Kings doing…!"
+d002:
+  who: Aznim
+  en: "We've set up a defensive formation, at least, but…"
+d003:
+  who: Kasim
+  en: "Hmm… Good. I have an idea."
+d004:
+  who: Kasim
+  en: "We'll fight a little, then fall back and lure them after us."
+d005:
+  who: Kasim
+  en: "Splitting them up comes first. After that, have the second wave stand ready."
+d006:
+  who: Dykers
+  en: "What are you whispering about over there! Don't you mean to fight?"
+d007:
+  who: Dykers
+  en: "If you're too scared to attack, I'll come at you first!"
+d008:
+  who: Kasim
+  en: "Who is that man?"
+d009:
+  who: Maetro
+  en: "That would be Prince Dykers, said to be Dagal's greatest Genocider."
+d010:
+  who: Aznim
+  en: "They say he's never lost a fight, even one against many."
+d011:
+  who: Kasim
+  en: "Hmm… Is that so. Of course… a prince of Dagal must carry real weight in Silver Arrow too."
+d012:
+  who: Aznim
+  en: "Most likely."
+d013:
+  who: Kasim
+  en: "Good… Then our first target is him!"
+d014:
+  who: Dykers
+  en: "Prepare yourself, Imperial dog!"
+d015:
+  who: Kasim
+  en: "A dangerous one indeed! But that only makes him the best first target."
+d016:
+  who: Kasim
+  en: "Now, deploy as planned!"
+d017:
+  who: Kasim
+  en: "Hmm, he's quite strong. Well, that's enough for today. Until next time!"
+d018:
+  who: Dykers
+  en: "Cowards!"
+d019:
+  who: Dykers
+  en: "Princess Iolin! I'll hunt them down and kill them!"
+d020:
+  who: Iolin
+  en: "Wait! It may be an enemy trap."
+d021:
+  who: Dykers
+  en: "Trap? What trap! I'll bring you his head!"
+d022:
+  who: Dykers
+  en: "Any warrior who'll take Kasim's head with me, follow me!"
+d023:
+  who: Duran
+  en: "Lord Dykers is taking his warriors with him…"
+d024:
+  who: Rashid
+  en: "I have a bad feeling about this. We have to stop Lord Dykers!"
+d025:
+  who: Kasim
+  en: "Heh heh heh…! Is this the best you can do?"
+d026:
+  who: Rashid
+  en: "Sis…"

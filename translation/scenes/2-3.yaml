@@ -1,0 +1,87 @@
+# 2-3 · Goblins block the road to the ambush site. Rashid's first battle; Duran and Locarno repeat the
+# quick save / AI-idle tutorial from 1-7 (same wording, their voices).
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno.
+obj:
+  who: objective
+  en: "Defeat all the goblins blocking your advance"
+d000:
+  who: Iolin
+  en: "Goblins."
+d001:
+  who: Duran
+  en: "This is a nuisance."
+d002:
+  who: Duran
+  en: "If the goblins keep hounding us, we may run out of time before the convoy arrives."
+d003:
+  who: Locarno
+  en: "How dare mere goblins bar our way! Vermin that don't know their place."
+d004:
+  who: Rashid
+  en: "I heard goblins don't usually attack people…"
+d005:
+  who: Rashid
+  en: "Could we have done something to offend them?"
+d006:
+  who: Iolin
+  en: "We've no time to wonder why. We have to clear them out as fast as we can."
+d007:
+  who: Iolin
+  en: "Right. Let's begin."
+d008:
+  who: Duran
+  en: "Now, unless we hurry, we'll miss the convoy."
+d009:
+  who: Duran
+  en: "As you know, Your Highness, a quick save is reset at the start of each new battle."
+d010:
+  who: Duran
+  en: "So it can only be used within the same battle."
+d011:
+  who: Duran
+  en: "Once the battle map changes, the last battle's quick save is gone. Please keep that in mind."
+d012:
+  who: Locarno
+  en: "In caves, temples and the like, wiping out the enemy won't always clear the scenario."
+d013:
+  who: Locarno
+  en: "Some missions have you reach a certain spot or carry out some other goal instead."
+d014:
+  who: Locarno
+  en: "If all your units are set to AI when the last enemy falls, they're left with no goal."
+d015:
+  who: Locarno
+  en: "That causes AI idling."
+d016:
+  who: Locarno
+  en: "When that happens, press the space bar to bring back the PLAYER PHASE."
+d017:
+  who: Locarno
+  en: "Then switch off each unit's AI, and you're done."
+d018:
+  who: anyone
+  en: "Out of the way!"
+d019:
+  who: Iolin
+  en: "Rashid! This is your first battle, isn't it?"
+d020:
+  who: Rashid
+  en: "It is, but… I'll be fine!"
+d021:
+  who: Iolin
+  en: "Don't worry. Just trust your big sister."
+d022:
+  who: Locarno
+  en: "Easy prey, just as I thought."
+d023:
+  who: Duran
+  en: "Even so, it took us a fair while."
+d024:
+  who: Duran
+  en: "Come, let's get to the ambush point and lie in wait."
+d025:
+  who: Iolin
+  en: "Come, let's move."
+d026:
+  who: Iolin
+  en: "The dream of restoring Pendragon…"

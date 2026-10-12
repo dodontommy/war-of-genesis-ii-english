@@ -1,0 +1,81 @@
+# 6-7B · The upper floor, in fog: Hanzo's Moonshadow Death Array. Speakers (global IDs): [111] Hanzo,
+# [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [18] GS, [22] Landam; [1:25] one of Hanzo's assassins.
+# d009 is probably Iolin, unusually curt.
+d000:
+  who: Hanzo
+  en: "Once they're dealt with, we can reach the Destroyer Statue?"
+d001:
+  who: assassin
+  en: "Yes, but Silver Arrow will be on our heels soon."
+d002:
+  who: Hanzo
+  en: "Very well. Set up the Moonshadow Death Array."
+d003:
+  who: assassin
+  en: "Yes, sir."
+d004:
+  who: Hanzo
+  en: "Heh heh heh…"
+d005:
+  who: Rashid
+  en: "What a terrible fog. I can't see a thing in front of me."
+d006:
+  who: GS
+  en: "Let's stop them before they take the Destroyer Statue."
+d007:
+  who: Hanzo
+  en: "Heh heh heh… You've caught up quickly. You're not to be taken lightly."
+d008:
+  who: Rashid
+  en: "Where's that voice coming from?"
+d009:
+  who: Iolin
+  en: "Up ahead. Any trained swordsman could tell."
+d010:
+  who: Duran
+  en: "But this fog seems man-made."
+d011:
+  who: Duran
+  en: "I've heard that Imperial assassins form a killing array, raise a fog, and strike from it."
+d012:
+  who: Duran
+  en: "Everyone, be careful."
+d013:
+  who: Landam
+  en: "GS and I will press farther in."
+d014:
+  who: Hanzo
+  en: "Heh heh. It's been a while. Shall I show what I can really do?"
+d015:
+  who: Hanzo
+  en: "Well then, I'll take my leave!"
+d016:
+  who: Rashid
+  en: "He vanished!"
+d017:
+  who: Iolin
+  en: "It seems we've lost him."
+d018:
+  who: Locarno
+  en: "The coward ran away!"
+d019:
+  who: Rashid
+  en: "The fog's lifting!"
+d020:
+  who: GS
+  en: "Were the assassins an illusion too…?"
+d021:
+  who: Duran
+  en: "It seems we fell for their illusions."
+d022:
+  who: GS
+  en: "Given what Beradin has been doing, I think we still have a chance."
+d023:
+  who: GS
+  en: "He seems intent on gathering every Destroyer Statue scattered across the continent."
+d024:
+  who: Iolin
+  en: "Whatever his ambitions, we must do our utmost to secure the remaining Destroyer Statues."
+d025:
+  who: Hanzo
+  en: "Heh heh… Not bad. But once caught in a killing array, you're finished!"

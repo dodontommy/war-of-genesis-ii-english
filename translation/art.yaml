@@ -1,0 +1,31 @@
+# English drawn into picture files, in file order. wogtext/art.py renders each label in the original's style.
+
+# Battle ring technique glyphs, one hanja each (4 bounce frames per glyph), grouped by weapon.
+# Drawn in 3x5 capitals; meanings from the town tips (t1737, t1739, t1745, t1755) and namu.wiki.
+SPECIAL.ICO:
+  - {ko: 超, en: Ultimate}   # sword: the character's own ultimate skill (needs the right weapon)
+  - {ko: 連, en: Combo}      # 2-5 hits in a row on the enemy in front
+  - {ko: 制, en: Check}      # drains nearby enemies' TP, slowing them
+  - {ko: 反, en: Counter}    # one turn of hitting back against attacks from any side
+  - {ko: 飛, en: Wave}       # throws a sword strike at the enemy in front
+  - {ko: 殺, en: Slay}       # every attack critical until your next turn
+  - {ko: 魂, en: Rush}       # charge through up to three enemies
+  - {ko: 破, en: Burst}      # sword light hits every enemy around you
+  - {ko: 制, en: Check}      # spear
+  - {ko: 連, en: Combo}
+  - {ko: 投, en: Throw}      # throws the spear
+  - {ko: 魂, en: Rush}
+  - {ko: 擊, en: Power}      # axe: attack power up at once
+  - {ko: 殺, en: Slay}
+  - {ko: 回, en: Hurl}       # throws the axe like a boomerang
+  - {ko: 狂, en: Frenzy}     # like Burst, smaller area, harder hits
+  - {ko: 殺, en: Slay}       # bow
+  - {ko: 連, en: Combo}
+  - {ko: 雷, en: Thunder}    # arrows pierce a straight line, with lightning damage
+  - {ko: 心, en: Snipe}      # mind's eye: one enemy anywhere on the map, heavy damage
+  - {ko: 連, en: Combo}      # fist
+  - {ko: 殺, en: Slay}
+  - {ko: 掌, en: Palm}       # palm strike
+  - {ko: 氣, en: Focus}      # spends HP to gather a lot of TP for a while
+  - {ko: 崩, en: Smash}      # heavy blow that knocks the enemy back
+  - {ko: 極, en: Pierce}     # ignores the enemy's defense

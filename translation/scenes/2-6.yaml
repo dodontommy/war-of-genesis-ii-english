@@ -1,0 +1,62 @@
+# 2-6 · The river crossing into Bifrost. Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran,
+# [5] Michael, [113] Bernstein; [2:4] is the Imperial officer holding the crossing.
+obj:
+  who: objective
+  en: "Break through the Imperial line and get your units to the far side of the river"
+d000:
+  who: Iolin
+  en: "The Imperials have cut off our retreat."
+d001:
+  who: Duran
+  en: "Still, as I expected, their forces here are fairly small."
+d002:
+  who: Iolin
+  en: "We'll defeat their commander, cross the river, and make for Bifrost."
+d003:
+  who: Imperial officer
+  en: "Our orders: cut off their retreat until the main force arrives!"
+d004:
+  who: Imperial officer
+  en: "The main force will be here soon. Buy as much time as you can!"
+d005:
+  who: Bernstein
+  en: "Pathetic. Is this as far as they could get?"
+d006:
+  who: Duran
+  en: "The enemy's main force seems to have arrived."
+d007:
+  who: Iolin
+  en: "We have no choice. Everyone, give it your all and break through the encirclement!"
+d008:
+  who: Duran
+  en: "If we can just defeat their commander, crossing the river will be much easier."
+d009:
+  who: Iolin
+  en: "But if this rain keeps up, the current may be too rough to cross."
+d010:
+  who: Michael
+  en: "Don't worry, Your Highness. This rain shouldn't last long."
+d011:
+  who: Michael
+  en: "I expect it will clear before long."
+d012:
+  who: Michael
+  en: "The clouds are breaking."
+d013:
+  who: Duran
+  en: "At this rate, the Imperial main force will be upon us."
+d014:
+  who: Iolin
+  en: "We must push on faster!"
+d015:
+  who: anyone
+  en: "Let's get out of here."
+d016:
+  who: Iolin
+  en: "The dream of restoring Pendragon…"
+d017:
+  who: Duran
+  en: "Good! We've beaten them!"
+d018:
+  who: Rashid
+  en: "Now, to Bifrost…!"

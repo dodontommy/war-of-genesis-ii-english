@@ -1,0 +1,19 @@
+# 41-2 · The Heavenly Kings' ironclads. [18] appears to Silver Arrow as GS, captain of the Gray Knights. [101] Irus, [2] Rashid.
+obj:
+  who: objective
+  en: "Destroy the Four Heavenly Kings' fleet"
+d000:
+  who: Irus
+  en: "More of you lot defying Lord Beradin?"
+d001:
+  who: Irus
+  en: "Persistent, aren't you."
+d002:
+  who: Rashid
+  en: "Pirates again? No… something's different."
+d003:
+  who: GS
+  en: "Hmm… An ironclad. It must belong to Beradin's Four Heavenly Kings."
+d004:
+  who: GS
+  en: "This won't be an easy fight."

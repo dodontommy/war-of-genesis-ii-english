@@ -1,0 +1,44 @@
+# 18-5A · The fork: GS goes up; Rashid, Gishne and Robin take the right-hand corridor; Diablo collapses the floor.
+# Speakers (global IDs): [18] GS, [104] Gishne, [2] Rashid, [49] Robin, [102] Diablo; [10:0] whoever.
+d000:
+  who: GS
+  en: "The path splits in two."
+d001:
+  who: Gishne
+  en: "Stairs ahead, a corridor right… Which leads to the Holy Sword? And the Destroyer Statue…?"
+d002:
+  who: Rashid
+  en: "We can't afford to miss either one."
+d003:
+  who: Rashid
+  en: "I think we'll have to split into two teams here and take both ways."
+d004:
+  who: GS
+  en: "Then I'll go up."
+d005:
+  who: Gishne
+  en: "In that case, I will take the right path with Prince Rashid."
+d006:
+  who: Robin
+  en: "I'll go with Gishne too."
+d007:
+  who: GS
+  en: "I'll go on up first, then."
+d008:
+  who: Rashid
+  en: "What about everyone else?"
+d009:
+  who: Diablo
+  en: "Heh heh heh… I'll blast you all to hell!"
+d010:
+  who: Rashid
+  en: "Ugh… Using magic like that indoors!"
+d011:
+  who: Gishne
+  en: "The floor is shaking. It looks as if it will give way any moment."
+d012:
+  who: Robin
+  en: "Eeeek!"
+d013:
+  who: anyone
+  en: "Right, I'll go this way."

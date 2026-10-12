@@ -1,0 +1,7 @@
+# 23-4 · Pendragon Castle again. Speaker (global ID): [2] Rashid.
+obj:
+  who: objective
+  en: "Defeat the Imperial garrison in Pendragon!"
+d000:
+  who: Rashid
+  en: "Now, at last, we've entered the castle!"

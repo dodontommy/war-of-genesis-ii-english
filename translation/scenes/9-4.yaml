@@ -1,0 +1,69 @@
+# 9-4 · The guide shows the mercenaries a secret passage. He and GS feel they have met before; keep it
+# suggestive, never explicit. Speakers (global IDs): [113] the guide, [18] GS, [22] Landam, [7] Joel,
+# [23] Muller. The guide speaks as a dignified equal (하오체).
+d000:
+  who: guide
+  en: "This is the secret passage into the fortress. Will you go in?"
+d001:
+  who: Landam
+  en: "Before that, I have a question."
+d002:
+  who: Landam
+  en: "Who are you, to know of a place like this?"
+d003:
+  who: Landam
+  en: "How can you guarantee this isn't a trap?"
+d004:
+  who: guide
+  en: "Heh… If you won't trust me, so be it. But those poor Resistance prisoners will soon be dead."
+d005:
+  who: GS
+  en: "Captain Landam, somehow I feel we can trust this man."
+d006:
+  who: guide
+  en: "Hmm…"
+d007:
+  who: guide
+  en: "Have we, by any chance, met before?"
+d008:
+  who: GS
+  en: "I don't remember meeting you, but somehow you seem familiar."
+d009:
+  who: guide
+  en: "Likewise. I'm sure we've never met, yet I feel as though I've known you…"
+d010:
+  who: Landam
+  en: "All right. So you'd go in, would you?"
+d011:
+  who: GS
+  en: "If it were me, I'd go in."
+d012:
+  who: Landam
+  en: "Then I'll trust your judgment."
+d013:
+  who: guide
+  en: "Thank you for trusting me. From now on, I'll stand with you."
+d014:
+  who: Landam
+  en: "No need for thanks. If you're telling the truth, we're the ones in your debt."
+d015:
+  who: Landam
+  en: "And if this is a trap, you were only doing your duty. Either way, no thanks are needed."
+d016:
+  who: GS
+  en: "Come, there's no time. Let's go in."
+d017:
+  who: guide
+  en: "Good. I'll lead the way."
+d018:
+  who: GS
+  en: "Come, let's go in too."
+d019:
+  who: Landam
+  en: "Heh… That lad really is something."
+d020:
+  who: Joel
+  en: "Hmm…"
+d021:
+  who: Muller
+  en: "Will it be all right?"

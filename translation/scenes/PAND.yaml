@@ -1,0 +1,69 @@
+# PAND · Unnumbered scene, not referenced by name anywhere in the game data (probably cut): retaking a castle from Irus.
+# Speakers (global IDs): [101] Irus, [2] Rashid, [14] Sieg, [18] (documented as GS, though d020 quotes GS to him), [22] Landam,
+# [29] Alcion. 공왕 = "His Holiness" (Landam is Astanian). d016 is the locked "You'll pay for this!".
+d000:
+  who: Irus
+  en: "Heh heh heh… So Silver Arrow's remnants are making a last desperate stand?"
+d001:
+  who: Irus
+  en: "This time I'll wipe you out for good!"
+d002:
+  who: Rashid
+  en: "They don't seem to have many troops."
+d003:
+  who: Sieg
+  en: "The Empire's forces are stationed all over the land right now, so they're spread thin."
+d004:
+  who: GS
+  en: "Then this is our chance to defeat them one by one."
+d005:
+  who: Rashid
+  en: "Let's concentrate on their commander, Irus, and retake the castle quickly."
+d006:
+  who: Landam
+  en: "Your Highness!"
+d007:
+  who: Rashid
+  en: "Landam!#You're safe!"
+d008:
+  who: Landam
+  en: "I've just come from getting His Holiness to safety."
+d009:
+  who: GS
+  en: "Thank goodness His Holiness is safe!"
+d010:
+  who: Landam
+  en: "I was ready to wage a guerrilla war if I had to, but now that you've all come……"
+d011:
+  who: GS
+  en: "Come, let's hurry and drive the Imperials out of here."
+d012:
+  who: Alcion
+  en: "Sorry I'm late!"
+d013:
+  who: Rashid
+  en: "Where have you been?"
+d014:
+  who: Alcion
+  en: "I went to the mercenaries and brought this fellow back!"
+d015:
+  who: Alcion
+  en: "Now, with this one here, I can show you what I can really do."
+d016:
+  who: Irus
+  en: "Ngh… You'll pay for this!"
+d017:
+  who: Sieg
+  en: "The enemy is retreating."
+d018:
+  who: Rashid
+  en: "Leave the fleeing enemy a way out."
+d019:
+  who: GS
+  en: "Are you sure we shouldn't give chase?"
+d020:
+  who: Rashid
+  en: "Didn't you say, GS, that an operation is about reaching the goal, not shedding blood?"
+d021:
+  who: GS
+  en: "Yes. If both sides only cry for revenge and shed too much blood, the war will never end."

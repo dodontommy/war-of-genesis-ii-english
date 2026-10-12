@@ -1,0 +1,19 @@
+# 22-1 · A ship in trouble at sea. Speakers (global IDs): [49] Robin, [2] Rashid ("Miss Robin"), [18] GS.
+d000:
+  who: Robin
+  en: "Ah, over there…!"
+d001:
+  who: Rashid
+  en: "Miss Robin, what is it?"
+d002:
+  who: Robin
+  en: "Something seems to have gone wrong on that ship over there."
+d003:
+  who: Rashid
+  en: "Captain Penelo, let's bring our ship alongside that one."
+d004:
+  who: Rashid
+  en: "I have a feeling about this…"
+d005:
+  who: GS
+  en: "Let's cross over to that ship first."

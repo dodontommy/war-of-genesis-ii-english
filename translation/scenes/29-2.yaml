@@ -1,0 +1,22 @@
+# 29-2 · The Council's Black Knight allies. Speakers: [2:3] a Black Knight commander, [2:16] an Elder.
+obj:
+  who: objective
+  en: "Drive off the Imperial troops in league with the Council"
+d000:
+  who: Imperial
+  en: "Don't worry, Elder."
+d001:
+  who: Imperial
+  en: "Our Black Knights will make short work of a few Valkyries…"
+d002:
+  who: Elder
+  en: "But they're Bifrost's elite."
+d003:
+  who: Elder
+  en: "And lately they've had Silver Arrow's support too……"
+d004:
+  who: Imperial
+  en: "Heh heh heh… Silver Arrow? Isn't that the lot led by that child, Rashid?"
+d005:
+  who: Imperial
+  en: "Besides, His Highness the Black Prince is back, and the world will soon be united under us."

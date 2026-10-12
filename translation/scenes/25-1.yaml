@@ -1,0 +1,13 @@
+# 25-1 · The cave to the sanctum. Speaker [18] is now Steiner (proud, terse; 하오체 to strangers, curt 반말 when he drops it). Matches 25-1_A.
+obj:
+  who: objective
+  en: "Find the Imperial Sanctum"
+d000:
+  who: Steiner
+  en: "So this cave leads to the Imperial Sanctum."
+d001:
+  who: Steiner
+  en: "I have a feeling this won't be easy."
+d002:
+  who: Steiner
+  en: "Now, let's go through here."

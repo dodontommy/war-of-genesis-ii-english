@@ -1,0 +1,16 @@
+# 31-2 · Garad. [18] is Steiner, the Black Prince. [111] Hanzo, [106] Kashtar.
+obj:
+  who: objective
+  en: "Drive back the Garad army!"
+d000:
+  who: Steiner
+  en: "The Garad army."
+d001:
+  who: Hanzo
+  en: "Garad actively aided Beradin while you were away, Your Highness."
+d002:
+  who: Hanzo
+  en: "Perhaps now is the time to teach them a lesson……"
+d003:
+  who: Kashtar
+  en: "With this, Garad is in our hands too."

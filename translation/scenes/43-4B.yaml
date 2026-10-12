@@ -1,0 +1,150 @@
+# 43-4B · Beradin, who is Beramode; Kals dies shielding Steiner. Branch lines are interleaved (hazards.md): d013-d018 if
+# Steiner wins outright; d019-d047 the other path. Speakers (global IDs): [18] Steiner, [99] Beradin (courtly, sardonic;
+# "we might have been true friends"), [100] Kals; [2:4] Beramode in true form. d041 echoes the locked "No more mercy!".
+obj:
+  who: objective
+  en: "Defeat Beradin"
+d000:
+  who: Steiner
+  en: "Were you waiting for me, Beradin?"
+d001:
+  who: Beradin
+  en: "Beramode is my real name."
+d002:
+  who: Steiner
+  en: "Did you approach me from the very start to get your hands on the Empire's power?"
+d003:
+  who: Beradin
+  en: "You see through me. But my fondness for you was genuine."
+d004:
+  who: Beradin
+  en: "It's late to say this, but if not for my longing for Arche, we might have been true friends."
+d005:
+  who: Beradin
+  en: "Of all the ages there have been, that you were born in this one… I can only call it fate."
+d006:
+  who: Steiner
+  en: "I am strong now, Beramode!"
+d007:
+  who: Beradin
+  en: "I know. You moved Asmodeus. But I'm no easy foe myself."
+d008:
+  who: Steiner
+  en: "It's just like when we first met."
+d009:
+  who: Beradin
+  en: "Heh. Was it? I let you win that time, deliberately."
+d010:
+  who: Beradin
+  en: "But this time, there'll be no holding back."
+d011:
+  who: Steiner
+  en: "Yes, you always seemed to be hiding something."
+d012:
+  who: Steiner
+  en: "Now, shall we begin the real duel we've put off so long?"
+d013:
+  who: Beramode
+  en: "Ugh…!"
+d014:
+  who: Beramode
+  en: "Heh… So you, who inherited Deimos's power, were the strongest after all."
+d015:
+  who: Steiner
+  en: "…But you were strong too."
+d016:
+  who: Beramode
+  en: "For thousands of years… I have longed for Arche…"
+d017:
+  who: Beramode
+  en: "But… it seems I couldn't match your will to protect Antaria…"
+d018:
+  who: Beramode
+  en: "In the end… the plan I nurtured for thousands of years… crumbles into a mere dream…"
+d019:
+  who: Steiner
+  en: "Ngh…!"
+d020:
+  who: Beradin
+  en: "A pity, Steiner. You did splendidly, but you're no match for me."
+d021:
+  who: Steiner
+  en: "So strong… Is my own power truly nothing without Asmodeus…?"
+d022:
+  who: Beradin
+  en: "Farewell, my friend, the only great man in all Antaria."
+d023:
+  who: Beradin
+  en: "Enough games."
+d024:
+  who: Steiner
+  en: "What?"
+d025:
+  who: Beradin
+  en: "Ultimate killing magic!"
+d026:
+  who: Steiner
+  en: "Ugh!"
+d027:
+  who: Beradin
+  en: "Hah!"
+d028:
+  who: Beradin
+  en: "And now… the finishing blow!"
+d029:
+  who: Beradin
+  en: "Hm?!"
+d030:
+  who: Beradin
+  en: "Kals…!"
+d031:
+  who: Beradin
+  en: "Where were you hiding…! I couldn't even sense you…!"
+d032:
+  who: Steiner
+  en: "Kals!"
+d033:
+  who: Kals
+  en: "Your Highness, I've waited here to atone for my past insolence."
+d034:
+  who: Steiner
+  en: "No. I knew."
+d035:
+  who: Steiner
+  en: "We'll talk once we've brought down Beramode!"
+d036:
+  who: Kals
+  en: "Beradin! I'll avenge every humiliation I endured! Prepare yourself!"
+d037:
+  who: Beradin
+  en: "Revenge, is it…? Heh…"
+d038:
+  who: Kals
+  en: "Don't underestimate me. Even Shakbari, goddess of war, fell by my hand!"
+d039:
+  who: Kals
+  en: "Do you know how long I've waited for this day!"
+d040:
+  who: Beradin
+  en: "Good. I'll show you my true power!"
+d041:
+  who: Beramode
+  en: "Expect no more mercy!"
+d042:
+  who: Kals
+  en: "Ugh!"
+d043:
+  who: Steiner
+  en: "Kals!"
+d044:
+  who: Kals
+  en: "Your Highness… you must… finish the great work…"
+d045:
+  who: Steiner
+  en: "Kals!!!!"
+d046:
+  who: Beramode
+  en: "Worthless wretch…!"
+d047:
+  who: Steiner
+  en: "I will never forgive you, Beradin!"

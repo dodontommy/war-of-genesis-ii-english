@@ -1,0 +1,19 @@
+# 33-3 · The escape. Speakers: [48] Crow; [2:3] an Imperial commander; [10:0] whoever.
+d000:
+  who: Crow
+  en: "Let's get out of here!"
+d001:
+  who: Imperial
+  en: "An enemy agent has infiltrated the Dark Castle!"
+d002:
+  who: Imperial
+  en: "If we let them escape, we'll never be able to face His Highness the Black Prince!"
+d003:
+  who: Imperial
+  en: "Catch them, whatever it takes!"
+d004:
+  who: anyone
+  en: "Let's get out of here!"
+d005:
+  who: Crow
+  en: "Let's get out of here!"

@@ -1,0 +1,138 @@
+# 9-6 · The fortress dungeon: freeing the prisoners. Speakers (global IDs): [113] the guide, [18] GS,
+# [73] Erika, [74] Marsha, [89] Ludel (an Astanian Guard), [66] Gapani (a brawler), [57] Venom, [58] Judas;
+# [2:4], [2:5] Imperial guards; [10:0] whichever of the party reaches the prisoner.
+obj:
+  who: objective
+  en: "Rescue the prisoners taken by the Empire"
+d000:
+  who: guide
+  en: "This is the dungeon."
+d001:
+  who: GS
+  en: "Let's rescue the Resistance before the Imperials swarm in."
+d002:
+  who: Erika
+  en: "Do you think Arcia is safe?"
+d003:
+  who: Marsha
+  en: "Don't worry. He'll come running to rescue you soon, Lady Erika."
+d004:
+  who: Erika
+  en: "No. If he were hurt on account of someone like me……"
+d005:
+  who: Imperial guard
+  en: "The prisoners all right?"
+d006:
+  who: Imperial guard
+  en: "Don't worry, sir. All's well."
+d007:
+  who: Imperial guard
+  en: "They're very valuable hostages."
+d008:
+  who: Imperial guard
+  en: "Everyone, stay alert!"
+d009:
+  who: Gapani
+  en: "Damn it! Let me out!"
+d010:
+  who: Gapani
+  en: "Well, I'll be off, then!"
+d011:
+  who: Imperial guard
+  en: "Who goes there?"
+d012:
+  who: anyone
+  en: "We are Silver Arrow!"
+d013:
+  who: anyone
+  en: "This place is ours now!"
+d014:
+  who: Imperial guard
+  en: "What?"
+d015:
+  who: Imperial guard
+  en: "Insolent fools! Do you know where you are?!"
+d016:
+  who: Imperial guard
+  en: "Everyone, stop them!"
+d017:
+  who: Gapani
+  en: "Graaah!"
+d018:
+  who: Erika
+  en: "Who are you?"
+d019:
+  who: anyone
+  en: "You're one of Arcia's companions, aren't you?"
+d020:
+  who: anyone
+  en: "There's no time. Let's get out of here, quickly."
+d021:
+  who: anyone
+  en: "We're Silver Arrow, from Dagal."
+d022:
+  who: Marsha
+  en: "Who are you?"
+d023:
+  who: anyone
+  en: "We're Silver Arrow's mercenaries, from Dagal."
+d024:
+  who: anyone
+  en: "We've come to rescue you. Follow us out of here."
+d025:
+  who: Ludel
+  en: "Who are you?"
+d026:
+  who: anyone
+  en: "We're Silver Arrow's mercenaries. But you're not with the Resistance, are you?"
+d027:
+  who: Ludel
+  en: "I'm an Astanian Guard on pilgrimage. I was jailed for nothing on my travels."
+d028:
+  who: Ludel
+  en: "Please, let me escape with you."
+d029:
+  who: Gapani
+  en: "What! You're with them too?"
+d030:
+  who: anyone
+  en: "We're Silver Arrow's mercenaries! You're not with the Resistance, are you?"
+d031:
+  who: Gapani
+  en: "Mercenaries? Resistance? I don't know anything about that."
+d032:
+  who: Gapani
+  en: "I beat up some men in black who were harassing a woman, and they dragged me here!"
+d033:
+  who: Gapani
+  en: "Anyway, thanks for saving me."
+d034:
+  who: anyone
+  en: "So you've got a quarrel with the Empire too. Then why not join us?"
+d035:
+  who: Gapani
+  en: "All right. I owe you, so it's only right I pay you back."
+d036:
+  who: Venom
+  en: "Who are you?"
+d037:
+  who: anyone
+  en: "We're Silver Arrow's mercenaries. We've come to rescue the Resistance."
+d038:
+  who: anyone
+  en: "Come, let's get out of here, quickly."
+d039:
+  who: Judas
+  en: "Who are you people?"
+d040:
+  who: anyone
+  en: "We're Silver Arrow's mercenaries! We've come to rescue the Resistance."
+d041:
+  who: anyone
+  en: "Let's get out of here, quickly."
+d042:
+  who: GS
+  en: "There, I think we've dealt with all the Imperials."
+d043:
+  who: GS
+  en: "Everyone, let's get out of here."

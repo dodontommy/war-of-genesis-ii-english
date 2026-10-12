@@ -1,0 +1,120 @@
+# 9-8 · Retaking the fortress; the prisoners rejoin; word that Astania is invaded; Arcia and Erika.
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [18] GS, [22] Landam, [72] Arcia,
+# [73] Erika, [74] Marsha; [2:3] the fortress commander, [2:8] his officer, [1:5] a messenger. 9-8 ≈ 10-5.
+obj:
+  who: objective
+  en: "Defeat the enemy commander and retake the fortress"
+d000:
+  who: GS
+  en: "Our main force is fighting the Imperials."
+d001:
+  who: Landam
+  en: "Let's hurry and help them!"
+d002:
+  who: Imperial commander
+  en: "What on earth happened to the Asura?"
+d003:
+  who: Imperial officer
+  en: "Disaster! Enemies suddenly appeared inside the fortress, and the Asura……"
+d004:
+  who: Imperial commander
+  en: "What?"
+d005:
+  who: Imperial commander
+  en: "I can't believe it. How did enemies get inside the fortress?"
+d006:
+  who: Imperial commander
+  en: "No choice! Bring out the prisoners and use them as hostages to force the enemy back!"
+d007:
+  who: Imperial officer
+  en: "About that……"
+d008:
+  who: Imperial commander
+  en: "Why are you dawdling?"
+d009:
+  who: Imperial officer
+  en: "The intruders broke them out and fled with them, too."
+d010:
+  who: Imperial commander
+  en: "What?! No…!"
+d011:
+  who: Imperial commander
+  en: "Ugh……"
+d012:
+  who: anyone
+  en: "At last, the enemy commander is down."
+d013:
+  who: GS
+  en: "Everyone's safe, I see."
+d014:
+  who: Duran
+  en: "But where did all of you come from?"
+d015:
+  who: Locarno
+  en: "Hmph! Showing up just as the fighting ends!"
+d016:
+  who: Erika
+  en: "Arcia……"
+d017:
+  who: Arcia
+  en: "What? You're here!"
+d018:
+  who: Erika
+  en: "The Imperials raided our hideout and brought me here, but these people saved me……"
+d019:
+  who: Marsha
+  en: "They took care of all the fortress's Machina, too."
+d020:
+  who: Iolin
+  en: "GS, how did you get inside the fortress?"
+d021:
+  who: messenger
+  en: "Huff, huff……"
+d022:
+  who: Duran
+  en: "A messenger has arrived from Lord Draupnir."
+d023:
+  who: Duran
+  en: "It seems Astania has been invaded by the Imperial garrison from Pendragon."
+d024:
+  who: Duran
+  en: "Lord Draupnir orders us to set out for Astania at once."
+d025:
+  who: Iolin
+  en: "We have no choice. Details later; the Holy Knights will go ahead by airship."
+d026:
+  who: Iolin
+  en: "The rest of you mercenaries, please get to Astania as quickly as you can."
+d027:
+  who: Rashid
+  en: "It's a shame the airship can't carry everyone."
+d028:
+  who: Iolin
+  en: "Erika, please come with us on the airship."
+d029:
+  who: Erika
+  en: "No. I'll go with these people."
+d030:
+  who: Arcia
+  en: "Erika, the sea route will be very hard……"
+d031:
+  who: Erika
+  en: "But they're the ones who saved me."
+d032:
+  who: Erika
+  en: "I don't know how much help I'll be, but I can at least help with the cooking and the washing."
+d033:
+  who: Arcia
+  en: "You're still……"
+d034:
+  who: Arcia
+  en: "You were so beautiful, tending the wounded with all your heart…"
+d035:
+  who: Arcia
+  en: "…that's when I fell in love with you."
+d036:
+  who: Arcia
+  en: "Very well, if that's what you want……"
+d037:
+  who: Arcia
+  en: "Princess Iolin, forgive me, but I'll go with them to Astania by sea as well."

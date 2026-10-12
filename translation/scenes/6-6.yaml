@@ -1,0 +1,57 @@
+# 6-6 · Imperial soldiers raid a small village as a decoy; Iolin stops to save the villagers anyway.
+# Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [18] GS; [1:4] a village woman, [1:6] a villager,
+# [2:9] an Imperial soldier.
+obj:
+  who: objective
+  en: "Drive the Imperial troops out of the village"
+d000:
+  who: village woman
+  en: "Eek! Help me!"
+d001:
+  who: Imperial soldier
+  en: "Heh heh heh… Halt!"
+d002:
+  who: village woman
+  en: "Please, someone open the door!"
+d003:
+  who: Imperial soldier
+  en: "Heh heh. Running won't do you any good!"
+d004:
+  who: village woman
+  en: "Eeek!!!"
+d005:
+  who: Imperial soldier
+  en: "Heh heh… On to the next place, then?"
+d006:
+  who: Iolin
+  en: "Imperial troops."
+d007:
+  who: Rashid
+  en: "Brutes! Even civilians!"
+d008:
+  who: Duran
+  en: "Why would they raid a village this small?"
+d009:
+  who: GS
+  en: "To pin us down."
+d010:
+  who: GS
+  en: "The troops left here are only bait."
+d011:
+  who: GS
+  en: "Their main force must be heading for the Temple of the Sun."
+d012:
+  who: Iolin
+  en: "You're right, GS, but we can't turn a blind eye while innocent people are slaughtered."
+d013:
+  who: Iolin
+  en: "Let's beat the enemy here quickly, then go after the rest."
+d014:
+  who: villager
+  en: "Thank you for saving us."
+d015:
+  who: villager
+  en: "This is our family heirloom… please, take it."
+d016:
+  who: Iolin
+  en: "Come, let's go after the Imperials."

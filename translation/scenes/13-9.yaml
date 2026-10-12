@@ -1,0 +1,171 @@
+# 13-9 · Kun, Cameo's abandoned pupil and now a Heavenly King, unleashes chain magic; Cameo seals it with a
+# Spell-Sealing Circle at the cost of her life. Speakers (global IDs): [101] Irus (crude), [103] Kun (mocking,
+# "Ohoho"), [1] Iolin, [2] Rashid, [8] Cameo (female), [79] Van Dyke, [3] Duran.
+obj:
+  who: objective
+  en: "Wipe out the Imperial troops"
+d000:
+  who: Irus
+  en: "Kun, how about showing your real power about now?"
+d001:
+  who: Kun
+  en: "Ohoho… Don't rush me! I'm getting ready anyway."
+d002:
+  who: Kun
+  en: "Ohoho… This is chain magic, using the three elements handed down in Pendragon:"
+d003:
+  who: Kun
+  en: "Triple Elemental Blast!"
+d004:
+  who: Iolin
+  en: "This is……"
+d005:
+  who: Rashid
+  en: "What incredible magic!"
+d006:
+  who: Cameo
+  en: "It can't be…… This is our own Pendragon magic."
+d007:
+  who: Cameo
+  en: "Why is the Empire using magic like this?"
+d008:
+  who: Kun
+  en: "It's been a long time, Master!"
+d009:
+  who: Cameo
+  en: "What… you!"
+d010:
+  who: Kun
+  en: "It's Kun, the pupil you abandoned. Do you remember me?"
+d011:
+  who: Cameo
+  en: "How did you end up in the Imperial army?"
+d012:
+  who: Kun
+  en: "That's not all. The Empire knows my worth, and now I'm one of the Four Heavenly Kings."
+d013:
+  who: Iolin
+  en: "Cameo! Someone you know?"
+d014:
+  who: Cameo
+  en: "My pupil, who couldn't escape with us when Pendragon fell."
+d015:
+  who: Cameo
+  en: "During the escape, I sent Kun back for a book of magic we had lost along the way…"
+d016:
+  who: Kun
+  en: "Ohoho… How well you remember."
+d017:
+  who: Kun
+  en: "I thought you'd forgotten me forever……"
+d018:
+  who: Cameo
+  en: "I gave you that task because I trusted you most of all."
+d019:
+  who: Kun
+  en: "Hmph, making excuses now?"
+d020:
+  who: Kun
+  en: "But it's too late."
+d021:
+  who: Cameo
+  en: "This is bad. If Kun keeps using chain magic, the battle will turn against us……"
+d022:
+  who: Kun
+  en: "Right! Chain magic again!"
+d023:
+  who: Cameo
+  en: "This won't do."
+d024:
+  who: Cameo
+  en: "If this goes on, we have no chance."
+d025:
+  who: Cameo
+  en: "I'll use chain magic too, then set up a Spell-Sealing Circle. Make the most of that chance."
+d026:
+  who: Iolin
+  en: "You can't! A Spell-Sealing Circle eats away at its caster's life!"
+d027:
+  who: Cameo
+  en: "But as things stand, we have no chance."
+d028:
+  who: Cameo
+  en: "Now, then!"
+d029:
+  who: Cameo
+  en: "Ugh!!!"
+d030:
+  who: Kun
+  en: "What?!"
+d031:
+  who: Irus
+  en: "What's wrong?"
+d032:
+  who: Kun
+  en: "My master has sealed my magic."
+d033:
+  who: Kun
+  en: "Like this, I can't use chain magic, or even ordinary spells."
+d034:
+  who: Irus
+  en: "Heh heh… No matter. Our cavalry can win this alone."
+d035:
+  who: Iolin
+  en: "Everyone, give your all, so that Cameo's sacrifice isn't in vain!"
+d036:
+  who: Cameo
+  en: "Ugh……"
+d037:
+  who: Iolin
+  en: "The sealing circle has broken."
+d038:
+  who: Cameo
+  en: "Forgive me… I can do no more…"
+d039:
+  who: Kun
+  en: "The seal's broken!"
+d040:
+  who: Kun
+  en: "Right, I'll prepare chain magic again!"
+d041:
+  who: Van Dyke
+  en: "Heh heh heh… I suppose this old man ought to make himself useful too."
+d042:
+  who: Iolin
+  en: "Cameo!"
+d043:
+  who: Irus
+  en: "Not bad. But this isn't over!"
+d044:
+  who: Duran
+  en: "The enemy is retreating."
+d045:
+  who: Kun
+  en: "Hmph, don't think I'll just back down! You'll pay for this!"
+d046:
+  who: Irus
+  en: "Heh heh heh! You dare challenge me?"
+d047:
+  who: Irus
+  en: "Heh heh heh! You dare challenge me?"
+d048:
+  who: Iolin
+  en: "Cameo! Are you all right?"
+d049:
+  who: Cameo
+  en: "Ugh…"
+d050:
+  who: Iolin
+  en: "Stay with me! Cameo!"
+d051:
+  who: Cameo
+  en: "Your Highness…… This is the end for me."
+d052:
+  who: Cameo
+  en: "I was so little help to you……"
+d053:
+  who: Iolin
+  en: "Cameo!"
+d054:
+  who: Duran
+  en: "She's already gone."

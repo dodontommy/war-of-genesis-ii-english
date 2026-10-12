@@ -1,0 +1,16 @@
+# 37-3A · Garidbi of Bifrost. [18] is Steiner, entering as "Reinhart".
+d000:
+  who: Referee
+  en: "Our next challenger……"
+d001:
+  who: Referee
+  en: "Mr. Garidbi, from Bifrost!!!"
+d002:
+  who: Garidbi
+  en: "Now then, let's see what you've got!"
+d003:
+  who: Referee
+  en: "The winner of this bout is… Mr. Reinhart!!!"
+c000:
+  who: caption
+  en: "\n\nHurrah!\nHurrah! Hurrah!\nHurrah!\n\n\nHurrah! Waaah!"

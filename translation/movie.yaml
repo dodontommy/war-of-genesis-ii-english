@@ -1,0 +1,40 @@
+# The opening movie (SOFTMAX.FLI): dialogue boxes drawn into its frames. wogtext/movie.py erases the Korean in
+# `erase` (x0, y0, x1, y1) and draws `text` (x, top of the 8x16 cell, line) in the game's font. Frames inclusive.
+# The box is up about 1.7 s, then 0.1-0.6 s each; a portrait covers the right of Beradin's box, as in the original.
+SOFTMAX.FLI:
+  - frames: [858, 881]            # 저항군: 이 곳이 저희 저항군의 / 본거지 입니다.
+    erase: [[26, 88, 108, 112], [12, 128, 216, 168]]
+    text:
+      - [30, 90, "Resistance"]
+      - [19, 131, "This is the base of"]
+      - [19, 148, "our Resistance."]
+  - frames: [883, 883]            # 아르시아님이 계신 곳으로 / 안내해 드릴테니 따라와 / 주십시요.
+    erase: [[26, 88, 108, 112], [12, 128, 260, 184]]
+    text:
+      - [30, 90, "Resistance"]
+      - [19, 131, "I'll take you to"]
+      - [19, 148, "General Arcia."]
+      - [19, 165, "Please follow me."]
+  - frames: [884, 889]            # the box turns away in perspective: a dissolve to the next scene instead
+    erase: []
+    dissolve: true
+  - frames: [922, 928]            # 이루스: 기다리고 있었습니다, / 각하!
+    erase: [[8, 90, 160, 116], [12, 128, 204, 168]]
+    text:
+      - [20, 95, "Irus"]
+      - [19, 131, "We've been expecting"]
+      - [19, 148, "you, Your Excellency!"]
+  - frames: [951, 956]            # 베라딘: 실버애로우[…] / 시작했다.   (the rest is behind the portrait)
+    erase: [[12, 88, 120, 112], [8, 128, 130, 184]]
+    text:
+      - [20, 92, "Beradin"]
+      - [12, 131, "Silver"]
+      - [12, 148, "Arrow has"]
+      - [12, 165, "made a move"]
+  - frames: [957, 959]            # 베라딘: 나의 4천[…] / 너희들의[…] / 시기가 왔[…]
+    erase: [[12, 88, 120, 112], [8, 128, 112, 184]]
+    text:
+      - [20, 92, "Beradin"]
+      - [10, 131, "My 4,000"]
+      - [10, 148, "years..."]
+      - [10, 165, "Your time"]

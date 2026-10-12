@@ -1,0 +1,26 @@
+# 9-10 · Astania relieved. Speakers (global IDs): [1] Iolin, [2] Rashid, [3] Duran, [4] Locarno, [22] Landam,
+# [112] Graham. d003-d005 are failure lines; Graham's "You'll pay for this!" is a locked recurring line.
+obj:
+  who: objective
+  en: "Drive out the Imperial troops that have invaded Astania!"
+d000:
+  who: Landam
+  en: "Looks like we're not too late."
+d001:
+  who: Locarno
+  en: "What? The mercenaries are only getting here now?"
+d002:
+  who: Iolin
+  en: "We've already closed the encirclement, so please deal with the enemies who try to escape."
+d003:
+  who: Iolin
+  en: "Pendragon's revival was so close, and yet……"
+d004:
+  who: Rashid
+  en: "We're too late……"
+d005:
+  who: Duran
+  en: "Forgive me… Sir Van Dyke……"
+d006:
+  who: Graham
+  en: "You'll pay for this!"
